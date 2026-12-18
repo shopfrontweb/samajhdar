@@ -5,12 +5,13 @@ import { afterPaint } from "./motion.js";
 
 const DOW = ["M", "T", "W", "T", "F", "S", "S"];
 
-export function gridHTML(today, days) {
-  const first = (new Date(today.getFullYear(), today.getMonth(), 1).getDay() + 6) % 7; // Monday first
+// cycle comes from cycleOf() in model.js: the money period, which starts on the pay day.
+export function gridHTML({ start, days, todayN, dateOf }) {
+  const first = (start.getDay() + 6) % 7; // Monday first
   const head = DOW.map(d => `<span class="dow">${d}</span>`).join("");
   const blanks = "<span></span>".repeat(first);
   const cells = Array.from({ length: days }, (_, i) =>
-    `<span class="day${i + 1 === today.getDate() ? " today" : ""}" data-d="${i + 1}" style="--d:${i}"><b>${i + 1}</b></span>`).join("");
+    `<span class="day${i + 1 === todayN ? " today" : ""}" data-d="${i + 1}" style="--d:${i}"><b>${dateOf(i + 1).getDate()}</b></span>`).join("");
   return `<div class="cal in" aria-hidden="true">${head}${blanks}${cells}</div>`;
 }
 

@@ -25,7 +25,7 @@ export function stretchFor(S, D, m, today) {
   let tips = null;
   if (m.bijli > 0 && S.bijliFrom === "estimate" && Object.keys(S.home.owned).length) {
     const t = billAfterFreeTips({ appliances: D.appliances, tips: D.presets.actions, slabs: D.slabs },
-      S.home.owned, { kw: S.home.kw, protectedHistory: S.home.prot }, seasonOf(S, today), m.days);
+      S.home.owned, { kw: S.home.kw, protectedHistory: S.home.prot }, seasonOf(S, today), m.billDays);
     if (t.saves > 20) tips = { count: t.count, saves: Math.min(t.saves, m.bijli) };
   }
 

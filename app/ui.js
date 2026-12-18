@@ -30,5 +30,8 @@ export const showUnit = u => SHOW[u] || { unit: u, f: 1 };
 export const pct = n => (n > 0 ? "+" : "") + n.toFixed(1) + "%";
 // 31700 -> "31,700", 4.6 -> "4.6"
 export const n1 = n => Number(n.toFixed(1)).toLocaleString("en-PK");
+// a Date -> "19 Dec"
+export const dayMonth = d => d.toLocaleDateString("en-GB", { day: "numeric", month: "short" });
+export const monthShort = d => d.toLocaleDateString("en-GB", { month: "short" });
 // "2026-12-10" -> "10 Dec"
 export const shortDate = iso => new Date(iso + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" });

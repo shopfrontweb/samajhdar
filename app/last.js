@@ -2,10 +2,10 @@
 import { model } from "./model.js";
 import { priceBook } from "./calc.js";
 import { stretchFor, MEAT } from "./stretch.js";
-import { gridHTML, paintGrid, ordinal } from "./monthgrid.js";
+import { gridHTML, paintGrid } from "./monthgrid.js";
 import { setNumber, setText } from "./motion.js";
 import { listenBtn, fill, stop } from "./suniye.js";
-import { esc, icon, rs, n1, showUnit } from "./ui.js";
+import { esc, icon, rs, n1, showUnit, dayMonth, monthShort } from "./ui.js";
 
 const slug = k => k.toLowerCase().replace(/[^a-z]+/g, "-").replace(/^-|-$/g, "");
 
@@ -70,10 +70,9 @@ function scenario({ S, D, today }) {
 }
 
 function paintCal(ctx, sweep = false, sc = scenario(ctx)) {
-  const { S, today } = ctx;
   const { m, after, covered, base, delta } = sc;
-  const month = today.toLocaleDateString("en-GB", { month: "short" });
   const ms = 600;
+  const dateOf = n => m.cycle.dateOf(n); // day n of the money period as a real date
 
   $("cal-status").className = "status " + (after.fine ? "ok" : "short");
   $("cal-status").innerHTML = after.fine ? `${icon("check")}Haan, chalega` : `${icon("alert")}Short this month`;
@@ -81,7 +80,7 @@ function paintCal(ctx, sweep = false, sc = scenario(ctx)) {
   big.className = "hero-num num " + (after.fine ? "ok" : "short");
   let said;
   if (after.fine || after.lastDay < 1) { said = after.fine ? "All month" : "Under 1 day"; setText(big, said); }
-  else { big.dataset.suffix = " " + month; setNumber(big, after.lastDay, ms); said = `${after.lastDay} ${month}`; }
+  else { const last = dateOf(after.lastDay); big.dataset.suffix = " " + monthShort(last); setNumber(big, last.getDate(), ms); said = dayMonth(last); }
   $("cal-sr").textContent = after.fine ? "Food money covers the whole month" : `Food money lasts until ${said}`;
 
   const d = $("cal-delta");
@@ -92,7 +91,7 @@ function paintCal(ctx, sweep = false, sc = scenario(ctx)) {
   $("cal-note").textContent = after.fine
     ? `Every day this month is covered, with about ${rs(after.leftRs)} to spare.`
     : after.lastDay < 1 ? "The food money does not cover even the first day."
-      : `Days 1 to ${after.lastDay} are covered. From the ${ordinal(after.lastDay + 1)}, the food money has run out. About ${rs(after.shortRs)} more would cover the month.`;
+      : `Covered up to ${dayMonth(dateOf(after.lastDay))}. From ${dayMonth(dateOf(after.lastDay + 1))}, the food money has run out. About ${rs(after.shortRs)} more would cover the month.`;
 
   paintGrid($("cal"), { covered, base, days: m.days }, sweep);
 }
@@ -172,10 +171,10 @@ export default {
       en: "Swaps that buy days. " + top.map(s => `${s.from} to ${s.to}: saves about ${rs(s.saves)} a month${s.days == null ? "" : `, about ${n1(s.days)} more days`}.`).join(" ") };
   },
   html(ctx) {
-    const { S, today } = ctx;
-    const days = new Date(today.getFullYear(), today.getMonth() + 1, 0).getDate();
+    const { S } = ctx;
     const r = Math.round(S.rise * 100);
     const sc = scenario(ctx);
+    const cy = sc.m.cycle;
     return `
       <div class="topbar"><button class="back" data-go="home">${icon("back")}Mahina</button></div>
       <h1>Make it last</h1>
@@ -190,7 +189,8 @@ export default {
         <div class="hero-num num" id="cal-big" data-key="cal-big" aria-hidden="true"></div>
         <p class="sr" id="cal-sr"></p>
         <p id="cal-delta" style="margin:4px 0 12px;font-weight:600"></p>
-        <div id="cal">${gridHTML(today, days)}</div>
+        <p class="foot" style="margin:0 0 8px">${dayMonth(cy.start)} to ${dayMonth(cy.dateOf(cy.days))}${cy.payDay === 1 ? "" : ", from your pay day"}</p>
+        <div id="cal">${gridHTML(cy)}</div>
         <p class="sub gap" id="cal-note"></p>
         <div class="key" aria-label="Key">
           <span><i class="dot on"></i>Covered</span><span><i class="dot"></i>Not covered</span>

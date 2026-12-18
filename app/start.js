@@ -2,6 +2,8 @@
 import { esc, icon, rs } from "./ui.js";
 import { vehicleBlock } from "./vehicle.js";
 import { afterPaint } from "./motion.js";
+import { payDayOf } from "./model.js";
+import { ordinal } from "./monthgrid.js";
 
 const FAMILY = [
   ["family", "Family", 6, null], ["couple", "Couple", 2, 0],
@@ -50,10 +52,15 @@ function body(ctx) {
   if (step === 1) {
     const presets = D.share.pay_presets.map(p =>
       `<button class="chip" data-set="pay" data-val="${p.rs_month}" data-num aria-pressed="${S.pay === p.rs_month}">${esc(p.label)} ${rs(p.rs_month)}</button>`).join("");
+    const payDays = Array.from({ length: 28 }, (_, i) =>
+      `<option value="${i + 1}"${payDayOf(S) === i + 1 ? " selected" : ""}>${i === 0 ? "1st (the calendar month)" : ordinal(i + 1)}</option>`).join("");
     return `<section class="card">
         <label class="field">Rs a month
           <input type="number" inputmode="numeric" min="1000" step="500" id="pay-in" value="${S.pay}" data-onchange="pay"></label>
         <div class="chips">${presets}</div>
+        <label class="field gap">Which day does the pay come in?
+          <select data-bind="payDay" data-kind="num" data-quiet>${payDays}</select></label>
+        <p class="foot">The month is counted from this day. The 1st means the calendar month.</p>
         <p class="error bad" id="err" role="alert" hidden></p></section>`;
   }
   if (step === 2) {

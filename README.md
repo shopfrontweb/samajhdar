@@ -31,6 +31,10 @@ python -I tools\set_site_url.py https://your-name.github.io/samajhdar/
 
 `app/calc.js` and `app/bijli-calc.js` hold all the maths and have no page code. The formula behind the Home number is printed on the Home screen under "How this is worked out". The basket reproduces the data pack's Rs 5,431 per person, Rs 5,994 per adult and Rs 4,796 per child for Lahore, and the bijli bills reproduce the pack's preset homes.
 
+### Pay day
+
+Start asks which day of the month the pay comes in (`S.payDay`, 1 to 28, default 1). `cycleOf()` in `model.js` turns that into the money period: from the latest pay day up to the day before the next one, 28 to 31 days. Pay day 1 is exactly the calendar month, so nothing changes for anyone who leaves it. Every screen shows real dates from `cycle.dateOf(n)` instead of "day n of the month", so a pay day of the 15th can honestly say "lasts until 2 Jan", and the Make it last calendar starts on the right weekday and marks today. The rupee maths is unchanged: a pay period is treated as one month's money and one month's food, and days are counted from the pay day as if the whole pay arrived then. Bijli stays billed by the calendar month.
+
 ### The budget heading, "raise my budget"
 
 `monthPlan` in `calc.js` returns `needAll` (food + bijli + petrol) and `shortRs`, the one number every screen uses for "your budget is Rs X short". It is rounded up to the next rupee, and it counts bijli and petrol even when they alone are more than the money set aside. Home shows it as a heading at the top. The button "Raise my budget by Rs X" does not change the share-of-pay slider; it saves `S.topUp` (rupees added to the month's budget), and "Undo" sets it back to 0. It is a button on purpose: nothing is raised unless the person taps it. A raise can never take the budget above the whole pay (`raiseOf` and `raiseRoom` in `model.js`; every screen reads the limited figure, never `S.topUp` directly), so a family earning less than it needs is never told the month is fine. If the pay itself is smaller than food + bijli + petrol, the heading says so instead of pretending a raise fixes it.

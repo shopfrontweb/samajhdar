@@ -2,7 +2,7 @@
 // The hero card stays on the page and is updated in place, so the day rolls and the ring slides when the
 // slider moves. The cards below it are redrawn, with their numbers rolling from the old value.
 import { model } from "./model.js";
-import { esc, icon, rs, n1 } from "./ui.js";
+import { esc, icon, rs, n1, dayMonth, monthShort } from "./ui.js";
 import { count, setNumber, setText, countAll, afterPaint } from "./motion.js";
 import { listenBtn, fill } from "./suniye.js";
 
@@ -17,7 +17,7 @@ function heroShell() {
       <div class="hero-num num" id="hero-big" data-key="hero-big" aria-hidden="true"></div>
       <p class="sr" id="hero-sr"></p>
       <p id="hero-tag" style="margin:6px 0 0;font-weight:600"></p>
-      <p class="foot" style="margin:4px 0 0">Counted from the 1st.</p></div>
+      <p class="foot" id="hero-from" style="margin:4px 0 0"></p></div>
       <svg class="ring" id="ring" viewBox="0 0 120 120" aria-hidden="true">
         <circle class="track" cx="60" cy="60" r="52" stroke-width="12"/>
         <circle class="fill" id="ring-fill" cx="60" cy="60" r="52" stroke-width="12" stroke-dasharray="${RING.toFixed(1)}" stroke-dashoffset="${RING.toFixed(1)}" transform="rotate(-90 60 60)"/>
@@ -27,7 +27,6 @@ function heroShell() {
 
 function paintHero({ S, D, today }) {
   const m = model(S, D, today), p = m.plan;
-  const month = today.toLocaleDateString("en-GB", { month: "short" });
   const ms = S.reveal ? 1100 : 700;
   $("hero").style.setProperty("--ring-ms", ms + "ms");
 
@@ -43,10 +42,12 @@ function paintHero({ S, D, today }) {
     said = p.fine ? "All month" : "Under 1 day";
     setText(big, said);
   } else {
-    big.dataset.suffix = " " + month;
-    setNumber(big, p.lastDay, ms);
-    said = `${p.lastDay} ${month}`;
+    const last = m.cycle.dateOf(p.lastDay); // the real date, which may be in next month when the pay day is not the 1st
+    big.dataset.suffix = " " + monthShort(last);
+    setNumber(big, last.getDate(), ms);
+    said = dayMonth(last);
   }
+  $("hero-from").textContent = m.cycle.payDay === 1 ? "Counted from the 1st." : `Counted from your pay day, ${dayMonth(m.cycle.start)}.`;
   $("hero-sr").textContent = p.fine ? "Food money covers the whole month" : `${lead} ${said}`;
 
   const tag = $("hero-tag");
@@ -120,8 +121,7 @@ function budget({ S, D, today }) {
 function rest({ S, D, today }) {
   const m = model(S, D, today), p = m.plan;
   const site = location.origin + location.pathname.replace(/app\/?(index\.html)?$/, "");
-  const month = today.toLocaleDateString("en-GB", { month: "short" });
-  const said = p.fine ? `My food money covers the whole month in ${S.city}.` : `My food money lasts until ${Math.max(1, p.lastDay)} ${month} in ${S.city}.`;
+  const said = p.fine ? `My food money covers the whole month in ${S.city}.` : `My food money lasts until ${dayMonth(m.cycle.dateOf(Math.max(1, p.lastDay)))} in ${S.city}.`;
   const shareUrl = D.wa.whatsapp_share.format.replace("<URL-encoded text>", encodeURIComponent(`${said} Check your month on Samajhdar: ${site}`));
   const setAside = (m.bijli || m.pet.set)
     ? `Set aside first: bijli ${rs(m.bijli)} · petrol ${rs(m.pet.rs)}`
@@ -147,7 +147,7 @@ function rest({ S, D, today }) {
     <section class="card">
       <details><summary>How this is worked out</summary>
         <p class="sub num">Pay ${rs(S.pay)} × ${Math.round(S.share * 100)}%${m.topUp ? ` + your raise ${rs(m.topUp)}` : ""} = ${rs(p.kharcha)} for food, bijli and petrol.<br>
-        Days are counted from the 1st, as if the whole month's pay came in then.<br>
+        ${m.cycle.payDay === 1 ? "Days are counted from the 1st" : `Days are counted from your last pay day, ${dayMonth(m.cycle.start)}`}, as if the whole month's pay came in then.<br>
         Take away bijli ${rs(m.bijli)} and petrol ${rs(m.pet.rs)}: food money ${rs(p.foodMoney)}.<br>
         A month of food at ${esc(S.city)} prices: ${rs(p.need)}${S.rise ? ` (with prices ${S.rise > 0 ? "up" : "down"} ${Math.abs(Math.round(S.rise * 100))}%)` : ""}.<br>
         ${rs(p.foodMoney)} ÷ (${rs(p.need)} ÷ ${m.days} days) = ${n1(p.covered)} days.</p>
@@ -159,9 +159,10 @@ function rest({ S, D, today }) {
 export default {
   // what Suniye reads: the same answer as on the screen
   say(key, { S, D, today }, U) {
-    const p = model(S, D, today).plan;
+    const m = model(S, D, today), p = m.plan;
     const week = Math.round(p.weeklySafe);
-    const monthEn = today.toLocaleDateString("en-GB", { month: "long" });
+    const last = m.cycle.dateOf(Math.max(1, p.lastDay));
+    const lastEn = last.toLocaleDateString("en-GB", { day: "numeric", month: "long" });
     if (p.fine) return {
       ur: fill(U.home.fine, { left: Math.round(p.leftRs), week }),
       en: `Your food money covers the whole month in ${S.city}. About ${rs(p.leftRs)} is left after food. This week, up to ${rs(week)} is safe to spend on food.` };
@@ -169,8 +170,8 @@ export default {
       ur: fill(U.home.under1, { rs: Math.round(p.shortRs) }),
       en: `Your food money does not cover even one day this month. You need about ${rs(p.shortRs)} more.` };
     return {
-      ur: fill(U.home.short, { day: p.lastDay, month: U.months[today.getMonth()], days: p.shortDays, rs: Math.round(p.shortRs), week }),
-      en: `Your food money lasts until ${p.lastDay} ${monthEn}. That is ${p.shortDays} ${p.shortDays === 1 ? "day" : "days"} short: you need about ${rs(p.shortRs)} more. This week, up to ${rs(week)} is safe to spend on food.` };
+      ur: fill(U.home.short, { day: last.getDate(), month: U.months[last.getMonth()], days: p.shortDays, rs: Math.round(p.shortRs), week }),
+      en: `Your food money lasts until ${lastEn}. That is ${p.shortDays} ${p.shortDays === 1 ? "day" : "days"} short: you need about ${rs(p.shortRs)} more. This week, up to ${rs(week)} is safe to spend on food.` };
   },
   html(ctx) {
     const { S } = ctx;
