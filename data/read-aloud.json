@@ -1,0 +1,176 @@
+{
+ "why": {
+  "text": {
+   "en": "About 4 in 10 adults in Pakistan cannot read. Among people aged 10 and over, 73% of men and 54% of women can read.",
+   "ru": "Pakistan mein har 10 mein se taqreeban 4 baligh parh nahi sakte. 10 saal se bare logon mein 73% mard aur 54% auratein parh sakti hain."
+  },
+  "figures": {
+   "adults_15_plus_literate_pct": 60,
+   "age_10_plus_literate_pct": 63,
+   "male_10_plus_pct": 73,
+   "female_10_plus_pct": 54
+  },
+  "source": "PBS PSLM-HIES 2024-25, as reported by FAFEN",
+  "url": "https://fafen.org/pslm-every-third-pakistani-still-illiterate/",
+  "strength": "solid"
+ },
+ "recommendation": {
+  "pick": "Pre-made audio files shipped with the app as plain files. No backend, no key inside the app.",
+  "why": [
+   "Almost all text that matters (law explainers, scam cards, end screen) is written ahead, so it can be voiced ahead.",
+   "Audio files play the same on every phone, unlike phone voices, which many Android phones lack for Urdu.",
+   "A key, if a voice service is used, stays on your own computer while making the files, so the app needs no backend."
+  ],
+  "how": [
+   "Turn the Roman Urdu lines into Urdu script first (Urdu voices read Urdu script; Roman Urdu comes out wrong).",
+   "Make one MP3 per card or explainer with an Urdu (Pakistan) voice, or record your own voice on a phone.",
+   "Save as small mono MP3 (about 48 kbps) in public/audio/, named by the item id, e.g. audio/law-inheritance.mp3.",
+   "Each play button plays its file. If a file is missing, hide the button."
+  ],
+  "live_numbers": "For figures the app works out on the spot (Rs totals, units), use the browser voice (Web Speech API) only if the phone has an Urdu voice; otherwise show no button for that line.",
+  "text_size": "Roman Urdu in the law explainers is about 10,700 characters and the closing screen about 2,900. With scam cards and short lines, the whole app is likely under 30,000 characters, well inside every free tier below."
+ },
+ "play_button_screens": [
+  {
+   "en": "Home answer: \"Mahina chalega?\" result",
+   "ru": "Home ka jawab: \"Mahina chalega?\""
+  },
+  {
+   "en": "Each Scam ya Sach? card: the message and the answer",
+   "ru": "Har Scam ya Sach? card: paigham aur jawab"
+  },
+  {
+   "en": "Each law explainer in Kagaz Samjho: the rule, the common mistake and what to do",
+   "ru": "Kagaz Samjho ka har qanoon: qaida, aam ghalti aur kya karein"
+  },
+  {
+   "en": "Helpline numbers",
+   "ru": "Helpline numbers"
+  },
+  {
+   "en": "Bijli estimate and the top 3 saving tips",
+   "ru": "Bijli ka andaza aur bachat ke 3 tareeqe"
+  },
+  {
+   "en": "Top 3 money-saving swaps",
+   "ru": "Bachat ki 3 behtareen tabdeeliyan"
+  },
+  {
+   "en": "Closing screen",
+   "ru": "Aakhri screen"
+  }
+ ],
+ "button_copy": {
+  "play": {
+   "en": "Listen",
+   "ru": "Suniye"
+  },
+  "stop": {
+   "en": "Stop",
+   "ru": "Rokiye"
+  },
+  "icon": "speaker"
+ },
+ "options": [
+  {
+   "name": "Browser voice (Web Speech API, speechSynthesis)",
+   "needs_backend": false,
+   "cost": "free",
+   "urdu": "Google's Android speech engine lists Urdu (Pakistan) and Urdu (India), but the voice pack may not be downloaded on a given phone.",
+   "catches": [
+    "Chrome on Android does not tell the app which voices are really installed. If Urdu is missing it may read in an English voice instead.",
+    "Some Android phones write language codes with an underscore (ur_PK), so match both forms.",
+    "The first line can take a while to start on Android.",
+    "It cannot read Roman Urdu well; it needs Urdu script."
+   ],
+   "verdict": "Use only as a fallback for live numbers.",
+   "sources": [
+    [
+     "Readium, SpeechSynthesis in browsers and OSes",
+     "https://readium.org/speech/docs/WebSpeech.html"
+    ],
+    [
+     "Wikipedia, Speech Recognition and Synthesis by Google (language list)",
+     "https://en.wikipedia.org/wiki/Speech_Services"
+    ]
+   ]
+  },
+  {
+   "name": "Microsoft Azure Speech",
+   "needs_backend": "Only if called live. Fine for making files ahead.",
+   "cost": "Free tier 0.5 million characters a month (neural voices)",
+   "urdu": "Pakistani Urdu voices: ur-PK-UzmaNeural (female) and ur-PK-AsadNeural (male).",
+   "verdict": "Best fit for making the files: real Pakistani Urdu voices and a free tier far above the app's size.",
+   "sources": [
+    [
+     "Azure Speech pricing",
+     "https://azure.microsoft.com/pricing/details/speech/"
+    ],
+    [
+     "Uzma voice listing",
+     "https://json2video.com/ai-voices/azure/voices/ur-pk-uzmaneural/"
+    ]
+   ]
+  },
+  {
+   "name": "Google Cloud Text-to-Speech",
+   "needs_backend": "Only if called live.",
+   "cost": "Free 4 million characters a month (Standard, WaveNet), 1 million (Chirp 3 HD); billing account needed",
+   "urdu": "Urdu (India), ur-IN only; no Pakistan voice listed.",
+   "verdict": "Works, but the accent is Indian Urdu.",
+   "sources": [
+    [
+     "Google Cloud TTS pricing",
+     "https://cloud.google.com/text-to-speech/pricing"
+    ],
+    [
+     "Chirp 3 HD languages",
+     "https://docs.cloud.google.com/text-to-speech/docs/chirp3-hd"
+    ]
+   ]
+  },
+  {
+   "name": "ElevenLabs",
+   "needs_backend": "Only if called live.",
+   "cost": "Free plan 10,000 credits a month (about 10 minutes); not for commercial use and asks for credit",
+   "urdu": "Lists Urdu among 90+ languages.",
+   "verdict": "Free plan too small for the whole app and its terms limit use.",
+   "sources": [
+    [
+     "ElevenLabs Urdu page",
+     "https://elevenlabs.io/text-to-speech/urdu"
+    ],
+    [
+     "Dupple, ElevenLabs free plan (updated 4 Dec 2026)",
+     "https://dupple.com/learn/is-elevenlabs-free"
+    ]
+   ]
+  },
+  {
+   "name": "Uplift AI (Pakistani start-up, Y Combinator)",
+   "needs_backend": "Only if called live.",
+   "cost": "No public price found",
+   "urdu": "Urdu voices trained on accents from across Pakistan; Khan Academy used them for 104 dubbed videos.",
+   "verdict": "Strong local story, but no free tier shown; ask them only if time allows.",
+   "sources": [
+    [
+     "Y Combinator profile",
+     "https://www.ycombinator.com/companies/uplift-ai"
+    ],
+    [
+     "TechJuice, 27 Jul 2025",
+     "https://www.techjuice.pk/?p=185847"
+    ]
+   ]
+  },
+  {
+   "name": "Your own voice",
+   "needs_backend": false,
+   "cost": "free",
+   "urdu": "Natural Pakistani Urdu.",
+   "verdict": "Good for the few most important lines (home answer, closing screen) if a voice tool takes too long.",
+   "sources": []
+  }
+ ],
+ "not_allowed": "Any voice service called live from the app needs a secret key, which needs a backend. The app has no backend, so live calls are out."
+}

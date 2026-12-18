@@ -1,0 +1,36 @@
+{
+ "default_label": "against November 2025 prices",
+ "cpi": {
+  "nov_2026_index": 309.23,
+  "nov_2025_index": 281.78,
+  "base": "2015-16 = 100",
+  "yoy_pct": 9.74,
+  "mom_pct": 0.52,
+  "urban_yoy_pct": 9.26,
+  "rural_yoy_pct": 10.45,
+  "food_urban_yoy_pct": 9.07,
+  "food_rural_yoy_pct": 10.07,
+  "source": "PBS CPI press release, November 2026",
+  "source_url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/Press-Release-November-2026.pdf"
+ },
+ "yearly_average_pct": {
+  "FY2024-25": 4.49,
+  "FY2025-26": 7.05,
+  "source": "PBS figures as reported by TechJuice, 1 Jul 2026",
+  "source_url": "https://www.techjuice.pk/pakistan-ends-fy26-with-higher-inflation-as-average-cpi-rises-to-7-05/"
+ },
+ "formula": {
+  "pay_needed_today": "old_pay x 309.23 / 281.78  (= old_pay x 1.0974)",
+  "real_change_pct": "((1 + pay_rise%) / 1.0974 - 1) x 100",
+  "food_version": "use food_urban_yoy_pct or food_rural_yoy_pct for the food-money question"
+ },
+ "example": {
+  "old_pay": 50000,
+  "pay_needed_today": 54871,
+  "if_pay_rose_5pct_real_change_pct": -4.3
+ },
+ "app_copy": {
+  "en": "Prices are up 9.7% since November 2025. To buy the same as Rs 50,000 bought then, you need Rs 54,871 now.",
+  "roman_urdu": "November 2025 se cheezein 9.7% mehngi hui hain. Tab ke Rs 50,000 jitna saman ab Rs 54,871 ka hai."
+ }
+}

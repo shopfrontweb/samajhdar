@@ -1,0 +1,243 @@
+{
+ "family_size": 6,
+ "city": "Lahore",
+ "food_month_rs_used_for_days": 31700,
+ "days_method": "extra_days = saves_rs_month / (food money a month / 30). The figures use a Lahore family-of-6 month of Rs 31,700; in the app, use the family's own month.",
+ "amounts_from": "monthly-quantities.json (HIES 2018-19 per person, x 6); spice grams are estimates",
+ "how_to_show": "Show the top 3 swaps that fit the family (skip packed-milk lines unless they buy packed milk). Each card: from, to, Rs saved a month, + days. Swaps are suggestions, never applied automatically.",
+ "swaps": [
+  {
+   "group": "dairy",
+   "from": "Packed UHT milk, 1 L cartons",
+   "to": "Loose fresh milk",
+   "monthly_amount_family6": 41.1,
+   "unit": "l",
+   "price_from_rs": 359,
+   "price_to_rs": 218,
+   "saves_rs_month": 5795,
+   "extra_days": 5.5,
+   "how_worked_out": "only if the family buys packed milk now",
+   "price_source": "Carrefour.pk UHT page price on 15 Dec (Olper's/Nurpur Rs 359) and PBS line 8 Lahore",
+   "estimates": "Most families already buy loose milk; show this only if they say they buy packed."
+  },
+  {
+   "group": "dairy",
+   "from": "Packed milk, 275 ml packs (carton of 27)",
+   "to": "Loose fresh milk from the dairy",
+   "monthly_amount_family6": 41.1,
+   "unit": "l",
+   "price_from_rs": 323,
+   "price_to_rs": 240,
+   "saves_rs_month": 3411,
+   "extra_days": 3.2,
+   "how_worked_out": "only if the family buys packed milk now; Rs 2,400 / 7.425 L",
+   "price_source": "shop prices, 15 Dec 2026 (carton Rs 2,400, dairy Rs 240/L)",
+   "estimates": "In the app use the city's PBS loose milk price for 'to'."
+  },
+  {
+   "group": "dairy",
+   "from": "Packed milk, single 1 L cartons",
+   "to": "Same milk in a pack of 12",
+   "monthly_amount_family6": 41.1,
+   "unit": "l",
+   "price_from_rs": 367,
+   "price_to_rs": 333,
+   "saves_rs_month": 1397,
+   "extra_days": 1.3,
+   "how_worked_out": "same brand, bulk pack",
+   "price_source": "Carrefour.pk price on 15 Dec: Milkpak 1 L Rs 367, pack of 12 Rs 3,999",
+   "estimates": "Only if they buy packed milk."
+  },
+  {
+   "group": "protein",
+   "from": "Beef",
+   "to": "Chicken",
+   "monthly_amount_family6": 1.14,
+   "unit": "kg",
+   "price_from_rs": 1296,
+   "price_to_rs": 536,
+   "saves_rs_month": 866,
+   "extra_days": 0.8,
+   "how_worked_out": "beef kg a month x price gap",
+   "price_source": "PBS SPI week ended 10 Dec 2026, Lahore",
+   "estimates": "Chicken meat price = live price x 1.4 (dressing loss), an estimate; PBS lists only live chicken."
+  },
+  {
+   "group": "protein",
+   "from": "Mutton",
+   "to": "Chicken",
+   "monthly_amount_family6": 0.36,
+   "unit": "kg",
+   "price_from_rs": 2928,
+   "price_to_rs": 536,
+   "saves_rs_month": 861,
+   "extra_days": 0.8,
+   "how_worked_out": "mutton kg a month x price gap",
+   "price_source": "PBS SPI week ended 10 Dec 2026, Lahore",
+   "estimates": "Chicken meat = live x 1.4, estimate."
+  },
+  {
+   "group": "protein",
+   "from": "Beef, half of it",
+   "to": "Daal masoor",
+   "monthly_amount_family6": 0.57,
+   "unit": "kg",
+   "price_from_rs": 1296,
+   "price_to_rs": 245,
+   "saves_rs_month": 599,
+   "extra_days": 0.6,
+   "how_worked_out": "half the beef swapped kg for kg",
+   "price_source": "PBS SPI week ended 10 Dec 2026, Lahore"
+  },
+  {
+   "group": "spices",
+   "from": "Zeera powder (Shan)",
+   "to": "Whole zeera, ground at home",
+   "monthly_amount_family6": 0.09,
+   "unit": "kg",
+   "price_from_rs": 6500,
+   "price_to_rs": 1600,
+   "saves_rs_month": 441,
+   "extra_days": 0.4,
+   "how_worked_out": "grams x gap",
+   "price_source": "dsmonline.pk seen 11 Dec (Karachi)",
+   "estimates": "Grams are an estimate."
+  },
+  {
+   "group": "spices",
+   "from": "National chilli powder",
+   "to": "Store-brand chilli powder (Diamond)",
+   "monthly_amount_family6": 0.363,
+   "unit": "kg",
+   "price_from_rs": 1900,
+   "price_to_rs": 960,
+   "saves_rs_month": 341,
+   "extra_days": 0.3,
+   "how_worked_out": "grams a month x price per kg gap",
+   "price_source": "PBS line 27 (National 200 g, Lahore); Diamond price from dsmonline.pk seen 11 Dec (Karachi)"
+  },
+  {
+   "group": "rice and flour",
+   "from": "Basmati broken",
+   "to": "IRRI rice",
+   "monthly_amount_family6": 6.36,
+   "unit": "kg",
+   "price_from_rs": 218,
+   "price_to_rs": 167.64,
+   "saves_rs_month": 320,
+   "extra_days": 0.3,
+   "how_worked_out": "all rice kg x price gap",
+   "price_source": "PBS SPI week ended 10 Dec 2026, Lahore; IRRI price is the average of Islamabad, Rawalpindi and Faisalabad because Lahore has no IRRI price",
+   "estimates": "Assumes the family eats basmati broken now."
+  },
+  {
+   "group": "spices",
+   "from": "National haldi",
+   "to": "Store-brand haldi",
+   "monthly_amount_family6": 0.168,
+   "unit": "kg",
+   "price_from_rs": 2600,
+   "price_to_rs": 1100,
+   "saves_rs_month": 252,
+   "extra_days": 0.2,
+   "how_worked_out": "grams x gap",
+   "price_source": "dsmonline.pk seen 11 Dec (Karachi)",
+   "estimates": "Haldi grams a month are an estimate."
+  },
+  {
+   "group": "tea",
+   "from": "Lipton 190 g packet",
+   "to": "900 g pack (Lipton or Tapal Danedar economy)",
+   "monthly_amount_family6": 0.522,
+   "unit": "kg",
+   "price_from_rs": 2471,
+   "price_to_rs": 2050,
+   "saves_rs_month": 220,
+   "extra_days": 0.2,
+   "how_worked_out": "same tea, bigger pack",
+   "price_source": "PBS line 29 (Lahore) and Al-Fatah 900 g price (kitchen-items CSV, seen 11 Dec)"
+  },
+  {
+   "group": "spices",
+   "from": "Shan dhania powder",
+   "to": "Store-brand dhania",
+   "monthly_amount_family6": 0.168,
+   "unit": "kg",
+   "price_from_rs": 1650,
+   "price_to_rs": 980,
+   "saves_rs_month": 113,
+   "extra_days": 0.1,
+   "how_worked_out": "grams x gap",
+   "price_source": "dsmonline.pk seen 11 Dec (Karachi)",
+   "estimates": "Grams are an estimate."
+  },
+  {
+   "group": "protein",
+   "from": "Daal mash",
+   "to": "Daal chana",
+   "monthly_amount_family6": 0.3,
+   "unit": "kg",
+   "price_from_rs": 505,
+   "price_to_rs": 273,
+   "saves_rs_month": 70,
+   "extra_days": 0.1,
+   "how_worked_out": "kg for kg",
+   "price_source": "PBS SPI week ended 10 Dec 2026, Lahore"
+  }
+ ],
+ "use_less": [
+  {
+   "item": "Vegetable ghee",
+   "cut_pct": 25,
+   "monthly_amount_family6": 4.14,
+   "unit": "kg",
+   "price_rs": 630,
+   "saves_rs_month": 652,
+   "extra_days": 0.6,
+   "price_source": "PBS SPI week ended 10 Dec 2026, Lahore",
+   "note": "Also healthier. Ghee to oil saves nothing at today's Lahore prices (pouch Rs 630/kg, oil Rs 628/L)."
+  },
+  {
+   "item": "Sugar",
+   "cut_pct": 25,
+   "monthly_amount_family6": 7.68,
+   "unit": "kg",
+   "price_rs": 142,
+   "saves_rs_month": 273,
+   "extra_days": 0.3,
+   "price_source": "PBS SPI week ended 10 Dec 2026, Lahore"
+  },
+  {
+   "item": "Chicken",
+   "cut_pct": 25,
+   "monthly_amount_family6": 2.16,
+   "unit": "kg",
+   "price_rs": 536,
+   "saves_rs_month": 289,
+   "extra_days": 0.3,
+   "price_source": "PBS SPI week ended 10 Dec 2026, Lahore",
+   "note": "Chicken meat = live x 1.4, estimate."
+  }
+ ],
+ "no_saving_today": [
+  {
+   "swap": "Vegetable ghee to cooking oil",
+   "why": "Lahore 10 Dec: ghee pouch Rs 630/kg, oil tin Rs 628/L. Same money."
+  },
+  {
+   "swap": "Ghee 2.5 kg tin instead of 1 kg pouch",
+   "why": "Tin works out Rs 658/kg against pouch Rs 630/kg in PBS 10 Dec Lahore, so the tin is not cheaper."
+  },
+  {
+   "swap": "Fine or chakki atta to bag atta",
+   "why": "The app already prices atta from the 20 kg bag (Rs 141.5/kg), the cheapest form. Chakki atta costs more."
+  }
+ ],
+ "eat_out": {
+  "item": "Hotel plate: beef to daal",
+  "price_from": 318,
+  "price_to": 195,
+  "saves_per_plate": 123,
+  "price_source": "PBS SPI week ended 10 Dec 2026, Lahore"
+ }
+}

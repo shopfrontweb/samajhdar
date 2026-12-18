@@ -1,0 +1,8 @@
+{
+ "whatsapp_share": {
+  "format": "https://wa.me/?text=<URL-encoded text>",
+  "source": "WhatsApp FAQ \"How to use click to chat\"",
+  "source_url": "https://www.whatsapp.com/faq/en/general/26000030",
+  "note": "Leave the number out so the user picks the chat. Encode with encodeURIComponent."
+ }
+}

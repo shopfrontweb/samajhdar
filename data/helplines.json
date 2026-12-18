@@ -1,0 +1,44 @@
+{
+ "helplines": [
+  {
+   "name": "NCCIA cyber crime helpline",
+   "number": "1799",
+   "also": "Cyber Info App; nearest NCCIA circle",
+   "source": "Dawn, 26 Nov 2026",
+   "source_url": "https://www.dawn.com/news/2047061"
+  },
+  {
+   "name": "PTA complaints",
+   "number": "0800-55055",
+   "web": "https://complaint.pta.gov.pk/RegisterComplaint",
+   "note": "Report a fraud number to your mobile operator first",
+   "source": "pta.gov.pk Protect Yourself page (undated)"
+  },
+  {
+   "name": "BISP official SMS sender",
+   "number": "8171",
+   "note": "Only genuine BISP sender"
+  },
+  {
+   "name": "Punjab e-challan sender",
+   "number": "9915",
+   "note": "Only genuine Punjab e-challan sender"
+  },
+  {
+   "name": "FIA helpline",
+   "number": "1991",
+   "source": "Dawn, 8 Aug 2025"
+  },
+  {
+   "name": "SECP",
+   "number": "051-9214005",
+   "note": "Check licensed lenders",
+   "source": "SECP press release, 22 May 2025"
+  },
+  {
+   "name": "SBP consumer help",
+   "email": "cpd.helpdesk@sbp.org.pk",
+   "source": "pta.gov.pk Protect Yourself page"
+  }
+ ]
+}

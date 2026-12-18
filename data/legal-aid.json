@@ -1,0 +1,32 @@
+{
+ "contacts": [
+  {
+   "name": "District Legal Empowerment Committees (DLEC)",
+   "how": "Plain-paper request to the district and sessions judge with a CNIC copy; for people who cannot pay; civil, criminal and family cases; up to Rs 50,000 per case",
+   "where": "132 districts",
+   "source": "Dawn, 28 Jul 2025",
+   "source_url": "https://www.dawn.com/news/1927005"
+  },
+  {
+   "name": "Legal Aid Society, Sindh Legal Advisory Call Center (SLACC)",
+   "number": "0800-70806",
+   "how": "Free legal advice, 24/7, toll-free",
+   "where": "Sindh (calls from anywhere)",
+   "source": "las.org.pk",
+   "source_url": "https://www.las.org.pk/tenders"
+  },
+  {
+   "name": "NCCIA cyber crime",
+   "number": "1799",
+   "how": "Fake notices, blackmail, online fraud",
+   "source_url": "https://www.dawn.com/news/2047061"
+  },
+  {
+   "name": "Punjab e-stamping help",
+   "number": "042-111-22-22-77",
+   "how": "Questions on e-stamp papers, Mon to Sat 8 AM to 5 PM",
+   "source_url": "https://es.punjab-zameen.gov.pk/eStampBORPortal/ChallanFormView/HelpFAQs"
+  }
+ ],
+ "not_found": "No single national free legal-advice helpline for Punjab was found."
+}

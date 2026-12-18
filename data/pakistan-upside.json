@@ -1,0 +1,303 @@
+{
+ "screen": "Closing screen: \"Agar Pakistan samajhdar ho jaye\" / \"If Pakistan gets smarter with money\"",
+ "rules": [
+  "Show each figure with its source and year.",
+  "Word every figure as an estimate (\"studies estimate\", \"a survey estimates\").",
+  "Never add the figures together: they measure different things, cover different years and overlap.",
+  "Show strength as a small label: solid = official data or a peer study; rough = survey or old projection."
+ ],
+ "not_found": {
+  "en": "No study gives a GDP figure for Pakistan from better money skills, spotting scams or knowing legal rights on their own. The figures below are the closest published ones.",
+  "ru": "Koi study sirf paise ki samajh, fraud pehchanne ya qanooni huqooq jaanne se Pakistan ki GDP ka andaza nahi deti. Neeche qareeb tareen shaye shuda andaze hain."
+ },
+ "app_copy": {
+  "title": {
+   "en": "If Pakistan gets smarter with money",
+   "ru": "Agar Pakistan samajhdar ho jaye"
+  },
+  "lines": [
+   {
+    "en": "Studies estimate scams cost Pakistan about 2.5% of GDP a year.",
+    "ru": "Andaza hai ke fraud Pakistan ko har saal GDP ka taqreeban 2.5% nuqsan deta hai."
+   },
+   {
+    "en": "An IMF study estimated closing the gap between men and women could raise GDP by up to 30%.",
+    "ru": "IMF ke andaze se mard aurat ka farq khatam ho to GDP 30% tak barh sakti hai."
+   },
+   {
+    "en": "Only 2% of married women own land.",
+    "ru": "Sirf 2% shadi shuda auratein zameen ki malik hain."
+   },
+   {
+    "en": "Every family that knows the rules keeps more of its own money.",
+    "ru": "Har ghar jo qawaid jaanta hai, apna zyada paisa bachata hai."
+   }
+  ],
+  "footer": {
+   "en": "Estimates from published studies. Sources in the app.",
+   "ru": "Shaye shuda studies ke andaze. Hawale app mein."
+  }
+ },
+ "figures": [
+  {
+   "id": "scam_losses",
+   "topic": {
+    "en": "Losses to scams",
+    "ru": "Fraud ka nuqsan"
+   },
+   "text": {
+    "en": "A 2025 global survey estimates Pakistanis lose about $9.3 billion a year to scams, roughly 2.5% of GDP.",
+    "ru": "2025 ke ek aalmi survey ke andaze se Pakistani har saal taqreeban $9.3 arab fraud mein khote hain, yani GDP ka taqreeban 2.5%."
+   },
+   "strength": "rough",
+   "strength_why": "Survey-based estimate (46,000 adults in 42 markets), not official data. Treat as a size, not an exact number.",
+   "source": "Global Anti-Scam Alliance and Feedzai, Global State of Scams Report 2025 (via Profit)",
+   "url": "https://profit.pakistantoday.com.pk/2025/10/21/pakistan-loses-over-9-billion-to-financial-scams-annually-2-5-of-gdp-says-global-anti-scam-report/",
+   "date": "2025-10-21"
+  },
+  {
+   "id": "scam_losses_imf",
+   "topic": {
+    "en": "Losses to scams",
+    "ru": "Fraud ka nuqsan"
+   },
+   "text": {
+    "en": "An IMF and World Bank paper also puts cyber-enabled fraud in Pakistan at about 2.5% of GDP.",
+    "ru": "IMF aur World Bank ke ek paper mein bhi Pakistan mein online fraud ka nuqsan GDP ka taqreeban 2.5% bataya gaya."
+   },
+   "strength": "rough",
+   "strength_why": "Reported by a news site; the method behind the figure is not given. Use only as support for the line above.",
+   "source": "IMF-World Bank \"Bangkok Blueprint in Action\" (via PhoneWorld)",
+   "url": "https://www.phoneworld.com.pk/cyber-enabled-fraud-pakistan-2-5-percent-gdp-imf-world-bank/",
+   "date": "2026-10-15"
+  },
+  {
+   "id": "digital_finance",
+   "topic": {
+    "en": "Using formal and digital money",
+    "ru": "Rasmi aur digital paisa"
+   },
+   "text": {
+    "en": "An earlier McKinsey study, cited by the State Bank, estimated wider use of digital finance could add about 7% to Pakistan's GDP (about $36 billion) and 4 million jobs over 2016 to 2025.",
+    "ru": "State Bank ke hawale se McKinsey ki ek pichli study ne andaza lagaya ke digital finance ka zyada istemal 2016 se 2025 tak Pakistan ki GDP mein taqreeban 7% (taqreeban $36 arab) aur 40 lakh naukriyan barha sakta tha."
+   },
+   "strength": "rough",
+   "strength_why": "A projection made in 2016 for a period that has ended. Say \"a study estimated\", never \"will\".",
+   "source": "McKinsey Global Institute, cited in SBP report (via ProPakistani)",
+   "url": "https://propakistani.pk/2018/10/19/digitization-in-pakistan-can-generate-36-billion-4-million-jobs-by-2025/",
+   "date": "2018-10-19"
+  },
+  {
+   "id": "gender_gap",
+   "topic": {
+    "en": "Women in the economy",
+    "ru": "Maeeshat mein auratein"
+   },
+   "text": {
+    "en": "An IMF study estimated that closing the gender gap could raise Pakistan's GDP by up to 30%.",
+    "ru": "IMF ki ek study ke andaze se mardon aur auraton ka farq khatam ho to Pakistan ki GDP 30% tak barh sakti hai."
+   },
+   "strength": "rough",
+   "strength_why": "Covers women working and earning in general, not only land or money skills. A big-picture upper estimate from 2018.",
+   "source": "IMF, \"Pursuing Women's Economic Empowerment\" (via Dawn)",
+   "url": "https://dawn.com/news/1411494/closing-gender-gap-to-boost-pakistans-gdp-by-30pc-imf-study",
+   "date": "2018-06-02"
+  },
+  {
+   "id": "accounts",
+   "topic": {
+    "en": "Bank accounts today",
+    "ru": "Aaj bank accounts"
+   },
+   "text": {
+    "en": "64% of adults had a bank account in 2023, up from 16% in 2015. The State Bank aims for 75% by 2028 and to cut the gap between men and women from 34% to 25%.",
+    "ru": "2023 mein 64% baligh logon ka bank account tha, 2015 mein sirf 16%. State Bank ka hadaf 2028 tak 75% aur mard aurat ka farq 34% se 25% karna hai."
+   },
+   "strength": "solid",
+   "strength_why": "Official State Bank strategy figures.",
+   "source": "SBP National Financial Inclusion Strategy 2024-28 (via Business Recorder)",
+   "url": "https://www.brecorder.com/news/40342500/sbp-aims-to-achieve-75-financial-inclusion-by-2028",
+   "date": "2025-01-13"
+  },
+  {
+   "id": "accounts_2025",
+   "topic": {
+    "en": "Bank accounts today",
+    "ru": "Aaj bank accounts"
+   },
+   "text": {
+    "en": "By December 2025, 103 million people had an account, but fewer than 40 million of them were women.",
+    "ru": "December 2025 tak 10.3 crore logon ka account tha, lekin un mein auratein 4 crore se kam thin."
+   },
+   "strength": "solid",
+   "strength_why": "Counts of unique depositors from banks and wallets, reported by Dawn.",
+   "source": "Dawn, \"Reevaluating financial inclusion\"",
+   "url": "https://www.dawn.com/news/1991279/reevaluating-financial-inclusion",
+   "date": "2026-04-13"
+  },
+  {
+   "id": "literacy",
+   "topic": {
+    "en": "Money skills",
+    "ru": "Paise ki samajh"
+   },
+   "text": {
+    "en": "Only about 26% of adults in Pakistan are financially literate.",
+    "ru": "Pakistan mein sirf taqreeban 26% baligh log paise ke maamlaat samajhte hain."
+   },
+   "strength": "rough",
+   "strength_why": "From the S&P global survey run in 2014, quoted in 2022. Old, but the most cited figure.",
+   "source": "S&P Global FinLit Survey (via Dawn)",
+   "url": "https://www.dawn.com/news/1724272",
+   "date": "2022-12-02"
+  },
+  {
+   "id": "women_land",
+   "topic": {
+    "en": "Women and land",
+    "ru": "Auratein aur zameen"
+   },
+   "text": {
+    "en": "About 2% of married women own land, and 97% have never inherited land or a house.",
+    "ru": "Taqreeban 2% shadi shuda auratein zameen ki malik hain, aur 97% ko kabhi zameen ya ghar wirasat mein nahi mila."
+   },
+   "strength": "solid",
+   "strength_why": "Survey-based figures for ever-married women aged 15 to 49, reported from an SDPI study.",
+   "source": "SDPI study (via Bol News)",
+   "url": "https://bolnews.com/pakistan/only-2-of-pakistani-women-own-land-study-finds",
+   "date": "2026-09-06"
+  },
+  {
+   "id": "land_records_daughters",
+   "topic": {
+    "en": "Women and land",
+    "ru": "Auratein aur zameen"
+   },
+   "text": {
+    "en": "When Punjab put land records online, daughters became more likely to inherit and keep land: up 8.7 points from 12.9%, a rise of over 50%.",
+    "ru": "Jab Punjab ne zameen ka record computer par kiya, betiyon ke wirasat le kar zameen rakhne ka imkaan 12.9% se 8.7 point barh gaya, yani 50% se zyada."
+   },
+   "strength": "solid",
+   "strength_why": "Peer researchers using household surveys; the authors call it preliminary and also note some bad side effects.",
+   "source": "IGC blog by Beg, Field and others",
+   "url": "https://www.theigc.org/blogs/gender-equality/strengthening-womens-property-rights-pakistan",
+   "date": "2025-12-12"
+  },
+  {
+   "id": "land_records_income",
+   "topic": {
+    "en": "Safe property records",
+    "ru": "Mehfooz property record"
+   },
+   "text": {
+    "en": "After digitised land records, landowning families in Punjab rented out more land and their total income rose about 22%, most for the poorest.",
+    "ru": "Zameen ka record digital hone ke baad Punjab ke zameen wale gharon ne zyada zameen kiraye par di aur un ki kul aamdani taqreeban 22% barhi, sab se zyada ghareebon ki."
+   },
+   "strength": "solid",
+   "strength_why": "Academic study with a comparison group; one province, one reform.",
+   "source": "Sabrin Beg, \"Digitization and Development\" (MPRA paper)",
+   "url": "https://mpra.ub.uni-muenchen.de/108115/1/MPRA_paper_108115.pdf",
+   "date": "2021"
+  },
+  {
+   "id": "sme_credit",
+   "topic": {
+    "en": "Small business loans",
+    "ru": "Chhote karobar ke qarz"
+   },
+   "text": {
+    "en": "Small businesses get only about 7% of bank lending to the private sector. The government aims for 10% and 750,000 small business borrowers, up from 310,000, within two years.",
+    "ru": "Chhote karobar ko private sector ke bank qarzon ka sirf taqreeban 7% milta hai. Hukoomat ka hadaf do saal mein 10% aur 3.1 lakh se 7.5 lakh karobari borrowers hai."
+   },
+   "strength": "solid",
+   "strength_why": "Government figures announced by the Prime Minister.",
+   "source": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-targets-sharp-rise-in-bank-lending-to-smes-over-next-two-years-2650408",
+   "date": "2026-07-10"
+  },
+  {
+   "id": "justice",
+   "topic": {
+    "en": "Legal rights",
+    "ru": "Qanooni huqooq"
+   },
+   "text": {
+    "en": "Pakistan ranks 130th of 143 countries on the 2025 Rule of Law Index, and 129th for civil justice.",
+    "ru": "2025 ke Rule of Law Index mein Pakistan 143 mulkon mein 130wein aur civil insaaf mein 129wein number par hai."
+   },
+   "strength": "solid",
+   "strength_why": "A published index rank, not a money figure.",
+   "source": "World Justice Project Rule of Law Index 2025 (via Express Tribune)",
+   "url": "https://tribune.com.pk/story/2638140/justice-lost-in-indices",
+   "date": "2026-11-02"
+  }
+ ],
+ "opportunities": [
+  {
+   "text": {
+    "en": "More families save and borrow through banks and wallets instead of cash and informal lenders.",
+    "ru": "Zyada ghar cash aur ghair rasmi qarz ki jagah bank aur wallet se bachat aur qarz karein."
+   },
+   "links": [
+    "accounts",
+    "digital_finance"
+   ]
+  },
+  {
+   "text": {
+    "en": "Fewer rupees lost to fake calls, loan apps and fake notices, so money stays in homes and shops.",
+    "ru": "Jaali calls, loan apps aur jaali notices mein kam paisa doobe, aur paisa gharon aur dukanon mein rahe."
+   },
+   "links": [
+    "scam_losses"
+   ]
+  },
+  {
+   "text": {
+    "en": "Daughters and widows keep the land they inherit, which gives them a safety net and a say at home.",
+    "ru": "Betiyan aur bewa apni wirasati zameen rakh sakein, jo unhein sahara aur ghar mein awaaz deti hai."
+   },
+   "links": [
+    "women_land",
+    "land_records_daughters"
+   ]
+  },
+  {
+   "text": {
+    "en": "Clear, safe property records let families rent out or use their land, and earn more.",
+    "ru": "Saaf aur mehfooz property record se ghar zameen kiraye par de ya istemal kar ke zyada kama sakein."
+   },
+   "links": [
+    "land_records_income"
+   ]
+  },
+  {
+   "text": {
+    "en": "More women earn and run businesses.",
+    "ru": "Zyada auratein kamayein aur karobar chalayein."
+   },
+   "links": [
+    "gender_gap",
+    "accounts_2025"
+   ]
+  },
+  {
+   "text": {
+    "en": "Small shops get bank loans to grow instead of paying high informal interest.",
+    "ru": "Chhoti dukanein mehenga ghair rasmi sood dene ki jagah bank qarz le kar barhein."
+   },
+   "links": [
+    "sme_credit"
+   ]
+  },
+  {
+   "text": {
+    "en": "People who know their rights lose fewer cases, deposits and tokens.",
+    "ru": "Apne huqooq jaanne wale log kam mukadme, security aur bayana khote hain."
+   },
+   "links": [
+    "justice"
+   ]
+  }
+ ]
+}

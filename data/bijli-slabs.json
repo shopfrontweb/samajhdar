@@ -1,0 +1,129 @@
+{
+ "source": "NEPRA consumer tariff slabs from February 2026 billing (same for all ex-WAPDA DISCOs and K-Electric)",
+ "winter_per_unit_adders_rs": {
+  "fuel_adjustment": 2.86,
+  "quarterly_adjustment": 1.1948
+ },
+ "gst": 0.18,
+ "protected_rule": "Protected only if each of the last 6 bills was 200 units or less. Non-protected slabs bill all units at the slab's rate.",
+ "slabs": {
+  "lifeline": [
+   {
+    "from": 0,
+    "to": 50,
+    "rs_per_unit": 3.95,
+    "fixed_rs_per_kw_month": 0
+   },
+   {
+    "from": 51,
+    "to": 100,
+    "rs_per_unit": 7.74,
+    "fixed_rs_per_kw_month": 0
+   }
+  ],
+  "protected": [
+   {
+    "from": 1,
+    "to": 100,
+    "rs_per_unit": 10.54,
+    "fixed_rs_per_kw_month": 200
+   },
+   {
+    "from": 101,
+    "to": 200,
+    "rs_per_unit": 13.01,
+    "fixed_rs_per_kw_month": 300
+   }
+  ],
+  "non_protected": [
+   {
+    "from": 1,
+    "to": 100,
+    "rs_per_unit": 22.44,
+    "fixed_rs_per_kw_month": 275
+   },
+   {
+    "from": 101,
+    "to": 200,
+    "rs_per_unit": 28.91,
+    "fixed_rs_per_kw_month": 300
+   },
+   {
+    "from": 201,
+    "to": 300,
+    "rs_per_unit": 33.1,
+    "fixed_rs_per_kw_month": 350
+   },
+   {
+    "from": 301,
+    "to": 400,
+    "rs_per_unit": 36.46,
+    "fixed_rs_per_kw_month": 400
+   },
+   {
+    "from": 401,
+    "to": 500,
+    "rs_per_unit": 38.95,
+    "fixed_rs_per_kw_month": 500
+   },
+   {
+    "from": 501,
+    "to": 600,
+    "rs_per_unit": 40.22,
+    "fixed_rs_per_kw_month": 675
+   },
+   {
+    "from": 601,
+    "to": 700,
+    "rs_per_unit": 41.85,
+    "fixed_rs_per_kw_month": 675
+   },
+   {
+    "from": 701,
+    "to": null,
+    "rs_per_unit": 47.2,
+    "fixed_rs_per_kw_month": 675
+   }
+  ]
+ },
+ "january_2027_status": {
+  "summary": "No notification yet in the sources below on 2027 base rates or the 200-unit rule. Keep these slabs and show \"rates may change in January\".",
+  "items": [
+   {
+    "what": "200-unit subsidy to be limited to BISP-registered or lower-income homes from 1 Jan 2027",
+    "status": "being prepared, not final",
+    "date": "2026-12-11",
+    "source": "ProPakistani",
+    "source_url": "https://propakistani.pk/2026/12/11/govt-to-implement-income-based-electricity-subsidies/",
+    "detail": "7 million of 38 million consumers registered so far."
+   },
+   {
+    "what": "IMF may let the 200-unit subsidy run to 30 Jun 2027",
+    "status": "news report, conflicts with the above",
+    "date": "2026-11-08",
+    "source": "Daily Times",
+    "source_url": "https://dailytimes.com.pk/1578386/power-tariff-up-by-rs-2-37-per-unit-despite-imf-nod-for-consumer-subsidy/"
+   },
+   {
+    "what": "Raise the protected limit from 200 to 250 units",
+    "status": "option raised by the Power Minister in the Senate on 27 Oct 2026; no decision or notification as of 8 Dec",
+    "date": "2026-12-08",
+    "source": "Prime Updates",
+    "source_url": "https://primeupdates.pk/electricity-protected-limit-250-units/"
+   },
+   {
+    "what": "Annual rebasing of base tariff for 2027",
+    "status": "expected in January (one report says 15 Jan); no consumer slab rates published",
+    "source": "news report"
+   }
+  ]
+ },
+ "winter_per_unit_adders_status": {
+  "fuel_adjustment_2_86": "Notified 9 Dec 2026 for December 2026 to February 2027 bills; all DISCOs and K-Electric (Dawn)",
+  "quarterly_adjustment_1_1948": "Notified 11 Dec 2026 for December 2026 to February 2027 bills; lifeline and prepaid consumers exempt (Dawn)",
+  "sources": [
+   "https://dawn.com/news/2050084",
+   "https://www.dawn.com/news/2050457/nepra-notifies-fresh-rs119-per-unit-hike"
+  ]
+ }
+}

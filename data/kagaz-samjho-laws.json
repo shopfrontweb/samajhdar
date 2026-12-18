@@ -1,0 +1,893 @@
+{
+ "section": "Kagaz Samjho (inside Scam ya Sach?): common laws in simple words",
+ "scope": "The app does not read anyone's papers. It explains common laws and rules people get confused by and lose money or property over. All text is written ahead; no AI, no upload, no backend.",
+ "card_layout": [
+  "title",
+  "rule (the law in simple words)",
+  "mistake (how people lose money)",
+  "red_flags",
+  "what_to_do",
+  "help",
+  "disclaimer"
+ ],
+ "disclaimer": {
+  "en": "This is a simple explanation, not legal advice. For a decision, ask a lawyer or the free legal help below.",
+  "ru": "Yeh sirf asaan wazahat hai, qanooni mashwara nahi. Faisle se pehle wakeel ya muft qanooni madad se poochein."
+ },
+ "help": {
+  "dlec": {
+   "en": "Free lawyer if you cannot pay: plain-paper request to the district and sessions judge with a CNIC copy (DLEC, 132 districts).",
+   "ru": "Fees na de sakein to muft wakeel: district and sessions judge ke naam saade kaghaz par darkhwast aur CNIC copy (DLEC, 132 districts)."
+  },
+  "slacc": {
+   "en": "Legal Aid Society helpline 0800-70806, free advice by phone, 24/7.",
+   "ru": "Legal Aid Society helpline 0800-70806, phone par muft mashwara, 24 ghante."
+  },
+  "nccia": {
+   "en": "NCCIA cyber crime 1799 for online fraud, fake notices and blackmail.",
+   "ru": "NCCIA cyber crime 1799: online fraud, jaali notice, blackmail."
+  },
+  "estamp": {
+   "en": "Punjab e-stamping help 042-111-22-22-77, Mon to Sat 8 AM to 5 PM.",
+   "ru": "Punjab e-stamp help 042-111-22-22-77, peer se hafta 8 se 5."
+  },
+  "women_ombud": {
+   "en": "Ombudsperson Punjab, under the Punjab Enforcement of Women's Property Rights Act 2021, for a woman denied her property.",
+   "ru": "Ombudsperson Punjab, Women's Property Rights Act 2021 ke tehat, jis aurat ko us ki jaidad na di jaye."
+  },
+  "nadra_sfu": {
+   "en": "NADRA Succession Facilitation Units at 186 NADRA centres, for the succession certificate.",
+   "ru": "NADRA ke 186 centres par Succession Facilitation Units, warasat certificate ke liye."
+  },
+  "plra": {
+   "en": "PLRA Arazi Record Centre in your tehsil for Fard, intiqal and the Green Property Certificate.",
+   "ru": "Apni tehsil ka PLRA Arazi Record Centre: Fard, intiqal aur Green Property Certificate."
+  },
+  "secp": {
+   "en": "SECP list of licensed lenders, and SECP complaints for loan apps.",
+   "ru": "SECP ki license wali companies ki list, aur loan app ki shikayat SECP ko."
+  },
+  "consumer_court": {
+   "en": "District Consumer Court (Punjab), headed by a district judge.",
+   "ru": "District Consumer Court (Punjab), district judge ki sarbarahi mein."
+  }
+ },
+ "laws": [
+  {
+   "id": "inheritance",
+   "title": {
+    "en": "Inheritance (wirasat) and women's share",
+    "ru": "Wirasat aur auraton ka hissa"
+   },
+   "who": {
+    "en": "Every family after a death, especially daughters, sisters and widows.",
+    "ru": "Har ghar mein maut ke baad, khaas kar betiyan, behnein aur bewa."
+   },
+   "rule": [
+    {
+     "en": "Every heir gets a share fixed by Islamic law the moment the person dies. Nobody \"gives\" it; it is already theirs.",
+     "ru": "Har waris ka hissa maut ke waqt hi Islami qanoon se tay ho jata hai. Koi \"deta\" nahi, woh pehle se us ka hai."
+    },
+    {
+     "en": "Daughters always inherit. A son gets twice a daughter's share.",
+     "ru": "Betiyan hamesha waris hain. Bete ko beti se double hissa milta hai."
+    },
+    {
+     "en": "Depriving a woman of her inheritance by force or trick is a crime (PPC 498-A): 5 to 10 years in jail and a Rs 1 million fine.",
+     "ru": "Aurat ko dhoke ya zor se wirasat se mehroom karna jurm hai (PPC 498-A): 5 se 10 saal qaid aur Rs 10 lakh jurmana."
+    },
+    {
+     "en": "The Federal Shariat Court ruled in March 2025 that customs denying women inheritance have no legal force.",
+     "ru": "Federal Shariat Court ne March 2025 mein kaha ke auraton ko wirasat na dene wale riwaj ki koi qanooni haisiyat nahi."
+    }
+   ],
+   "mistake": {
+    "en": "Women are pushed to \"give up\" their share for brothers (haq bakhshwana), or sign papers they did not read. Families also delay the intiqal for years, and someone sells the land meanwhile.",
+    "ru": "Auraton se bhaiyon ke liye hissa \"maaf\" karwaya jata hai (haq bakhshwana), ya bina parhe kaghaz sign karwaye jate hain. Ghar wale saalon intiqal nahi karwate aur is dauran koi zameen bech deta hai."
+   },
+   "red_flags": [
+    {
+     "en": "\"Sign here, it's only a formality\" right after a death",
+     "ru": "Maut ke foran baad \"bas sign kar do, formality hai\""
+    },
+    {
+     "en": "Daughters' names missing from the inheritance intiqal",
+     "ru": "Wirasat ke intiqal mein betiyon ke naam nahi"
+    },
+    {
+     "en": "A small cash payment offered \"instead of\" the share",
+     "ru": "Hisse ki \"jagah\" thore se paise"
+    },
+    {
+     "en": "A jirga deciding a woman's share",
+     "ru": "Jirga aurat ka hissa tay kare"
+    }
+   ],
+   "what_to_do": [
+    {
+     "en": "Get the succession certificate from NADRA. It lists every legal heir.",
+     "ru": "NADRA se succession certificate banwayein. Is mein har qanooni waris ka naam hota hai."
+    },
+    {
+     "en": "Check the inheritance intiqal at the Arazi Record Centre and make sure every heir is on it.",
+     "ru": "Arazi Record Centre par wirasat ka intiqal check karein ke har waris ka naam ho."
+    },
+    {
+     "en": "Never sign a \"release\" of your share under pressure. You can take your share and gift it later if you want.",
+     "ru": "Dabao mein hissa chhorne ka kaghaz sign na karein. Chahein to hissa le kar baad mein tohfa de sakti hain."
+    },
+    {
+     "en": "In Punjab, a woman denied her property can complain to the Ombudsperson. The DC must report in 15 days and orders come in about 60 days.",
+     "ru": "Punjab mein jaidad na milne par aurat Ombudsperson ko shikayat kar sakti hai. DC 15 din mein report deta hai aur faisla taqreeban 60 din mein."
+    }
+   ],
+   "help": [
+    "women_ombud",
+    "nadra_sfu",
+    "plra",
+    "dlec",
+    "slacc"
+   ],
+   "sources": [
+    {
+     "what": "Federal Shariat Court ruling on denying women inheritance",
+     "url": "https://www.dawn.com/news/1899075/depriving-women-of-their-inheritance-is-un-islamic-shariat-court-rules",
+     "date": "2025-03-20"
+    },
+    {
+     "what": "PPC 498-A penalty (secondary)",
+     "url": "https://en.wikipedia.org/wiki/Inheritance_law_in_Pakistan"
+    },
+    {
+     "what": "Punjab Enforcement of Women's Property Rights Act 2021 (PCSW)",
+     "url": "https://pcsw.punjab.gov.pk/node/536"
+    },
+    {
+     "what": "NADRA succession certificate at any of 186 units",
+     "url": "https://tribune.com.pk/story/2559788/nadra-simplifies-succession-certificate-process",
+     "date": "2025-08-05"
+    },
+    {
+     "what": "Fixed shares with worked examples",
+     "url": "https://kins.edu.pk/wp-content/uploads/2026/07/Islamic-Inheritance-Faraid-Complete-Guide-Quran-Hadith-Examples.pdf",
+     "date": "undated, uploaded Jul 2026"
+    }
+   ],
+   "disclaimer": {
+    "en": "This is a simple explanation, not legal advice. For a decision, ask a lawyer or the free legal help below.",
+    "ru": "Yeh sirf asaan wazahat hai, qanooni mashwara nahi. Faisle se pehle wakeel ya muft qanooni madad se poochein."
+   }
+  },
+  {
+   "id": "property_transfer",
+   "title": {
+    "en": "Buying property: registry, intiqal, Fard and stamp paper",
+    "ru": "Property khareedna: registry, intiqal, Fard aur stamp paper"
+   },
+   "who": {
+    "en": "Anyone buying a plot, house or land.",
+    "ru": "Jo bhi plot, ghar ya zameen khareede."
+   },
+   "rule": [
+    {
+     "en": "A stamp paper or iqrarnama is only a promise to sell. You become the owner only when the sale is registered (registry) or the intiqal is entered in your name.",
+     "ru": "Stamp paper ya iqrarnama sirf bechne ka wada hai. Aap malik tab bante hain jab registry ho ya intiqal aap ke naam ho."
+    },
+    {
+     "en": "In Punjab, since 1 Jul 2026, every transfer of property needs a Green Property Certificate from PLRA. Surveyors check ownership and possession, and a 15-day public notice invites objections.",
+     "ru": "Punjab mein 1 Jul 2026 se har property transfer ke liye PLRA ka Green Property Certificate zaroori hai. Surveyor milkiyat aur qabza check karta hai, aur 15 din ka public notice etiraz ke liye lagta hai."
+    },
+    {
+     "en": "The Fard for sale now carries the buyer's name and CNIC, so one Fard cannot be used twice.",
+     "ru": "Bechne wali Fard par ab buyer ka naam aur CNIC hota hai, taake ek Fard do baar na chale."
+    }
+   ],
+   "mistake": {
+    "en": "People pay the full price on a stamp paper and never get the registry or intiqal. Years later the seller sells again, dies, or his heirs refuse, and the buyer has only a court case.",
+    "ru": "Log stamp paper par poori qeemat de dete hain aur registry ya intiqal nahi karwate. Saalon baad seller dobara bech deta hai, faut ho jata hai, ya us ke waris inkar kar dete hain, aur buyer ke paas sirf mukadma bachta hai."
+   },
+   "red_flags": [
+    {
+     "en": "\"Registry later, pay full amount now\"",
+     "ru": "\"Registry baad mein, poori raqam abhi\""
+    },
+    {
+     "en": "Seller's name or father's name differs from the Fard",
+     "ru": "Seller ya walid ka naam Fard se mukhtalif"
+    },
+    {
+     "en": "Seller won't come to the Arazi Record Centre in person",
+     "ru": "Seller khud Arazi Record Centre aane ko tayyar nahi"
+    },
+    {
+     "en": "Price far below the area rate",
+     "ru": "Ilaqe ke rate se bohat kam qeemat"
+    }
+   ],
+   "what_to_do": [
+    {
+     "en": "Get a fresh Fard and match it with the seller's CNIC.",
+     "ru": "Nayi Fard nikalwayein aur seller ke CNIC se milayein."
+    },
+    {
+     "en": "Keep most of the money until the registry or intiqal is in your name.",
+     "ru": "Zyada raqam registry ya intiqal aap ke naam hone tak rok kar rakhein."
+    },
+    {
+     "en": "Pay through the bank and keep receipts.",
+     "ru": "Bank se payment karein aur raseedein rakhein."
+    }
+   ],
+   "help": [
+    "plra",
+    "estamp",
+    "dlec",
+    "slacc"
+   ],
+   "example_paper": "kagaz-samples/2-bayana-iqrarnama.txt",
+   "sources": [
+    {
+     "what": "Green Property Certificate mandatory",
+     "url": "https://tribune.com.pk/story/2615842/green-property-certificate-made-must",
+     "date": "2026-07-01"
+    },
+    {
+     "what": "Buyer name and CNIC on Fard Baraye Bay",
+     "url": "https://arynews.tv/punjab-makes-buyer-name-cnic-mandatory-on-fard-baraye-bay",
+     "date": "Jan 2026"
+    },
+    {
+     "what": "Registration Act 2026 (biometric checks) passed by Punjab Assembly, awaiting governor",
+     "url": "https://propakistani.pk/2026/05/12/punjab-to-make-biometric-verification-mandatory-for-property-documents/",
+     "date": "2026-05-12"
+    },
+    {
+     "what": "Transfer of Property Act (PLRA copy)",
+     "url": "https://punjab-zameen.gov.pk/Documents/LawsAndRules/TRANSFER  PROPERTY Act.pdf"
+    }
+   ],
+   "disclaimer": {
+    "en": "This is a simple explanation, not legal advice. For a decision, ask a lawyer or the free legal help below.",
+    "ru": "Yeh sirf asaan wazahat hai, qanooni mashwara nahi. Faisle se pehle wakeel ya muft qanooni madad se poochein."
+   }
+  },
+  {
+   "id": "bayana",
+   "title": {
+    "en": "Bayana (token money) and iqrarnama",
+    "ru": "Bayana aur iqrarnama"
+   },
+   "who": {
+    "en": "Buyers and sellers of plots, houses and cars.",
+    "ru": "Plot, ghar aur gaari ke khareedar aur bechne wale."
+   },
+   "rule": [
+    {
+     "en": "The iqrarnama decides what happens to the token if one side backs out. Whatever it says is what a court will look at first.",
+     "ru": "Iqrarnama tay karta hai ke koi peeche hata to bayana ka kya hoga. Court pehle yehi dekhti hai."
+    },
+    {
+     "en": "A common fair deal: if the buyer backs out the token is lost; if the seller backs out he returns it double.",
+     "ru": "Aam insaaf wala sauda: buyer hate to bayana gaya, seller hate to double wapas."
+    },
+    {
+     "en": "In Punjab, stamp papers are e-stamps. Anyone can check one online by its number.",
+     "ru": "Punjab mein stamp paper e-stamp hain. Koi bhi number se online check kar sakta hai."
+    }
+   ],
+   "mistake": {
+    "en": "Buyers sign a paper where only they can lose money, with no fixed date for the transfer, so the seller can wait for a better price.",
+    "ru": "Buyer aisa kaghaz sign karte hain jis mein nuqsan sirf un ka ho aur intiqal ki tareekh fix na ho, to seller behtar qeemat ka intezar kar sakta hai."
+   },
+   "red_flags": [
+    {
+     "en": "Only the buyer loses money if the deal breaks",
+     "ru": "Deal tootne par sirf buyer ka nuqsan"
+    },
+    {
+     "en": "\"Date of transfer will be fixed by the seller\"",
+     "ru": "\"Intiqal ki tareekh seller tay karega\""
+    },
+    {
+     "en": "No e-stamp number",
+     "ru": "E-stamp number nahi"
+    }
+   ],
+   "what_to_do": [
+    {
+     "en": "Write a fixed transfer date and the double-back rule.",
+     "ru": "Pakki tareekh aur double wapsi ki shart likhwayein."
+    },
+    {
+     "en": "Check the e-stamp number online.",
+     "ru": "E-stamp number online check karein."
+    },
+    {
+     "en": "Pay the token by bank.",
+     "ru": "Bayana bank se dein."
+    }
+   ],
+   "help": [
+    "estamp",
+    "dlec",
+    "slacc"
+   ],
+   "example_paper": "kagaz-samples/2-bayana-iqrarnama.txt",
+   "sources": [
+    {
+     "what": "Punjab e-stamping help and verification",
+     "url": "https://es.punjab-zameen.gov.pk/eStampBORPortal/ChallanFormView/HelpFAQs"
+    }
+   ],
+   "disclaimer": {
+    "en": "This is a simple explanation, not legal advice. For a decision, ask a lawyer or the free legal help below.",
+    "ru": "Yeh sirf asaan wazahat hai, qanooni mashwara nahi. Faisle se pehle wakeel ya muft qanooni madad se poochein."
+   }
+  },
+  {
+   "id": "power_of_attorney",
+   "title": {
+    "en": "Power of attorney (mukhtar nama) fraud",
+    "ru": "Mukhtar nama ka fraud"
+   },
+   "who": {
+    "en": "Overseas Pakistanis, elderly owners, and anyone buying from an \"attorney\".",
+    "ru": "Bahir rehne wale Pakistani, buzurg malik, aur jo \"mukhtar\" se khareede."
+   },
+   "rule": [
+    {
+     "en": "A mukhtar nama lets someone act for the owner. Ordinary authority ends when the owner dies or cancels it.",
+     "ru": "Mukhtar nama kisi ko malik ki jagah kaam karne deta hai. Aam ikhtiyar malik ki maut ya mansookhi par khatam ho jata hai."
+    },
+    {
+     "en": "An attorney cannot sell the owner's property to himself or his relatives without the owner's special permission (Supreme Court, 2024 and 2026).",
+     "ru": "Mukhtar malik ki khaas ijazat ke baghair jaidad apne ya rishtedaron ke naam nahi kar sakta (Supreme Court, 2024 aur 2026)."
+    },
+    {
+     "en": "A management power of attorney does not give the right to sell unless sale is written in it.",
+     "ru": "Dekh bhaal wala mukhtar nama bechne ka haq nahi deta jab tak bechna us mein likha na ho."
+    }
+   ],
+   "mistake": {
+    "en": "Owners abroad give a wide mukhtar nama to a relative, who sells to his own family cheap. Buyers pay an attorney whose owner has died or cancelled the paper.",
+    "ru": "Bahir rehne wale kisi rishtedar ko bara mukhtar nama de dete hain, jo sasti qeemat par apne ghar walon ko bech deta hai. Buyer aise mukhtar ko paise de dete hain jis ka malik faut ho chuka ya kaghaz cancel kar chuka."
+   },
+   "red_flags": [
+    {
+     "en": "You can't speak to the real owner",
+     "ru": "Asal malik se baat nahi ho sakti"
+    },
+    {
+     "en": "The buyer is the attorney's son or brother",
+     "ru": "Khareedar mukhtar ka beta ya bhai"
+    },
+    {
+     "en": "Cash only, below market price",
+     "ru": "Sirf cash, market se kam qeemat"
+    },
+    {
+     "en": "Very old mukhtar nama",
+     "ru": "Bohat purana mukhtar nama"
+    }
+   ],
+   "what_to_do": [
+    {
+     "en": "Give a special mukhtar nama for one task and one property, not a general one.",
+     "ru": "Aam ki jagah sirf ek kaam aur ek property ka khaas mukhtar nama dein."
+    },
+    {
+     "en": "Cancel it in writing when the job is done and tell the Sub-Registrar and the attorney.",
+     "ru": "Kaam khatam hone par likh kar cancel karein aur Sub-Registrar aur mukhtar ko batayein."
+    },
+    {
+     "en": "As a buyer, call the owner yourself and pay into the owner's bank account.",
+     "ru": "Buyer ho to malik se khud baat karein aur malik ke bank account mein payment karein."
+    },
+    {
+     "en": "Overseas owners can make one through NADRA and the Foreign Office online service.",
+     "ru": "Bahir rehne wale NADRA aur Foreign Office ki online service se bana sakte hain."
+    }
+   ],
+   "help": [
+    "plra",
+    "dlec",
+    "slacc"
+   ],
+   "sources": [
+    {
+     "what": "Power of attorney guide with 2024-2026 Supreme Court cases (law firm)",
+     "url": "https://joshandmakinternational.com/a-review-of-recent-case-law-on-power-of-attorney-in-pakistan/",
+     "date": "modified 2026-09-04"
+    }
+   ],
+   "disclaimer": {
+    "en": "This is a simple explanation, not legal advice. For a decision, ask a lawyer or the free legal help below.",
+    "ru": "Yeh sirf asaan wazahat hai, qanooni mashwara nahi. Faisle se pehle wakeel ya muft qanooni madad se poochein."
+   }
+  },
+  {
+   "id": "rent",
+   "title": {
+    "en": "Renting a home",
+    "ru": "Kiraye ka ghar"
+   },
+   "who": {
+    "en": "Tenants and landlords in cities.",
+    "ru": "Shehron mein kirayedar aur malik."
+   },
+   "rule": [
+    {
+     "en": "In Punjab the rent deal must be written and given to the Rent Registrar. It should state the rent, the period, the yearly rise, and the security.",
+     "ru": "Punjab mein kirayanama likha hua aur Rent Registrar ke paas jama hona chahiye. Is mein kiraya, arsa, salana izafa aur security likhi ho."
+    },
+    {
+     "en": "If no rise is written, the rent stays the same for the period. The law sets no automatic 10% rise.",
+     "ru": "Izafa na likha ho to arse tak kiraya wohi rahega. Qanoon mein khud-ba-khud 10% izafa nahi."
+    },
+    {
+     "en": "The tenant must be registered with the police.",
+     "ru": "Kirayedar ka police andraj zaroori hai."
+    }
+   ],
+   "mistake": {
+    "en": "Tenants sign \"non-refundable\" security and \"rent as landlord decides\", then lose the security or face sudden rises.",
+    "ru": "Kirayedar \"wapas nahi hogi\" security aur \"malik ki marzi ka kiraya\" sign kar dete hain, phir security doobti hai ya achanak kiraya barhta hai."
+   },
+   "red_flags": [
+    {
+     "en": "Security marked non-refundable",
+     "ru": "Security wapas nahi hogi"
+    },
+    {
+     "en": "Notice of a few days",
+     "ru": "Chand din ka notice"
+    },
+    {
+     "en": "No copy for you",
+     "ru": "Aap ke liye copy nahi"
+    }
+   ],
+   "what_to_do": [
+    {
+     "en": "Write the yearly rise as a number and \"security returned on leaving\".",
+     "ru": "Salana izafa number mein aur \"chhorne par security wapas\" likhwayein."
+    },
+    {
+     "en": "Pay by bank or get signed receipts.",
+     "ru": "Bank se dein ya signed raseed lein."
+    },
+    {
+     "en": "Keep your own signed copy.",
+     "ru": "Apni signed copy rakhein."
+    }
+   ],
+   "help": [
+    "dlec",
+    "slacc"
+   ],
+   "example_paper": "kagaz-samples/1-rent-agreement.txt",
+   "sources": [
+    {
+     "what": "Punjab Rented Premises Act 2009 text",
+     "url": "https://khalidzafar.com/wp-content/files_mf/1527078077ThePunjabRentedPremisesAct2009.pdf"
+    }
+   ],
+   "disclaimer": {
+    "en": "This is a simple explanation, not legal advice. For a decision, ask a lawyer or the free legal help below.",
+    "ru": "Yeh sirf asaan wazahat hai, qanooni mashwara nahi. Faisle se pehle wakeel ya muft qanooni madad se poochein."
+   }
+  },
+  {
+   "id": "cheque_489f",
+   "title": {
+    "en": "Bounced cheque (489-F)",
+    "ru": "Cheque bounce (489-F)"
+   },
+   "who": {
+    "en": "Anyone who gives or takes a cheque, including \"security cheques\".",
+    "ru": "Jo cheque de ya le, \"security cheque\" samait."
+   },
+   "rule": [
+    {
+     "en": "Giving a cheque dishonestly that bounces is a crime under PPC 489-F: up to 3 years in jail and a fine. Police can register it, and bail is allowed.",
+     "ru": "Dhoke se diya cheque bounce ho to PPC 489-F ke tehat jurm hai: 3 saal tak qaid aur jurmana. Police parcha kaat sakti hai, zamanat mumkin hai."
+    },
+    {
+     "en": "The person owed can also file a quick civil recovery suit, where the cheque is strong proof.",
+     "ru": "Jis ke paise hain woh jaldi wali civil recovery suit bhi kar sakta hai, jis mein cheque mazboot saboot hai."
+    }
+   ],
+   "mistake": {
+    "en": "People give signed blank cheques to lenders or committee heads as \"security\". Later the amount is filled in and a case is filed. People who are owed money wait too long and lose the bank's return memo.",
+    "ru": "Log qarz dene walon ya committee walon ko sign kiya khali cheque \"security\" mein de dete hain. Baad mein raqam bhar kar case ho jata hai. Jin ke paise hain woh der kar dete hain aur bank ka return memo kho dete hain."
+   },
+   "red_flags": [
+    {
+     "en": "Asked for a signed blank cheque",
+     "ru": "Sign kiya khali cheque maanga jaye"
+    },
+    {
+     "en": "\"Just keep it, I won't deposit it\"",
+     "ru": "\"Rakh lo, jama nahi karunga\""
+    }
+   ],
+   "what_to_do": [
+    {
+     "en": "Never sign a blank cheque. Write the amount, date and name.",
+     "ru": "Kabhi khali cheque sign na karein. Raqam, tareekh aur naam likhein."
+    },
+    {
+     "en": "If you give a security cheque, write a short paper saying what it is for and get it signed.",
+     "ru": "Security cheque dein to ek chhota kaghaz likh kar sign karwayein ke yeh kis liye hai."
+    },
+    {
+     "en": "If a cheque bounces on you, keep the bank memo, send a legal notice, then go to a lawyer.",
+     "ru": "Aap ko diya cheque bounce ho to bank memo rakhein, legal notice bhejein, phir wakeel ke paas jayein."
+    }
+   ],
+   "help": [
+    "dlec",
+    "slacc"
+   ],
+   "sources": [
+    {
+     "what": "Cheque bounce guide, 489-F (legal guide site)",
+     "url": "https://commoner-law.com/pakistan/tax-rights/cheque-bounce-489f-ppc",
+     "date": "2026 guide, read 2026-12-16"
+    }
+   ],
+   "disclaimer": {
+    "en": "This is a simple explanation, not legal advice. For a decision, ask a lawyer or the free legal help below.",
+    "ru": "Yeh sirf asaan wazahat hai, qanooni mashwara nahi. Faisle se pehle wakeel ya muft qanooni madad se poochein."
+   }
+  },
+  {
+   "id": "loan_apps",
+   "title": {
+    "en": "Loans and loan apps",
+    "ru": "Qarz aur loan apps"
+   },
+   "who": {
+    "en": "Anyone borrowing from an app, a person or a shop.",
+    "ru": "Jo app, kisi shakhs ya dukan se qarz le."
+   },
+   "rule": [
+    {
+     "en": "From 18 Nov 2026, app loans are up to Rs 50,000 for up to 90 days. All charges together are capped at 90% a year for new borrowers (about Rs 25 a day on Rs 10,000).",
+     "ru": "18 Nov 2026 se app loan Rs 50,000 tak aur 90 din tak. Saari fees mila kar nayi borrower par had 90% saal (Rs 10,000 par taqreeban Rs 25 rozana)."
+    },
+    {
+     "en": "No fee before the loan, no automatic rollover, no late charge for 3 days, and never more than double the loan in total.",
+     "ru": "Loan se pehle fee nahi, khud-ba-khud rollover nahi, 3 din late charge nahi, aur kul raqam qarz ke double se zyada kabhi nahi."
+    },
+    {
+     "en": "Only SECP-licensed lenders may lend through apps.",
+     "ru": "Sirf SECP license wali companies app se qarz de sakti hain."
+    }
+   ],
+   "mistake": {
+    "en": "People install unlicensed apps, pay an upfront \"processing fee\", and let the app read their contacts. The app then harasses family and friends.",
+    "ru": "Log be-license apps install karte hain, pehle \"processing fee\" dete hain aur app ko contacts parhne dete hain. Phir app ghar walon aur doston ko tang karti hai."
+   },
+   "red_flags": [
+    {
+     "en": "Fee before the loan",
+     "ru": "Loan se pehle fee"
+    },
+    {
+     "en": "Access to contacts and photos",
+     "ru": "Contacts aur photos tak rasai"
+    },
+    {
+     "en": "Not on the SECP list",
+     "ru": "SECP list mein nahi"
+    }
+   ],
+   "what_to_do": [
+    {
+     "en": "Check the SECP list before installing.",
+     "ru": "Install se pehle SECP list check karein."
+    },
+    {
+     "en": "Report harassment to SECP and 1799. Keep screenshots.",
+     "ru": "Tang karne par SECP aur 1799 ko report karein. Screenshot rakhein."
+    }
+   ],
+   "help": [
+    "secp",
+    "nccia",
+    "slacc"
+   ],
+   "example_paper": "kagaz-samples/3-loan-app-terms.txt",
+   "sources": [
+    {
+     "what": "SECP Circular 26 of 2026",
+     "url": "see kagaz-samjho-documents.json",
+     "date": "2026-11-18"
+    }
+   ],
+   "disclaimer": {
+    "en": "This is a simple explanation, not legal advice. For a decision, ask a lawyer or the free legal help below.",
+    "ru": "Yeh sirf asaan wazahat hai, qanooni mashwara nahi. Faisle se pehle wakeel ya muft qanooni madad se poochein."
+   }
+  },
+  {
+   "id": "guarantor",
+   "title": {
+    "en": "Becoming a guarantor (zamin)",
+    "ru": "Zamin banna"
+   },
+   "who": {
+    "en": "People asked to stand guarantee for a relative's or friend's loan, job or rent.",
+    "ru": "Jin se rishtedar ya dost ke qarz, naukri ya kiraye ki zamanat maangi jaye."
+   },
+   "rule": [
+    {
+     "en": "Under the Contract Act (section 128), a guarantor owes the same as the borrower, unless the guarantee says otherwise.",
+     "ru": "Contract Act (section 128) ke mutabiq zamin par wohi zimmedari hai jo qarz lene wale par, jab tak zamanat mein kuch aur na likha ho."
+    },
+    {
+     "en": "If the loan terms are changed without your consent, you may be released from the guarantee.",
+     "ru": "Agar aap ki marzi ke baghair qarz ki sharait badli jayein to aap zamanat se azad ho sakte hain."
+    }
+   ],
+   "mistake": {
+    "en": "People sign as zamin \"just as a formality\". When the borrower stops paying, the lender comes after the guarantor's salary, property or cheque.",
+    "ru": "Log \"bas formality\" samajh kar zamin ban jate hain. Qarz wala na de to lender zamin ki tankhwah, jaidad ya cheque ke peeche aata hai."
+   },
+   "red_flags": [
+    {
+     "en": "\"It's only a signature\"",
+     "ru": "\"Bas sign hi to hai\""
+    },
+    {
+     "en": "No limit on the amount you guarantee",
+     "ru": "Zamanat ki raqam ki koi had nahi"
+    },
+    {
+     "en": "Blank cheque from the guarantor",
+     "ru": "Zamin se khali cheque"
+    }
+   ],
+   "what_to_do": [
+    {
+     "en": "Only guarantee what you could pay yourself.",
+     "ru": "Sirf utni zamanat dein jitna khud de sakein."
+    },
+    {
+     "en": "Write a maximum amount and an end date in the guarantee.",
+     "ru": "Zamanat mein zyada se zyada raqam aur khatam hone ki tareekh likhwayein."
+    },
+    {
+     "en": "Keep a copy of the loan and the guarantee.",
+     "ru": "Qarz aur zamanat dono ki copy rakhein."
+    }
+   ],
+   "help": [
+    "dlec",
+    "slacc"
+   ],
+   "sources": [
+    {
+     "what": "Sindh High Court on section 128 (surety liability co-extensive)",
+     "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MzMxMzExY2Ztcy1kYzgz",
+     "date": "page date 2026-11-03"
+    }
+   ],
+   "disclaimer": {
+    "en": "This is a simple explanation, not legal advice. For a decision, ask a lawyer or the free legal help below.",
+    "ru": "Yeh sirf asaan wazahat hai, qanooni mashwara nahi. Faisle se pehle wakeel ya muft qanooni madad se poochein."
+   }
+  },
+  {
+   "id": "nikah_mehr",
+   "title": {
+    "en": "Nikahnama and haq mehr",
+    "ru": "Nikahnama aur haq mehr"
+   },
+   "who": {
+    "en": "Brides, grooms and families.",
+    "ru": "Dulhan, dulha aur ghar wale."
+   },
+   "rule": [
+    {
+     "en": "Haq mehr is the wife's money. Prompt mehr is due at the nikah; deferred mehr is due later, on divorce or death.",
+     "ru": "Haq mehr biwi ka haq hai. Muajjal nikah par, ghair muajjal baad mein, talaq ya maut par."
+    },
+    {
+     "en": "Columns 13 to 19 of the nikahnama set mehr, special conditions and divorce rights.",
+     "ru": "Nikahnama ke column 13 se 19 haq mehr, khaas sharait aur talaq ke huqooq tay karte hain."
+    },
+    {
+     "en": "A second marriage needs written permission from the Arbitration Council. Without it the husband must pay the full mehr to the first wife at once (Supreme Court, 2020).",
+     "ru": "Doosri shadi ke liye Arbitration Council ki likhi ijazat zaroori hai. Is ke baghair shohar ko pehli biwi ka poora mehr foran dena hoga (Supreme Court, 2020)."
+    }
+   ],
+   "mistake": {
+    "en": "Columns are crossed out without asking the bride, and mehr is written as an amount nobody means to pay.",
+    "ru": "Dulhan se pooche baghair column kaat diye jate hain, aur haq mehr aisi raqam likhi jati hai jo dene ka irada hi nahi hota."
+   },
+   "red_flags": [
+    {
+     "en": "Columns crossed out before you read them",
+     "ru": "Parhne se pehle column kate hue"
+    },
+    {
+     "en": "Mehr left blank",
+     "ru": "Haq mehr khali"
+    }
+   ],
+   "what_to_do": [
+    {
+     "en": "Read columns 13 to 19 before signing and ask why any is crossed out.",
+     "ru": "Sign se pehle column 13 se 19 parhein aur kata column ho to wajah poochein."
+    },
+    {
+     "en": "Keep a copy and make sure the nikah is registered with the union council.",
+     "ru": "Copy rakhein aur union council mein nikah ka andraj yaqeeni banayein."
+    }
+   ],
+   "help": [
+    "dlec",
+    "slacc"
+   ],
+   "sensitivity": "Explain the rules only. Never advise on anyone's marriage.",
+   "sources": [
+    {
+     "what": "Supreme Court: mehr payable at once after second marriage without permission",
+     "url": "https://www.dawn.com/news/1576586",
+     "date": "2020-08-26"
+    }
+   ],
+   "disclaimer": {
+    "en": "This is a simple explanation, not legal advice. For a decision, ask a lawyer or the free legal help below.",
+    "ru": "Yeh sirf asaan wazahat hai, qanooni mashwara nahi. Faisle se pehle wakeel ya muft qanooni madad se poochein."
+   }
+  },
+  {
+   "id": "consumer_rights",
+   "title": {
+    "en": "Consumer rights (faulty product or service)",
+    "ru": "Sarif ke huqooq (kharab cheez ya service)"
+   },
+   "who": {
+    "en": "Anyone who bought something faulty or got a bad service.",
+    "ru": "Jis ne kharab cheez khareedi ya buri service li."
+   },
+   "rule": [
+    {
+     "en": "In Punjab, first send the seller a written notice. They have 15 days to reply.",
+     "ru": "Punjab mein pehle dukandar ko likha hua notice bhejein. Un ke paas jawab ke liye 15 din hain."
+    },
+    {
+     "en": "Then file at the District Consumer Court within 30 days of the problem. The court can allow a late claim for a good reason.",
+     "ru": "Phir masle ke 30 din ke andar District Consumer Court mein claim karein. Mazboot wajah par court der se bhi sun sakti hai."
+    },
+    {
+     "en": "The court can order a refund, replacement or repair, plus damages and costs.",
+     "ru": "Court paise wapas, cheez badalne ya theek karne ka hukm de sakti hai, saath harjana aur kharcha bhi."
+    }
+   ],
+   "mistake": {
+    "en": "People throw away the receipt and warranty card, or wait months, and lose the right to claim.",
+    "ru": "Log raseed aur warranty card phenk dete hain, ya mahino intezar karte hain, aur claim ka haq kho dete hain."
+   },
+   "red_flags": [
+    {
+     "en": "\"No return, no exchange\" on a faulty item",
+     "ru": "Kharab cheez par \"wapsi ya tabdeeli nahi\""
+    },
+    {
+     "en": "No receipt given",
+     "ru": "Raseed nahi di"
+    }
+   ],
+   "what_to_do": [
+    {
+     "en": "Keep the receipt and warranty.",
+     "ru": "Raseed aur warranty rakhein."
+    },
+    {
+     "en": "Send a written notice (keep proof it was delivered).",
+     "ru": "Likha notice bhejein (pahunchne ka saboot rakhein)."
+    },
+    {
+     "en": "If there's no fix in 15 days, file at the consumer court within 30 days. You don't need a lawyer.",
+     "ru": "15 din mein hal na ho to 30 din ke andar consumer court jayein. Wakeel zaroori nahi."
+    }
+   ],
+   "help": [
+    "consumer_court",
+    "slacc"
+   ],
+   "sources": [
+    {
+     "what": "Punjab Consumer Protection Act 2005, sections 25 to 31",
+     "url": "https://www.courtkutchehry.com/bare-acts/punjab-consumer-protection-act-2005"
+    }
+   ],
+   "status": "Other provinces have their own consumer laws with different days; this entry is Punjab.",
+   "disclaimer": {
+    "en": "This is a simple explanation, not legal advice. For a decision, ask a lawyer or the free legal help below.",
+    "ru": "Yeh sirf asaan wazahat hai, qanooni mashwara nahi. Faisle se pehle wakeel ya muft qanooni madad se poochein."
+   }
+  }
+ ],
+ "inheritance_shares": {
+  "note": {
+   "en": "Most common Sunni (Hanafi) shares. Shia law differs. Debts and funeral costs are paid first, and a will can cover at most one third, not for an heir.",
+   "ru": "Aam Sunni (Hanafi) hisse. Shia qanoon mukhtalif hai. Pehle qarz aur kafan dafan ka kharcha, aur wasiyat zyada se zyada ek tihai, waris ke liye nahi."
+  },
+  "shares": [
+   {
+    "heir": {
+     "en": "Wife",
+     "ru": "Biwi"
+    },
+    "with_children": "1/8",
+    "no_children": "1/4",
+    "note": {
+     "en": "Several wives share it equally.",
+     "ru": "Ek se zyada biwiyan barabar baantengi."
+    }
+   },
+   {
+    "heir": {
+     "en": "Husband",
+     "ru": "Shohar"
+    },
+    "with_children": "1/4",
+    "no_children": "1/2"
+   },
+   {
+    "heir": {
+     "en": "Mother",
+     "ru": "Maa"
+    },
+    "with_children": "1/6",
+    "no_children": "1/3",
+    "note": {
+     "en": "1/6 also when there are two or more siblings.",
+     "ru": "Do ya zyada behn bhai hon to bhi 1/6."
+    }
+   },
+   {
+    "heir": {
+     "en": "Father",
+     "ru": "Baap"
+    },
+    "with_children": "1/6 (plus the rest if only daughters)",
+    "no_children": "the rest"
+   },
+   {
+    "heir": {
+     "en": "One daughter, no son",
+     "ru": "Ek beti, beta nahi"
+    },
+    "share": "1/2"
+   },
+   {
+    "heir": {
+     "en": "Two or more daughters, no son",
+     "ru": "Do ya zyada betiyan, beta nahi"
+    },
+    "share": "2/3 shared"
+   },
+   {
+    "heir": {
+     "en": "Sons and daughters",
+     "ru": "Bete aur betiyan"
+    },
+    "share": {
+     "en": "The rest, each son gets twice each daughter.",
+     "ru": "Baqi, har bete ko har beti se double."
+    }
+   }
+  ],
+  "example": {
+   "en": "Rs 120,000 left by a man with a wife, his mother and a son: wife Rs 15,000, mother Rs 20,000, son the rest (Rs 85,000).",
+   "ru": "Rs 1,20,000 chhor kar faut aadmi, biwi, maa aur ek beta: biwi Rs 15,000, maa Rs 20,000, beta baqi (Rs 85,000)."
+  },
+  "source": "https://kins.edu.pk/wp-content/uploads/2026/07/Islamic-Inheritance-Faraid-Complete-Guide-Quran-Hadith-Examples.pdf"
+ }
+}

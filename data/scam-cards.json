@@ -1,0 +1,159 @@
+{
+ "note": "Messages are written for the app as illustrations, based on dated warnings from official bodies. Numbers like 8171, 9915 and 1799 are real; everything else (amounts, vehicle numbers) is made up. Label each card \"example\".",
+ "deck": {
+  "scam": 8,
+  "real": 2
+ },
+ "cards": [
+  {
+   "id": "bisp-fake",
+   "answer": "scam",
+   "sender": "+92 3xx xxxxxxx (normal mobile number)",
+   "message_en": "Congratulations! Your BISP Rs 14,500 payment is ready. Send your CNIC number and ATM PIN on WhatsApp to release it today.",
+   "message_roman_urdu": "Mubarak ho! Aap ki BISP ki Rs 14,500 qist tayyar hai. Aaj hi wasool karne ke liye apna CNIC number aur ATM PIN WhatsApp karein.",
+   "signs": [
+    "BISP sends its messages only from 8171",
+    "BISP never asks for a PIN or a fee",
+    "Hurry: \"today\""
+   ],
+   "what_to_do": "Do not reply. Check at 8171 or a BISP office.",
+   "source": "Business Recorder, 26 Sep 2025 (BISP warning)",
+   "source_url": "https://www.brecorder.com/news/amp/40384595"
+  },
+  {
+   "id": "bisp-real",
+   "answer": "real",
+   "sender": "8171",
+   "message_en": "Your BISP payment is ready. Collect it from your nearest campsite or agent with your CNIC. No fee is charged.",
+   "message_roman_urdu": "Aap ki BISP qist tayyar hai. Apne CNIC ke saath qareebi campsite ya agent se wasool karein. Koi fee nahi.",
+   "signs": [
+    "Comes from 8171",
+    "Asks for no PIN, link or money",
+    "Tells you to go in person with your CNIC"
+   ],
+   "what_to_do": "Collect in person. Never hand your PIN to an agent.",
+   "source": "Business Recorder, 26 Sep 2025",
+   "source_url": "https://www.brecorder.com/news/amp/40384595"
+  },
+  {
+   "id": "echallan-fake",
+   "answer": "scam",
+   "sender": "8070",
+   "message_en": "Your traffic e-challan of Rs 2,000 is unpaid. Pay within 24 hours at this link or your licence will be blocked: [link]",
+   "message_roman_urdu": "Aap ka Rs 2,000 ka e-challan baqi hai. 24 ghante mein is link par jama karwayein warna license block ho jaye ga: [link]",
+   "signs": [
+    "Punjab e-challans come only from 9915; 8070 is fake",
+    "Link asks for card details",
+    "Threat and a short deadline"
+   ],
+   "what_to_do": "Do not open the link. Check the challan on the official PSCA or traffic police app or website.",
+   "source": "Express Tribune, 2 Mar 2026 (PSCA alert)",
+   "source_url": "https://tribune.com.pk/story/2595494/psca-issues-alert-over-e-challan-sms-scam"
+  },
+  {
+   "id": "echallan-real",
+   "answer": "real",
+   "sender": "9915",
+   "message_en": "E-challan issued for vehicle LEA-1234 for signal violation, Rs 2,000. Pay through your bank app or the official e-pay service using the PSID number.",
+   "message_roman_urdu": "Gari LEA-1234 ka signal torne par Rs 2,000 ka e-challan. PSID number ke saath bank app ya sarkari e-pay se jama karwayein.",
+   "signs": [
+    "Comes from 9915",
+    "No link asking for card details",
+    "Payment through your own bank or the official service"
+   ],
+   "what_to_do": "Pay yourself through your bank app or the official e-pay service. Never type card details into a link from an SMS.",
+   "source": "Express Tribune, 2 Mar 2026",
+   "source_url": "https://tribune.com.pk/story/2595494/psca-issues-alert-over-e-challan-sms-scam"
+  },
+  {
+   "id": "courier-code",
+   "answer": "scam",
+   "sender": "Phone call from a \"courier rider\"",
+   "message_en": "Your parcel is at the door. I sent a code to your phone, please tell me the 6 digits so I can confirm delivery.",
+   "message_roman_urdu": "Aap ka parcel darwaze par hai. Aap ke phone par code bheja hai, delivery confirm karne ke liye 6 digit bata dein.",
+   "signs": [
+    "That code is a WhatsApp login code",
+    "PTA: no real courier needs such a code",
+    "You were not expecting a parcel"
+   ],
+   "what_to_do": "Never read out a code. Turn on WhatsApp two-step verification.",
+   "source": "ARY News, 23 Aug 2026; PTA advisory via ProPakistani, 25 Jul 2025",
+   "source_url": "https://arynews.tv/whatsapp-parcel-scam-targets-women-in-pakistan"
+  },
+  {
+   "id": "relative-hijacked",
+   "answer": "scam",
+   "sender": "A relative's own WhatsApp",
+   "message_en": "Bhai, urgent, I am stuck at the hospital. Send Rs 25,000 to this JazzCash number, I will return it tonight. Do not call, I cannot talk.",
+   "message_roman_urdu": "Bhai urgent hai, hospital mein phansa hoon. Is JazzCash number par Rs 25,000 bhej do, raat ko wapis kar doon ga. Call na karna, baat nahi kar sakta.",
+   "signs": [
+    "Account may be hijacked",
+    "Money to a different number",
+    "\"Don't call\" stops you checking"
+   ],
+   "what_to_do": "Call the person on their normal number before sending anything.",
+   "source": "National CERT advisory, Express Tribune, 14 Jan 2026",
+   "source_url": "https://tribune.com.pk/story/2587064/"
+  },
+  {
+   "id": "uan-block",
+   "answer": "scam",
+   "sender": "Call from 021-111-xxx-xxx (looks like a bank helpline)",
+   "message_en": "This is your bank. Your account and SIM will be blocked today. To keep them open, tell me the OTP we just sent and your CNIC.",
+   "message_roman_urdu": "Main aap ke bank se bol raha hoon. Aaj aap ka account aur SIM band ho jaye ga. Band hone se bachane ke liye abhi aya OTP aur CNIC batayein.",
+   "signs": [
+    "Official helpline numbers do not make outgoing calls",
+    "No bank asks for an OTP or PIN",
+    "Threat of a block today"
+   ],
+   "what_to_do": "Hang up. Call the number on the back of your card yourself.",
+   "source": "ProPakistani, 16 Jan 2026 (spoofed UAN calls); PTA advice, ProPakistani 19 Oct 2026",
+   "source_url": "https://propakistani.pk/"
+  },
+  {
+   "id": "fia-notice",
+   "answer": "scam",
+   "sender": "WhatsApp message with an \"FIA\" logo",
+   "message_en": "TOP SECRET. FIA Cyber Crime: a case is registered against you. Pay a fine of Rs 50,000 within 2 hours to avoid arrest.",
+   "message_roman_urdu": "TOP SECRET. FIA Cyber Crime: aap ke khilaf case darj hai. Giraftari se bachne ke liye 2 ghante mein Rs 50,000 jurmana jama karwayein.",
+   "signs": [
+    "FIA does not send notices or fines on WhatsApp",
+    "Fear and a 2-hour limit",
+    "Payment to a person"
+   ],
+   "what_to_do": "Do not pay. Report it to the cyber crime helpline 1799.",
+   "source": "Dawn, 8 Aug 2025; NCCIA helpline 1799, Dawn 26 Nov 2026",
+   "source_url": "https://www.dawn.com/news/amp/1929558"
+  },
+  {
+   "id": "loan-fee",
+   "answer": "scam",
+   "sender": "Facebook ad / SMS",
+   "message_en": "Instant loan Rs 100,000 with no documents! Just pay Rs 3,000 processing fee first to this Easypaisa account.",
+   "message_roman_urdu": "Foran Rs 1 lakh qarz, koi kaghaz nahi! Pehle sirf Rs 3,000 processing fee is Easypaisa account mein bhejein.",
+   "signs": [
+    "Real lenders do not ask for a fee before the loan",
+    "Check the SECP list of licensed lending apps",
+    "\"No documents\" is too easy"
+   ],
+   "what_to_do": "Check the lender on the SECP list; never pay first.",
+   "source": "SECP press release, 22 May 2025",
+   "source_url": "https://www.secp.gov.pk/"
+  },
+  {
+   "id": "job-sim",
+   "answer": "scam",
+   "sender": "WhatsApp group \"Online job\"",
+   "message_en": "Earn Rs 5,000 a day liking videos from home! Register with your CNIC and thumbprint at our free SIM stall first.",
+   "message_roman_urdu": "Ghar baithe video like kar ke Rs 5,000 rozana kamayein! Pehle hamare free SIM stall par CNIC aur angootha laga kar register karein.",
+   "signs": [
+    "Easy money for small tasks",
+    "Your thumbprint can register SIMs in your name",
+    "Asks for ID before any work"
+   ],
+   "what_to_do": "Never give your thumbprint outside an official franchise.",
+   "source": "PTA warning, Daily Times, 30 Oct 2025",
+   "source_url": "https://dailytimes.com.pk/"
+  }
+ ]
+}

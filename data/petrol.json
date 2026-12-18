@@ -1,0 +1,33 @@
+{
+ "effective_from": "2026-12-17",
+ "effective_to": "2026-12-17 (daily pricing; OGRA can change it each evening)",
+ "petrol_rs_per_litre": 306.0,
+ "diesel_rs_per_litre": 315.0,
+ "previous": {
+  "from": "2026-12-16",
+  "petrol": 311.0,
+  "diesel": 319.0
+ },
+ "source": "OGRA press release of Wed 16 Dec 2026, as reported by Business Recorder (16 Dec, 10:10 PM)",
+ "source_url": "https://www.brecorder.com/news/40453937/petrol-down-rs5-diesel-sees-rs4-decline-per-litre",
+ "ogra_list_url": "https://www.ogra.org.pk/price-publications",
+ "note": "National price before depot-to-pump freight; pumps often charge Rs 1 to 3 more, remote areas up to about Rs 15 more.",
+ "history_since_15_dec": [
+  {
+   "from": "2026-12-15",
+   "petrol": 311.0,
+   "diesel": 323.0
+  },
+  {
+   "from": "2026-12-16",
+   "petrol": 311.0,
+   "diesel": 319.0
+  },
+  {
+   "from": "2026-12-17",
+   "petrol": 306.0,
+   "diesel": 315.0
+  }
+ ],
+ "app_label": "Petrol Rs 306, diesel Rs 315 a litre (OGRA, 17 Dec)"
+}

@@ -1,0 +1,907 @@
+{
+ "month": "December 2026 (31 days)",
+ "top_3_rule": "For the chosen home, test every saving action whose appliance it has. Recompute the whole bill for each (so the 200-unit cliff counts). Sort: free actions first, then by rupees saved; show the top 3 with units and rupees. If the home is protected and 201-260 units, show \"cut N units to stay under 200\" first, with the rupee difference. If under 200, show the headroom line.",
+ "actions": [
+  {
+   "id": "heater_minus_1h",
+   "needs": "electric_heater",
+   "title_en": "Run the heater 1 hour less a day",
+   "title_ru": "Heater rozana 1 ghanta kam chalayein",
+   "how": "Warm one room, close the door, switch off once the room is warm.",
+   "costs_money": false
+  },
+  {
+   "id": "geyser_timer",
+   "needs": "electric_geyser",
+   "title_en": "Heat the geyser only before baths (about half the time)",
+   "title_ru": "Geyser sirf nahane se pehle on karein",
+   "how": "Turn it on 30 to 45 minutes before baths and off after; a plug timer helps.",
+   "costs_money": false
+  },
+  {
+   "id": "ac_heat_minus_1h",
+   "needs": "ac_inverter",
+   "title_en": "Use the AC heater 1 hour less, at 22 C",
+   "title_ru": "AC heater 1 ghanta kam, 22 degree par",
+   "how": "Lower setting and shorter use.",
+   "costs_money": false
+  },
+  {
+   "id": "ups_off_when_power_steady",
+   "needs": "ups",
+   "title_en": "Switch the UPS off on days with no load-shedding",
+   "title_ru": "Jis din load-shedding na ho UPS band rakhein",
+   "how": "Charged batteries keep drawing power. Assumed to halve UPS use; check your area.",
+   "costs_money": false
+  },
+  {
+   "id": "motor_once",
+   "needs": "water_motor",
+   "title_en": "Fill the tank once a day, not in short runs",
+   "title_ru": "Tanki din mein ek baar bharein",
+   "how": "One full run with a float switch avoids repeat starts and overflow.",
+   "costs_money": false
+  },
+  {
+   "id": "iron_batch",
+   "needs": "iron",
+   "title_en": "Iron the week's clothes in one go",
+   "title_ru": "Hafte ke kapre ek saath istri karein",
+   "how": "Reheating the iron every day wastes power.",
+   "costs_money": false
+  },
+  {
+   "id": "lights_off_1h",
+   "needs": "led_bulb",
+   "title_en": "Lights off in empty rooms (1 hour less a day)",
+   "title_ru": "Khali kamron ki batti band karein",
+   "how": "",
+   "costs_money": false
+  },
+  {
+   "id": "freezer_off",
+   "needs": "deep_freezer",
+   "title_en": "Empty and switch off the deep freezer in winter",
+   "title_ru": "Sardi mein deep freezer khali kar ke band karein",
+   "how": "Only if the fridge freezer is enough.",
+   "costs_money": false
+  },
+  {
+   "id": "cfl_to_led",
+   "needs": "energy_saver",
+   "title_en": "Swap energy savers for LEDs",
+   "title_ru": "Energy saver ki jagah LED lagayein",
+   "how": "An LED bulb costs a few hundred rupees and pays back in months.",
+   "costs_money": true
+  }
+ ],
+ "presets": [
+  {
+   "id": "small_flat",
+   "name": "Small flat, 3 people, gas geyser",
+   "load_kw": 1,
+   "protected_history": true,
+   "items": [
+    {
+     "id": "led_bulb",
+     "count": 5
+    },
+    {
+     "id": "fridge"
+    },
+    {
+     "id": "tv"
+    },
+    {
+     "id": "phone",
+     "count": 3
+    },
+    {
+     "id": "router"
+    },
+    {
+     "id": "iron",
+     "hours": 0.25
+    },
+    {
+     "id": "washing_machine",
+     "hours": 0.3
+    },
+    {
+     "id": "water_motor",
+     "hours": 0.5
+    },
+    {
+     "id": "laptop"
+    }
+   ],
+   "december_units": 97.8,
+   "lines": [
+    {
+     "id": "led_bulb",
+     "count": 5,
+     "hours": 5,
+     "units_month": 9.3
+    },
+    {
+     "id": "fridge",
+     "count": 1,
+     "hours": 24,
+     "units_month": 40.3
+    },
+    {
+     "id": "tv",
+     "count": 1,
+     "hours": 4,
+     "units_month": 8.7
+    },
+    {
+     "id": "phone",
+     "count": 3,
+     "hours": 3,
+     "units_month": 2.8
+    },
+    {
+     "id": "router",
+     "count": 1,
+     "hours": 24,
+     "units_month": 7.4
+    },
+    {
+     "id": "iron",
+     "count": 1,
+     "hours": 0.25,
+     "units_month": 7.8
+    },
+    {
+     "id": "washing_machine",
+     "count": 1,
+     "hours": 0.3,
+     "units_month": 3.7
+    },
+    {
+     "id": "water_motor",
+     "count": 1,
+     "hours": 0.5,
+     "units_month": 11.6
+    },
+    {
+     "id": "laptop",
+     "count": 1,
+     "hours": 4,
+     "units_month": 6.2
+    }
+   ],
+   "december_bill": {
+    "units": 98,
+    "billed_as": "protected",
+    "energy_rs": 1033,
+    "fixed_rs": 200,
+    "ffca_qta_rs": 397,
+    "gst_rs": 293,
+    "total_rs": 1924
+   },
+   "summer_units_same_home_for_comparison": 250.3,
+   "savings": {
+    "all_options": [
+     {
+      "action": "motor_once",
+      "title_en": "Fill the tank once a day, not in short runs",
+      "units_saved": 3.7,
+      "rs_saved": 69,
+      "costs_money": false
+     },
+     {
+      "action": "iron_batch",
+      "title_en": "Iron the week's clothes in one go",
+      "units_saved": 3.1,
+      "rs_saved": 52,
+      "costs_money": false
+     },
+     {
+      "action": "lights_off_1h",
+      "title_en": "Lights off in empty rooms (1 hour less a day)",
+      "units_saved": 1.9,
+      "rs_saved": 35,
+      "costs_money": false
+     }
+    ],
+    "top_3": [
+     {
+      "action": "motor_once",
+      "title_en": "Fill the tank once a day, not in short runs",
+      "units_saved": 3.7,
+      "rs_saved": 69,
+      "costs_money": false
+     },
+     {
+      "action": "iron_batch",
+      "title_en": "Iron the week's clothes in one go",
+      "units_saved": 3.1,
+      "rs_saved": 52,
+      "costs_money": false
+     },
+     {
+      "action": "lights_off_1h",
+      "title_en": "Lights off in empty rooms (1 hour less a day)",
+      "units_saved": 1.9,
+      "rs_saved": 35,
+      "costs_money": false
+     }
+    ],
+    "top_3_together": {
+     "units": 8.7,
+     "rs": 155,
+     "new_bill_rs": 1769
+    },
+    "line_200": {
+     "headroom_units": 102,
+     "note": "Under 200: keep it there. 201 units would cost about Rs 5135 more this month and lose the protected rate for 6 bills."
+    }
+   }
+  },
+  {
+   "id": "family_of_6",
+   "name": "Typical family of 6, gas geyser, UPS, one heater some evenings",
+   "load_kw": 2,
+   "protected_history": true,
+   "items": [
+    {
+     "id": "led_bulb",
+     "count": 8
+    },
+    {
+     "id": "energy_saver",
+     "count": 2
+    },
+    {
+     "id": "fridge"
+    },
+    {
+     "id": "tv"
+    },
+    {
+     "id": "phone",
+     "count": 5
+    },
+    {
+     "id": "router"
+    },
+    {
+     "id": "iron"
+    },
+    {
+     "id": "washing_machine"
+    },
+    {
+     "id": "water_motor"
+    },
+    {
+     "id": "ups"
+    },
+    {
+     "id": "electric_heater",
+     "hours": 1.5
+    }
+   ],
+   "december_units": 194.1,
+   "lines": [
+    {
+     "id": "led_bulb",
+     "count": 8,
+     "hours": 5,
+     "units_month": 14.9
+    },
+    {
+     "id": "energy_saver",
+     "count": 2,
+     "hours": 5,
+     "units_month": 7.8
+    },
+    {
+     "id": "fridge",
+     "count": 1,
+     "hours": 24,
+     "units_month": 40.3
+    },
+    {
+     "id": "tv",
+     "count": 1,
+     "hours": 4,
+     "units_month": 8.7
+    },
+    {
+     "id": "phone",
+     "count": 5,
+     "hours": 3,
+     "units_month": 4.6
+    },
+    {
+     "id": "router",
+     "count": 1,
+     "hours": 24,
+     "units_month": 7.4
+    },
+    {
+     "id": "iron",
+     "count": 1,
+     "hours": 0.3,
+     "units_month": 9.3
+    },
+    {
+     "id": "washing_machine",
+     "count": 1,
+     "hours": 0.5,
+     "units_month": 6.2
+    },
+    {
+     "id": "water_motor",
+     "count": 1,
+     "hours": 0.75,
+     "units_month": 17.4
+    },
+    {
+     "id": "ups",
+     "count": 1,
+     "hours": 24,
+     "units_month": 31.0
+    },
+    {
+     "id": "electric_heater",
+     "count": 1,
+     "hours": 1.5,
+     "units_month": 46.5
+    }
+   ],
+   "december_bill": {
+    "units": 194,
+    "billed_as": "protected",
+    "energy_rs": 2277,
+    "fixed_rs": 600,
+    "ffca_qta_rs": 787,
+    "gst_rs": 659,
+    "total_rs": 4323
+   },
+   "summer_units_same_home_for_comparison": 318.8,
+   "savings": {
+    "all_options": [
+     {
+      "action": "heater_minus_1h",
+      "title_en": "Run the heater 1 hour less a day",
+      "units_saved": 31.0,
+      "rs_saved": 624,
+      "costs_money": false
+     },
+     {
+      "action": "ups_off_when_power_steady",
+      "title_en": "Switch the UPS off on days with no load-shedding",
+      "units_saved": 15.5,
+      "rs_saved": 302,
+      "costs_money": false
+     },
+     {
+      "action": "motor_once",
+      "title_en": "Fill the tank once a day, not in short runs",
+      "units_saved": 5.8,
+      "rs_saved": 121,
+      "costs_money": false
+     },
+     {
+      "action": "iron_batch",
+      "title_en": "Iron the week's clothes in one go",
+      "units_saved": 3.7,
+      "rs_saved": 81,
+      "costs_money": false
+     },
+     {
+      "action": "lights_off_1h",
+      "title_en": "Lights off in empty rooms (1 hour less a day)",
+      "units_saved": 2.9,
+      "rs_saved": 60,
+      "costs_money": false
+     },
+     {
+      "action": "cfl_to_led",
+      "title_en": "Swap energy savers for LEDs",
+      "units_saved": 4.0,
+      "rs_saved": 81,
+      "costs_money": true
+     }
+    ],
+    "top_3": [
+     {
+      "action": "heater_minus_1h",
+      "title_en": "Run the heater 1 hour less a day",
+      "units_saved": 31.0,
+      "rs_saved": 624,
+      "costs_money": false
+     },
+     {
+      "action": "ups_off_when_power_steady",
+      "title_en": "Switch the UPS off on days with no load-shedding",
+      "units_saved": 15.5,
+      "rs_saved": 302,
+      "costs_money": false
+     },
+     {
+      "action": "motor_once",
+      "title_en": "Fill the tank once a day, not in short runs",
+      "units_saved": 5.8,
+      "rs_saved": 121,
+      "costs_money": false
+     }
+    ],
+    "top_3_together": {
+     "units": 52.3,
+     "rs": 1047,
+     "new_bill_rs": 3276
+    },
+    "line_200": {
+     "headroom_units": 6,
+     "note": "Under 200: keep it there. 201 units would cost about Rs 5194 more this month and lose the protected rate for 6 bills."
+    }
+   }
+  },
+  {
+   "id": "family_heater_geyser",
+   "name": "Family of 6 with electric geyser and heater (low gas)",
+   "load_kw": 3,
+   "protected_history": true,
+   "items": [
+    {
+     "id": "led_bulb",
+     "count": 8
+    },
+    {
+     "id": "energy_saver",
+     "count": 2
+    },
+    {
+     "id": "fridge"
+    },
+    {
+     "id": "tv"
+    },
+    {
+     "id": "phone",
+     "count": 5
+    },
+    {
+     "id": "router"
+    },
+    {
+     "id": "iron"
+    },
+    {
+     "id": "washing_machine"
+    },
+    {
+     "id": "water_motor"
+    },
+    {
+     "id": "ups"
+    },
+    {
+     "id": "electric_heater",
+     "hours": 3
+    },
+    {
+     "id": "electric_geyser",
+     "hours": 1
+    }
+   ],
+   "december_units": 302.6,
+   "lines": [
+    {
+     "id": "led_bulb",
+     "count": 8,
+     "hours": 5,
+     "units_month": 14.9
+    },
+    {
+     "id": "energy_saver",
+     "count": 2,
+     "hours": 5,
+     "units_month": 7.8
+    },
+    {
+     "id": "fridge",
+     "count": 1,
+     "hours": 24,
+     "units_month": 40.3
+    },
+    {
+     "id": "tv",
+     "count": 1,
+     "hours": 4,
+     "units_month": 8.7
+    },
+    {
+     "id": "phone",
+     "count": 5,
+     "hours": 3,
+     "units_month": 4.6
+    },
+    {
+     "id": "router",
+     "count": 1,
+     "hours": 24,
+     "units_month": 7.4
+    },
+    {
+     "id": "iron",
+     "count": 1,
+     "hours": 0.3,
+     "units_month": 9.3
+    },
+    {
+     "id": "washing_machine",
+     "count": 1,
+     "hours": 0.5,
+     "units_month": 6.2
+    },
+    {
+     "id": "water_motor",
+     "count": 1,
+     "hours": 0.75,
+     "units_month": 17.4
+    },
+    {
+     "id": "ups",
+     "count": 1,
+     "hours": 24,
+     "units_month": 31.0
+    },
+    {
+     "id": "electric_heater",
+     "count": 1,
+     "hours": 3,
+     "units_month": 93.0
+    },
+    {
+     "id": "electric_geyser",
+     "count": 1,
+     "hours": 1,
+     "units_month": 62.0
+    }
+   ],
+   "december_bill": {
+    "units": 303,
+    "billed_as": "non_protected",
+    "energy_rs": 11047,
+    "fixed_rs": 1200,
+    "ffca_qta_rs": 1229,
+    "gst_rs": 2426,
+    "total_rs": 15902
+   },
+   "summer_units_same_home_for_comparison": 334.3,
+   "savings": {
+    "all_options": [
+     {
+      "action": "heater_minus_1h",
+      "title_en": "Run the heater 1 hour less a day",
+      "units_saved": 31.0,
+      "rs_saved": 2738,
+      "costs_money": false
+     },
+     {
+      "action": "geyser_timer",
+      "title_en": "Heat the geyser only before baths (about half the time)",
+      "units_saved": 31.0,
+      "rs_saved": 2738,
+      "costs_money": false
+     },
+     {
+      "action": "ups_off_when_power_steady",
+      "title_en": "Switch the UPS off on days with no load-shedding",
+      "units_saved": 15.5,
+      "rs_saved": 2080,
+      "costs_money": false
+     },
+     {
+      "action": "motor_once",
+      "title_en": "Fill the tank once a day, not in short runs",
+      "units_saved": 5.8,
+      "rs_saved": 1642,
+      "costs_money": false
+     },
+     {
+      "action": "iron_batch",
+      "title_en": "Iron the week's clothes in one go",
+      "units_saved": 3.7,
+      "rs_saved": 1554,
+      "costs_money": false
+     },
+     {
+      "action": "lights_off_1h",
+      "title_en": "Lights off in empty rooms (1 hour less a day)",
+      "units_saved": 2.9,
+      "rs_saved": 1510,
+      "costs_money": false
+     },
+     {
+      "action": "cfl_to_led",
+      "title_en": "Swap energy savers for LEDs",
+      "units_saved": 4.0,
+      "rs_saved": 1554,
+      "costs_money": true
+     }
+    ],
+    "top_3": [
+     {
+      "action": "heater_minus_1h",
+      "title_en": "Run the heater 1 hour less a day",
+      "units_saved": 31.0,
+      "rs_saved": 2738,
+      "costs_money": false
+     },
+     {
+      "action": "geyser_timer",
+      "title_en": "Heat the geyser only before baths (about half the time)",
+      "units_saved": 31.0,
+      "rs_saved": 2738,
+      "costs_money": false
+     },
+     {
+      "action": "ups_off_when_power_steady",
+      "title_en": "Switch the UPS off on days with no load-shedding",
+      "units_saved": 15.5,
+      "rs_saved": 2080,
+      "costs_money": false
+     }
+    ],
+    "top_3_together": {
+     "units": 77.5,
+     "rs": 4798,
+     "new_bill_rs": 11104
+    },
+    "line_200": null
+   }
+  },
+  {
+   "id": "big_home_ac",
+   "name": "Bigger home, AC on heat, electric geyser",
+   "load_kw": 5,
+   "protected_history": false,
+   "items": [
+    {
+     "id": "led_bulb",
+     "count": 18
+    },
+    {
+     "id": "fridge_inverter"
+    },
+    {
+     "id": "deep_freezer"
+    },
+    {
+     "id": "tv",
+     "count": 2
+    },
+    {
+     "id": "phone",
+     "count": 6
+    },
+    {
+     "id": "router"
+    },
+    {
+     "id": "iron",
+     "hours": 0.5
+    },
+    {
+     "id": "washing_machine"
+    },
+    {
+     "id": "water_motor",
+     "hours": 1
+    },
+    {
+     "id": "ups"
+    },
+    {
+     "id": "electric_geyser",
+     "hours": 1.5
+    },
+    {
+     "id": "ac_inverter",
+     "hours": 3
+    },
+    {
+     "id": "desktop_pc"
+    },
+    {
+     "id": "microwave"
+    },
+    {
+     "id": "kettle"
+    }
+   ],
+   "december_units": 455.5,
+   "lines": [
+    {
+     "id": "led_bulb",
+     "count": 18,
+     "hours": 5,
+     "units_month": 33.5
+    },
+    {
+     "id": "fridge_inverter",
+     "count": 1,
+     "hours": 24,
+     "units_month": 27.9
+    },
+    {
+     "id": "deep_freezer",
+     "count": 1,
+     "hours": 24,
+     "units_month": 46.5
+    },
+    {
+     "id": "tv",
+     "count": 2,
+     "hours": 4,
+     "units_month": 17.4
+    },
+    {
+     "id": "phone",
+     "count": 6,
+     "hours": 3,
+     "units_month": 5.6
+    },
+    {
+     "id": "router",
+     "count": 1,
+     "hours": 24,
+     "units_month": 7.4
+    },
+    {
+     "id": "iron",
+     "count": 1,
+     "hours": 0.5,
+     "units_month": 15.5
+    },
+    {
+     "id": "washing_machine",
+     "count": 1,
+     "hours": 0.5,
+     "units_month": 6.2
+    },
+    {
+     "id": "water_motor",
+     "count": 1,
+     "hours": 1,
+     "units_month": 23.2
+    },
+    {
+     "id": "ups",
+     "count": 1,
+     "hours": 24,
+     "units_month": 31.0
+    },
+    {
+     "id": "electric_geyser",
+     "count": 1,
+     "hours": 1.5,
+     "units_month": 93.0
+    },
+    {
+     "id": "ac_inverter",
+     "count": 1,
+     "hours": 3,
+     "units_month": 111.6
+    },
+    {
+     "id": "desktop_pc",
+     "count": 1,
+     "hours": 3,
+     "units_month": 18.6
+    },
+    {
+     "id": "microwave",
+     "count": 1,
+     "hours": 0.17,
+     "units_month": 6.6
+    },
+    {
+     "id": "kettle",
+     "count": 1,
+     "hours": 0.2,
+     "units_month": 11.5
+    }
+   ],
+   "december_bill": {
+    "units": 456,
+    "billed_as": "non_protected",
+    "energy_rs": 17761,
+    "fixed_rs": 2500,
+    "ffca_qta_rs": 1849,
+    "gst_rs": 3980,
+    "total_rs": 26090
+   },
+   "summer_units_same_home_for_comparison": 812.1,
+   "savings": {
+    "all_options": [
+     {
+      "action": "geyser_timer",
+      "title_en": "Heat the geyser only before baths (about half the time)",
+      "units_saved": 46.5,
+      "rs_saved": 2385,
+      "costs_money": false
+     },
+     {
+      "action": "freezer_off",
+      "title_en": "Empty and switch off the deep freezer in winter",
+      "units_saved": 46.5,
+      "rs_saved": 2385,
+      "costs_money": false
+     },
+     {
+      "action": "ac_heat_minus_1h",
+      "title_en": "Use the AC heater 1 hour less, at 22 C",
+      "units_saved": 37.2,
+      "rs_saved": 1928,
+      "costs_money": false
+     },
+     {
+      "action": "ups_off_when_power_steady",
+      "title_en": "Switch the UPS off on days with no load-shedding",
+      "units_saved": 15.5,
+      "rs_saved": 812,
+      "costs_money": false
+     },
+     {
+      "action": "motor_once",
+      "title_en": "Fill the tank once a day, not in short runs",
+      "units_saved": 7.7,
+      "rs_saved": 406,
+      "costs_money": false
+     },
+     {
+      "action": "iron_batch",
+      "title_en": "Iron the week's clothes in one go",
+      "units_saved": 6.2,
+      "rs_saved": 355,
+      "costs_money": false
+     },
+     {
+      "action": "lights_off_1h",
+      "title_en": "Lights off in empty rooms (1 hour less a day)",
+      "units_saved": 6.7,
+      "rs_saved": 355,
+      "costs_money": false
+     }
+    ],
+    "top_3": [
+     {
+      "action": "geyser_timer",
+      "title_en": "Heat the geyser only before baths (about half the time)",
+      "units_saved": 46.5,
+      "rs_saved": 2385,
+      "costs_money": false
+     },
+     {
+      "action": "freezer_off",
+      "title_en": "Empty and switch off the deep freezer in winter",
+      "units_saved": 46.5,
+      "rs_saved": 2385,
+      "costs_money": false
+     },
+     {
+      "action": "ac_heat_minus_1h",
+      "title_en": "Use the AC heater 1 hour less, at 22 C",
+      "units_saved": 37.2,
+      "rs_saved": 1928,
+      "costs_money": false
+     }
+    ],
+    "top_3_together": {
+     "units": 130.2,
+     "rs": 8193,
+     "new_bill_rs": 17897
+    },
+    "line_200": null
+   }
+  }
+ ]
+}

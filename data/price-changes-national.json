@@ -1,0 +1,529 @@
+{
+ "week_ended": "2026-12-10",
+ "compared_with": {
+  "last_week": "2026-12-03",
+  "last_year": "2025-12-11"
+ },
+ "source_url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI-Executive-Summary-Report_10.12.2026.pdf",
+ "headline": {
+  "spi_index": 368.55,
+  "week_on_week_pct": -0.15,
+  "year_on_year_pct": 9.78,
+  "items_up": 16,
+  "items_down": 11,
+  "items_same": 24
+ },
+ "use_for": "What changed: apply yoy_pct to the city price to estimate last year's city price; label it an estimate (national change, not the city's own).",
+ "items": [
+  {
+   "spi_item_no": 1,
+   "item": "Eggs Hen (Farm)",
+   "unit": "1 Dozen",
+   "price_2026_12_10": 345.06,
+   "price_2026_12_03": 329.33,
+   "price_2025_12_11": 357.51,
+   "wow_pct": 4.78,
+   "yoy_pct": -3.48
+  },
+  {
+   "spi_item_no": 2,
+   "item": "Match Box",
+   "unit": "Each",
+   "price_2026_12_10": 6.64,
+   "price_2026_12_03": 6.35,
+   "price_2025_12_11": 6.24,
+   "wow_pct": 4.57,
+   "yoy_pct": 6.41
+  },
+  {
+   "spi_item_no": 3,
+   "item": "LPG 11.67 kg Cylinder",
+   "unit": "Each",
+   "price_2026_12_10": 5619.54,
+   "price_2026_12_03": 5511.36,
+   "price_2025_12_11": 3471.28,
+   "wow_pct": 1.96,
+   "yoy_pct": 61.89
+  },
+  {
+   "spi_item_no": 4,
+   "item": "Salt Powdered (NATIONAL/SHAN) 800 gm Packet",
+   "unit": "Each",
+   "price_2026_12_10": 63.58,
+   "price_2026_12_03": 62.43,
+   "price_2025_12_11": 67.83,
+   "wow_pct": 1.84,
+   "yoy_pct": -6.27
+  },
+  {
+   "spi_item_no": 5,
+   "item": "Bananas (Kela) Local",
+   "unit": "1 Dozen",
+   "price_2026_12_10": 127.76,
+   "price_2026_12_03": 126.07,
+   "price_2025_12_11": 129.94,
+   "wow_pct": 1.34,
+   "yoy_pct": -1.68
+  },
+  {
+   "spi_item_no": 6,
+   "item": "Wheat Flour",
+   "unit": "Bag 20 Kg",
+   "price_2026_12_10": 3314.63,
+   "price_2026_12_03": 3271.33,
+   "price_2025_12_11": 2202.31,
+   "wow_pct": 1.32,
+   "yoy_pct": 50.51
+  },
+  {
+   "spi_item_no": 7,
+   "item": "Garlic (Lehsun)",
+   "unit": "1 Kg",
+   "price_2026_12_10": 434.34,
+   "price_2026_12_03": 429.42,
+   "price_2025_12_11": 424.87,
+   "wow_pct": 1.15,
+   "yoy_pct": 2.23
+  },
+  {
+   "spi_item_no": 8,
+   "item": "Petrol Super",
+   "unit": "Per Litre",
+   "price_2026_12_10": 317.1,
+   "price_2026_12_03": 314.11,
+   "price_2025_12_11": 265.19,
+   "wow_pct": 0.95,
+   "yoy_pct": 19.57
+  },
+  {
+   "spi_item_no": 9,
+   "item": "Vegetable Ghee DALDA/HABIB 2.5 kg",
+   "unit": "Tin Each",
+   "price_2026_12_10": 1612.09,
+   "price_2026_12_03": 1602.98,
+   "price_2025_12_11": 1523.63,
+   "wow_pct": 0.57,
+   "yoy_pct": 5.81
+  },
+  {
+   "spi_item_no": 10,
+   "item": "Cooking Oil DALDA or Other Similar Brand (SN) 5 Litre",
+   "unit": "Tin Each",
+   "price_2026_12_10": 3148.04,
+   "price_2026_12_03": 3131.41,
+   "price_2025_12_11": 3017.85,
+   "wow_pct": 0.53,
+   "yoy_pct": 4.31
+  },
+  {
+   "spi_item_no": 11,
+   "item": "Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg",
+   "unit": "Pouch Each",
+   "price_2026_12_10": 629.04,
+   "price_2026_12_03": 625.77,
+   "price_2025_12_11": 588.66,
+   "wow_pct": 0.52,
+   "yoy_pct": 6.86
+  },
+  {
+   "spi_item_no": 12,
+   "item": "Pulse Mash (Washed)",
+   "unit": "1 Kg",
+   "price_2026_12_10": 476.37,
+   "price_2026_12_03": 473.97,
+   "price_2025_12_11": 440.3,
+   "wow_pct": 0.51,
+   "yoy_pct": 8.19
+  },
+  {
+   "spi_item_no": 13,
+   "item": "Firewood Whole",
+   "unit": "40 Kg",
+   "price_2026_12_10": 1579.13,
+   "price_2026_12_03": 1573.38,
+   "price_2025_12_11": 1432.18,
+   "wow_pct": 0.37,
+   "yoy_pct": 10.26
+  },
+  {
+   "spi_item_no": 14,
+   "item": "Tea Prepared Ordinary",
+   "unit": "Per Cup",
+   "price_2026_12_10": 67.42,
+   "price_2026_12_03": 67.33,
+   "price_2025_12_11": 63.0,
+   "wow_pct": 0.13,
+   "yoy_pct": 7.02
+  },
+  {
+   "spi_item_no": 15,
+   "item": "Curd (Dahi) Loose",
+   "unit": "1 Kg",
+   "price_2026_12_10": 259.84,
+   "price_2026_12_03": 259.63,
+   "price_2025_12_11": 238.55,
+   "wow_pct": 0.08,
+   "yoy_pct": 8.92
+  },
+  {
+   "spi_item_no": 16,
+   "item": "Mustard Oil (Average Quality)",
+   "unit": "1 Kg",
+   "price_2026_12_10": 572.55,
+   "price_2026_12_03": 572.41,
+   "price_2025_12_11": 539.95,
+   "wow_pct": 0.02,
+   "yoy_pct": 6.04
+  },
+  {
+   "spi_item_no": 17,
+   "item": "Tomatoes",
+   "unit": "1 Kg",
+   "price_2026_12_10": 94.33,
+   "price_2026_12_03": 110.31,
+   "price_2025_12_11": 79.95,
+   "wow_pct": -14.49,
+   "yoy_pct": 17.99
+  },
+  {
+   "spi_item_no": 18,
+   "item": "Chicken Farm Broiler (Live)",
+   "unit": "1 Kg",
+   "price_2026_12_10": 417.57,
+   "price_2026_12_03": 454.07,
+   "price_2025_12_11": 363.21,
+   "wow_pct": -8.04,
+   "yoy_pct": 14.97
+  },
+  {
+   "spi_item_no": 19,
+   "item": "Onions",
+   "unit": "1 Kg",
+   "price_2026_12_10": 111.44,
+   "price_2026_12_03": 119.61,
+   "price_2025_12_11": 102.32,
+   "wow_pct": -6.83,
+   "yoy_pct": 8.91
+  },
+  {
+   "spi_item_no": 20,
+   "item": "Sugar Refined",
+   "unit": "1 Kg",
+   "price_2026_12_10": 136.03,
+   "price_2026_12_03": 138.85,
+   "price_2025_12_11": 174.68,
+   "wow_pct": -2.03,
+   "yoy_pct": -22.13
+  },
+  {
+   "spi_item_no": 21,
+   "item": "Hi-Speed Diesel",
+   "unit": "Per Litre",
+   "price_2026_12_10": 337.2,
+   "price_2026_12_03": 342.23,
+   "price_2025_12_11": 281.42,
+   "wow_pct": -1.47,
+   "yoy_pct": 19.82
+  },
+  {
+   "spi_item_no": 22,
+   "item": "Potatoes",
+   "unit": "1 Kg",
+   "price_2026_12_10": 62.49,
+   "price_2026_12_03": 63.25,
+   "price_2025_12_11": 69.15,
+   "wow_pct": -1.2,
+   "yoy_pct": -9.63
+  },
+  {
+   "spi_item_no": 23,
+   "item": "Rice Basmati Broken (Average Quality)",
+   "unit": "1 Kg",
+   "price_2026_12_10": 216.13,
+   "price_2026_12_03": 217.64,
+   "price_2025_12_11": 214.81,
+   "wow_pct": -0.69,
+   "yoy_pct": 0.61
+  },
+  {
+   "spi_item_no": 24,
+   "item": "Gur (Average Quality)",
+   "unit": "1 Kg",
+   "price_2026_12_10": 224.85,
+   "price_2026_12_03": 225.97,
+   "price_2025_12_11": 237.74,
+   "wow_pct": -0.5,
+   "yoy_pct": -5.42
+  },
+  {
+   "spi_item_no": 25,
+   "item": "Pulse Moong (Washed)",
+   "unit": "1 Kg",
+   "price_2026_12_10": 349.25,
+   "price_2026_12_03": 350.07,
+   "price_2025_12_11": 380.8,
+   "wow_pct": -0.23,
+   "yoy_pct": -8.29
+  },
+  {
+   "spi_item_no": 26,
+   "item": "Pulse Masoor (Washed)",
+   "unit": "1 Kg",
+   "price_2026_12_10": 267.35,
+   "price_2026_12_03": 267.62,
+   "price_2025_12_11": 285.38,
+   "wow_pct": -0.1,
+   "yoy_pct": -6.32
+  },
+  {
+   "spi_item_no": 27,
+   "item": "Pulse Gram",
+   "unit": "1 Kg",
+   "price_2026_12_10": 302.66,
+   "price_2026_12_03": 302.79,
+   "price_2025_12_11": 270.32,
+   "wow_pct": -0.04,
+   "yoy_pct": 11.96
+  },
+  {
+   "spi_item_no": 28,
+   "item": "Rice IRRI-6/9 (Sindh/Punjab)",
+   "unit": "1 Kg",
+   "price_2026_12_10": 154.4,
+   "price_2026_12_03": 154.4,
+   "price_2025_12_11": 156.75,
+   "wow_pct": 0.0,
+   "yoy_pct": -1.5
+  },
+  {
+   "spi_item_no": 29,
+   "item": "Bread plain (Small Size)",
+   "unit": "Each",
+   "price_2026_12_10": 125.47,
+   "price_2026_12_03": 125.47,
+   "price_2025_12_11": 111.36,
+   "wow_pct": 0.0,
+   "yoy_pct": 12.67
+  },
+  {
+   "spi_item_no": 30,
+   "item": "Beef with Bone (Average Quality)",
+   "unit": "1 Kg",
+   "price_2026_12_10": 1285.66,
+   "price_2026_12_03": 1285.66,
+   "price_2025_12_11": 1157.64,
+   "wow_pct": 0.0,
+   "yoy_pct": 11.06
+  },
+  {
+   "spi_item_no": 31,
+   "item": "Mutton (Average Quality)",
+   "unit": "1 Kg",
+   "price_2026_12_10": 2407.54,
+   "price_2026_12_03": 2407.54,
+   "price_2025_12_11": 2100.99,
+   "wow_pct": 0.0,
+   "yoy_pct": 14.59
+  },
+  {
+   "spi_item_no": 32,
+   "item": "Milk fresh (Un-boiled)",
+   "unit": "1 Ltr",
+   "price_2026_12_10": 221.11,
+   "price_2026_12_03": 221.11,
+   "price_2025_12_11": 202.96,
+   "wow_pct": 0.0,
+   "yoy_pct": 8.94
+  },
+  {
+   "spi_item_no": 33,
+   "item": "Powdered Milk NIDO 390 gm Polybag",
+   "unit": "Each",
+   "price_2026_12_10": 1127.03,
+   "price_2026_12_03": 1127.03,
+   "price_2025_12_11": 1132.84,
+   "wow_pct": 0.0,
+   "yoy_pct": -0.51
+  },
+  {
+   "spi_item_no": 34,
+   "item": "Chilies Powder NATIONAL 200 gm Packet",
+   "unit": "Each",
+   "price_2026_12_10": 372.39,
+   "price_2026_12_03": 372.39,
+   "price_2025_12_11": 322.29,
+   "wow_pct": 0.0,
+   "yoy_pct": 15.55
+  },
+  {
+   "spi_item_no": 35,
+   "item": "Tea Lipton Yellow Label 190 gm Packet",
+   "unit": "Each",
+   "price_2026_12_10": 465.35,
+   "price_2026_12_03": 465.35,
+   "price_2025_12_11": 447.06,
+   "wow_pct": 0.0,
+   "yoy_pct": 4.09
+  },
+  {
+   "spi_item_no": 36,
+   "item": "Cooked Beef at Average Hotel",
+   "unit": "Per Plate",
+   "price_2026_12_10": 325.93,
+   "price_2026_12_03": 325.93,
+   "price_2025_12_11": 315.49,
+   "wow_pct": 0.0,
+   "yoy_pct": 3.31
+  },
+  {
+   "spi_item_no": 37,
+   "item": "Cooked Daal at Average Hotel",
+   "unit": "Per Plate",
+   "price_2026_12_10": 179.2,
+   "price_2026_12_03": 179.2,
+   "price_2025_12_11": 167.79,
+   "wow_pct": 0.0,
+   "yoy_pct": 6.8
+  },
+  {
+   "spi_item_no": 38,
+   "item": "Cigarettes Capstan 20'S Packet",
+   "unit": "Each",
+   "price_2026_12_10": 253.27,
+   "price_2026_12_03": 253.27,
+   "price_2025_12_11": 244.43,
+   "wow_pct": 0.0,
+   "yoy_pct": 3.62
+  },
+  {
+   "spi_item_no": 39,
+   "item": "Long Cloth 57in Gul Ahmed/Al Karam",
+   "unit": "1 mtr",
+   "price_2026_12_10": 691.45,
+   "price_2026_12_03": 691.45,
+   "price_2025_12_11": 660.47,
+   "wow_pct": 0.0,
+   "yoy_pct": 4.69
+  },
+  {
+   "spi_item_no": 40,
+   "item": "Shirting (Average Quality)",
+   "unit": "1 mtr",
+   "price_2026_12_10": 563.89,
+   "price_2026_12_03": 563.89,
+   "price_2025_12_11": 506.6,
+   "wow_pct": 0.0,
+   "yoy_pct": 11.31
+  },
+  {
+   "spi_item_no": 41,
+   "item": "Lawn Printed Gul Ahmed/Al Karam",
+   "unit": "1 mtr",
+   "price_2026_12_10": 682.96,
+   "price_2026_12_03": 682.96,
+   "price_2025_12_11": 662.54,
+   "wow_pct": 0.0,
+   "yoy_pct": 3.08
+  },
+  {
+   "spi_item_no": 42,
+   "item": "Georgette (Average Quality)",
+   "unit": "1 mtr",
+   "price_2026_12_10": 324.62,
+   "price_2026_12_03": 324.62,
+   "price_2025_12_11": 306.83,
+   "wow_pct": 0.0,
+   "yoy_pct": 5.8
+  },
+  {
+   "spi_item_no": 43,
+   "item": "Gents Sandal Bata",
+   "unit": "Pair",
+   "price_2026_12_10": 2499.0,
+   "price_2026_12_03": 2499.0,
+   "price_2025_12_11": 2499.0,
+   "wow_pct": 0.0,
+   "yoy_pct": 0.0
+  },
+  {
+   "spi_item_no": 44,
+   "item": "Gents Sponge Chappal Bata",
+   "unit": "Pair",
+   "price_2026_12_10": 699.0,
+   "price_2026_12_03": 699.0,
+   "price_2025_12_11": 599.0,
+   "wow_pct": 0.0,
+   "yoy_pct": 16.69
+  },
+  {
+   "spi_item_no": 45,
+   "item": "Ladies Sandal Bata",
+   "unit": "Pair",
+   "price_2026_12_10": 1499.0,
+   "price_2026_12_03": 1499.0,
+   "price_2025_12_11": 1399.0,
+   "wow_pct": 0.0,
+   "yoy_pct": 7.15
+  },
+  {
+   "spi_item_no": 46,
+   "item": "Electricity Charges for Q1",
+   "unit": "Per Unit",
+   "price_2026_12_10": 7.76,
+   "price_2026_12_03": 7.76,
+   "price_2025_12_11": 6.0,
+   "wow_pct": 0.0,
+   "yoy_pct": 29.33
+  },
+  {
+   "spi_item_no": 47,
+   "item": "Gas Charges upto 3.3719 MMBTU",
+   "unit": "MMBTU",
+   "price_2026_12_10": 2566.5,
+   "price_2026_12_03": 2566.5,
+   "price_2025_12_11": 2566.5,
+   "wow_pct": 0.0,
+   "yoy_pct": 0.0
+  },
+  {
+   "spi_item_no": 48,
+   "item": "Energy Saver Philips 14 Watt",
+   "unit": "Each",
+   "price_2026_12_10": 402.11,
+   "price_2026_12_03": 402.11,
+   "price_2025_12_11": 397.24,
+   "wow_pct": 0.0,
+   "yoy_pct": 1.23
+  },
+  {
+   "spi_item_no": 49,
+   "item": "Sufi Washing Soap 250 gm",
+   "unit": "Cake Each",
+   "price_2026_12_10": 145.33,
+   "price_2026_12_03": 145.33,
+   "price_2025_12_11": 133.51,
+   "wow_pct": 0.0,
+   "yoy_pct": 8.85
+  },
+  {
+   "spi_item_no": 50,
+   "item": "Telephone Call Charges",
+   "unit": "Per Minute",
+   "price_2026_12_10": 1.79,
+   "price_2026_12_03": 1.79,
+   "price_2025_12_11": 1.79,
+   "wow_pct": 0.0,
+   "yoy_pct": 0.0
+  },
+  {
+   "spi_item_no": 51,
+   "item": "Toilet Soap LIFEBUOY 115 gm",
+   "unit": "Each",
+   "price_2026_12_10": 133.27,
+   "price_2026_12_03": 133.27,
+   "price_2025_12_11": 115.66,
+   "wow_pct": 0.0,
+   "yoy_pct": 15.23
+  }
+ ]
+}

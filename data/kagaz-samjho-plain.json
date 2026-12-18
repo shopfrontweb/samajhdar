@@ -1,0 +1,1155 @@
+{
+ "section": "Kagaz Samjho (inside Scam ya Sach?)",
+ "language_note": "ru = Roman Urdu, en = English. Written for the app; plain words, short lines.",
+ "flags": {
+  "ok": {
+   "en": "Fine",
+   "ru": "Theek"
+  },
+  "check": {
+   "en": "Check this",
+   "ru": "Dekh lein"
+  },
+  "danger": {
+   "en": "Careful",
+   "ru": "Khabardar"
+  }
+ },
+ "verdicts": {
+  "ok": {
+   "en": "Looks normal",
+   "ru": "Theek lagta hai"
+  },
+  "check": {
+   "en": "Check before signing",
+   "ru": "Sign se pehle check karein"
+  },
+  "danger": {
+   "en": "Do not sign or pay yet",
+   "ru": "Abhi sign ya payment na karein"
+  }
+ },
+ "disclaimer": {
+  "en": "This is a simple explanation, not legal advice. For a decision, ask a lawyer or the free legal help below.",
+  "ru": "Yeh sirf asaan wazahat hai, qanooni mashwara nahi. Faisle se pehle wakeel ya muft qanooni madad se poochein."
+ },
+ "contacts": {
+  "dlec": {
+   "name": "District Legal Empowerment Committee (DLEC)",
+   "how_en": "Free lawyer for people who cannot pay. Write a plain-paper request to the district and sessions judge with a CNIC copy.",
+   "how_ru": "Jo log wakeel ki fees nahi de sakte un ke liye muft wakeel. District and sessions judge ke naam saade kaghaz par darkhwast aur CNIC copy dein."
+  },
+  "slacc": {
+   "name": "Legal Aid Society helpline (SLACC)",
+   "number": "0800-70806",
+   "how_en": "Free legal advice by phone, 24/7, toll-free.",
+   "how_ru": "Phone par muft qanooni mashwara, 24 ghante, free call."
+  },
+  "nccia": {
+   "name": "NCCIA cyber crime",
+   "number": "1799",
+   "how_en": "Fake notices, blackmail, online fraud.",
+   "how_ru": "Jaali notice, blackmail, online fraud."
+  },
+  "estamp": {
+   "name": "Punjab e-stamping help",
+   "number": "042-111-22-22-77",
+   "how_en": "Questions about an e-stamp paper, Mon to Sat 8 AM to 5 PM.",
+   "how_ru": "E-stamp paper ke sawal, peer se hafta subah 8 se shaam 5."
+  }
+ },
+ "documents": [
+  {
+   "id": "rent_agreement",
+   "title": {
+    "en": "Rent agreement",
+    "ru": "Kirayanama"
+   },
+   "what_it_is": {
+    "en": "A written deal between you and the landlord: the rent, how long you stay, how much the rent can go up, and when you can be asked to leave.",
+    "ru": "Aap aur malik-e-makan ke darmiyan likha hua muahida: kiraya kitna, kitne arse ke liye, kiraya kitna barhega, aur kab ghar khali karna par sakta hai."
+   },
+   "means_for_you": [
+    {
+     "en": "You pay the rent written here, on the date written here.",
+     "ru": "Jo kiraya aur jo tareekh likhi hai, wohi dena hai."
+    },
+    {
+     "en": "If no rise is written for the period, the rent stays the same until the period ends (Punjab law).",
+     "ru": "Agar arse ke dauran izafa nahi likha, to arsa khatam hone tak kiraya wohi rahega (Punjab qanoon)."
+    },
+    {
+     "en": "Your security money comes back when you leave, unless the paper says otherwise. Make sure it says it comes back.",
+     "ru": "Ghar chhorne par security wapas milni chahiye. Dekhein ke kaghaz mein wapsi likhi ho."
+    },
+    {
+     "en": "The landlord can make you leave when the period ends, or if rent is 30 days late, or if you break a term.",
+     "ru": "Arsa khatam hone par, kiraya 30 din late hone par, ya shart torne par malik ghar khali karwa sakta hai."
+    }
+   ],
+   "red_flags": [
+    {
+     "en": "Rent \"will go up as the landlord decides\"",
+     "ru": "\"Kiraya malik ki marzi se barhega\""
+    },
+    {
+     "en": "Security marked \"non-refundable\"",
+     "ru": "Security \"wapas nahi hogi\""
+    },
+    {
+     "en": "You pay for all repairs, even roof and wiring",
+     "ru": "Har marammat, chhat aur wiring bhi, aap ke zimme"
+    },
+    {
+     "en": "Very short notice, like 3 or 7 days",
+     "ru": "Bohat kam notice, jaise 3 ya 7 din"
+    },
+    {
+     "en": "Only the landlord keeps the copy",
+     "ru": "Copy sirf malik ke paas"
+    },
+    {
+     "en": "Blank spaces to fill later",
+     "ru": "Khali jagah jo baad mein bhari jayegi"
+    }
+   ],
+   "next_steps": [
+    {
+     "en": "Ask for the rise to be written as a number, like 10% a year.",
+     "ru": "Izafa number mein likhwayein, jaise 10% saal."
+    },
+    {
+     "en": "Get \"security will be returned on leaving\" written in.",
+     "ru": "\"Ghar chhorne par security wapas hogi\" likhwayein."
+    },
+    {
+     "en": "Keep your own signed copy and register the tenancy with the police (station, Khidmat Markaz or Punjab Police app).",
+     "ru": "Apni signed copy rakhein aur police ke paas kirayedar ka andraj karwayein (thana, Khidmat Markaz ya Punjab Police app)."
+    },
+    {
+     "en": "Never sign with blank spaces.",
+     "ru": "Khali jagah ke saath kabhi sign na karein."
+    }
+   ],
+   "contacts": [
+    "dlec",
+    "slacc"
+   ],
+   "disclaimer": {
+    "en": "This is a simple explanation, not legal advice. For a decision, ask a lawyer or the free legal help below.",
+    "ru": "Yeh sirf asaan wazahat hai, qanooni mashwara nahi. Faisle se pehle wakeel ya muft qanooni madad se poochein."
+   }
+  },
+  {
+   "id": "stamp_paper_deal",
+   "title": {
+    "en": "Stamp paper deal (bayana, iqrarnama)",
+    "ru": "Stamp paper ka sauda (bayana, iqrarnama)"
+   },
+   "what_it_is": {
+    "en": "A promise to sell a plot, house or car, with token money (bayana) paid now and the rest later.",
+    "ru": "Plot, ghar ya gaari bechne ka wada. Bayana abhi diya jata hai aur baqi raqam baad mein."
+   },
+   "means_for_you": [
+    {
+     "en": "You do not own the property yet. You own a promise.",
+     "ru": "Abhi property aap ki nahi hui, sirf wada hua hai."
+    },
+    {
+     "en": "The paper decides what happens to your token if either side backs out.",
+     "ru": "Kaghaz batata hai ke koi peeche hata to bayana ka kya hoga."
+    },
+    {
+     "en": "A fair deal is the same both ways: buyer loses the token, seller pays it back double.",
+     "ru": "Insaaf wala sauda dono taraf barabar hota hai: buyer hate to bayana gaya, seller hate to double wapas."
+    }
+   ],
+   "red_flags": [
+    {
+     "en": "No e-stamp number, or an old paper stamp",
+     "ru": "E-stamp number nahi, ya purana kaghazi stamp"
+    },
+    {
+     "en": "Seller name or father name differs from the Fard",
+     "ru": "Bechne wale ya walid ka naam Fard se mukhtalif"
+    },
+    {
+     "en": "Only the buyer loses money if the deal breaks",
+     "ru": "Deal tootne par sirf buyer ka nuqsan"
+    },
+    {
+     "en": "No fixed date for full payment and transfer",
+     "ru": "Poori adaigi aur intiqal ki tareekh fix nahi"
+    },
+    {
+     "en": "Power of attorney instead of transfer in your name",
+     "ru": "Aap ke naam intiqal ki jagah mukhtar-nama"
+    }
+   ],
+   "next_steps": [
+    {
+     "en": "Check the e-stamp number on the Punjab e-stamping portal.",
+     "ru": "E-stamp number Punjab e-stamping portal par check karein."
+    },
+    {
+     "en": "Match the seller's full name and father's name with the Fard.",
+     "ru": "Bechne wale ka poora naam aur walid ka naam Fard se milayein."
+    },
+    {
+     "en": "Get a fixed transfer date and a \"double back if seller backs out\" line.",
+     "ru": "Intiqal ki pakki tareekh aur \"seller hata to double wapas\" likhwayein."
+    },
+    {
+     "en": "Pay the token by bank, not cash.",
+     "ru": "Bayana bank se dein, cash nahi."
+    }
+   ],
+   "contacts": [
+    "estamp",
+    "dlec",
+    "slacc"
+   ],
+   "disclaimer": {
+    "en": "This is a simple explanation, not legal advice. For a decision, ask a lawyer or the free legal help below.",
+    "ru": "Yeh sirf asaan wazahat hai, qanooni mashwara nahi. Faisle se pehle wakeel ya muft qanooni madad se poochein."
+   }
+  },
+  {
+   "id": "loan_app_terms",
+   "title": {
+    "en": "Loan app terms",
+    "ru": "Loan app ki sharait"
+   },
+   "what_it_is": {
+    "en": "The cost and rules of a small loan from a phone app.",
+    "ru": "Phone app se chhote qarz ki qeemat aur sharait."
+   },
+   "means_for_you": [
+    {
+     "en": "Since Nov 2026, a licensed app can charge at most about Rs 25 a day on Rs 10,000 (Rs 19 if you borrowed before), all fees included.",
+     "ru": "Nov 2026 se license wali app Rs 10,000 par saari fees mila kar zyada se zyada taqreeban Rs 25 rozana le sakti hai (pehle le chuke hon to Rs 19)."
+    },
+    {
+     "en": "In total you never pay back more than double the loan.",
+     "ru": "Kul milakar qarz ke double se zyada kabhi wapas nahi dena."
+    },
+    {
+     "en": "No late charge for the first 3 days after the due date, and no automatic rollover.",
+     "ru": "Due date ke baad pehle 3 din late charge nahi, aur khud-ba-khud loan aage nahi barh sakta."
+    },
+    {
+     "en": "You can pay early and pay only for the days used.",
+     "ru": "Jaldi wapas karein to sirf istemal ke dinon ka charge."
+    }
+   ],
+   "red_flags": [
+    {
+     "en": "Fee to pay before you get the loan",
+     "ru": "Loan milne se pehle fee"
+    },
+    {
+     "en": "Daily charge above about Rs 25 on Rs 10,000",
+     "ru": "Rs 10,000 par Rs 25 rozana se zyada"
+    },
+    {
+     "en": "\"Auto-renews\" or \"rollover\"",
+     "ru": "\"Auto-renew\" ya \"rollover\""
+    },
+    {
+     "en": "Access to your contacts, photos or SMS",
+     "ru": "Contacts, photos ya SMS tak rasai"
+    },
+    {
+     "en": "Lender not on the SECP list",
+     "ru": "Company SECP list mein nahi"
+    }
+   ],
+   "next_steps": [
+    {
+     "en": "Check the app on the SECP list of licensed lenders.",
+     "ru": "App ko SECP ki license list mein check karein."
+    },
+    {
+     "en": "Never pay a fee before the loan arrives.",
+     "ru": "Loan aane se pehle koi fee na dein."
+    },
+    {
+     "en": "If an app threatens you or messages your contacts, report it to SECP and call 1799.",
+     "ru": "App dhamki de ya contacts ko message kare to SECP ko shikayat aur 1799 par call."
+    }
+   ],
+   "contacts": [
+    "nccia",
+    "slacc"
+   ],
+   "disclaimer": {
+    "en": "This is a simple explanation, not legal advice. For a decision, ask a lawyer or the free legal help below.",
+    "ru": "Yeh sirf asaan wazahat hai, qanooni mashwara nahi. Faisle se pehle wakeel ya muft qanooni madad se poochein."
+   }
+  },
+  {
+   "id": "fbr_notice",
+   "title": {
+    "en": "FBR tax notice",
+    "ru": "FBR tax notice"
+   },
+   "what_it_is": {
+    "en": "A letter from the tax office saying what it wants from you, under which section, and by when.",
+    "ru": "Tax daftar ka khat jo batata hai ke woh aap se kya chahta hai, kis section ke tehat aur kab tak."
+   },
+   "means_for_you": [
+    {
+     "en": "Section 114(4): file your missing tax return. 116: send a wealth statement. 176: send documents. 122 or 177: they are checking your taxes.",
+     "ru": "Section 114(4): rehti hui return jama karein. 116: wealth statement. 176: kaghazat bhejein. 122 ya 177: aap ka tax check ho raha hai."
+    },
+    {
+     "en": "Answer before the date on the notice, usually 7 to 30 days.",
+     "ru": "Notice par likhi tareekh se pehle jawab dein, aam tor par 7 se 30 din."
+    },
+    {
+     "en": "If you ignore it, a penalty can follow (section 182).",
+     "ru": "Nazar-andaz karein to jurmana ho sakta hai (section 182)."
+    }
+   ],
+   "red_flags": [
+    {
+     "en": "Asks you to pay into a personal account or wallet",
+     "ru": "Zaati account ya wallet mein paise maange"
+    },
+    {
+     "en": "Not visible in your IRIS account",
+     "ru": "Aap ke IRIS mein nazar nahi aata"
+    },
+    {
+     "en": "Threatens arrest today",
+     "ru": "Aaj hi giraftari ki dhamki"
+    },
+    {
+     "en": "Comes only on WhatsApp",
+     "ru": "Sirf WhatsApp par aaya"
+    }
+   ],
+   "next_steps": [
+    {
+     "en": "Log in to IRIS and look under Notices and Orders.",
+     "ru": "IRIS mein login karein aur Notices and Orders dekhein."
+    },
+    {
+     "en": "If it is there, reply through IRIS before the date, or ask a tax adviser.",
+     "ru": "Wahan ho to tareekh se pehle IRIS se jawab dein, ya tax wale se poochein."
+    },
+    {
+     "en": "Pay tax only through a PSID challan from IRIS, never to a person.",
+     "ru": "Tax sirf IRIS ke PSID challan se dein, kisi shakhs ko nahi."
+    }
+   ],
+   "contacts": [
+    "slacc",
+    "dlec"
+   ],
+   "disclaimer": {
+    "en": "This is a simple explanation, not legal advice. For a decision, ask a lawyer or the free legal help below.",
+    "ru": "Yeh sirf asaan wazahat hai, qanooni mashwara nahi. Faisle se pehle wakeel ya muft qanooni madad se poochein."
+   }
+  },
+  {
+   "id": "police_fia_court_notice",
+   "title": {
+    "en": "Police, FIA or court notice",
+    "ru": "Police, FIA ya court ka notice"
+   },
+   "what_it_is": {
+    "en": "A notice that says you are part of a case. Real ones exist, but many on WhatsApp are fake and only want money.",
+    "ru": "Notice ke aap kisi case mein shamil hain. Asli bhi hote hain, lekin WhatsApp wale aksar jaali hote hain aur sirf paise maangte hain."
+   },
+   "means_for_you": [
+    {
+     "en": "Real FIA notices are electronic and carry a QR code.",
+     "ru": "Asli FIA notice electronic hota hai aur us par QR code hota hai."
+    },
+    {
+     "en": "No real agency asks for a \"fine\" by JazzCash or Easypaisa to stop an arrest.",
+     "ru": "Koi asli idara giraftari rokne ke liye JazzCash ya Easypaisa par \"jurmana\" nahi maangta."
+    },
+    {
+     "en": "A real notice asks you to appear or answer, not to pay in hours.",
+     "ru": "Asli notice haazir hone ya jawab dene ko kehta hai, ghanton mein paise dene ko nahi."
+    }
+   ],
+   "red_flags": [
+    {
+     "en": "No QR code",
+     "ru": "QR code nahi"
+    },
+    {
+     "en": "Money to close the case",
+     "ru": "Case band karne ke paise"
+    },
+    {
+     "en": "Sent from a normal mobile number on WhatsApp",
+     "ru": "WhatsApp par aam mobile number se"
+    },
+    {
+     "en": "Deadline in hours",
+     "ru": "Ghanton ki deadline"
+    },
+    {
+     "en": "\"Don't tell anyone\"",
+     "ru": "\"Kisi ko mat batana\""
+    }
+   ],
+   "next_steps": [
+    {
+     "en": "Do not pay and do not reply.",
+     "ru": "Paise na dein, jawab na dein."
+    },
+    {
+     "en": "Tell a family member. Keep screenshots.",
+     "ru": "Ghar walon ko batayein. Screenshot rakhein."
+    },
+    {
+     "en": "Call 1799 to report it.",
+     "ru": "1799 par report karein."
+    },
+    {
+     "en": "If you think it may be real, go to the office yourself with a family member, or ask a lawyer.",
+     "ru": "Agar lagta hai asli ho sakta hai to khud ghar wale ke saath daftar jayein, ya wakeel se poochein."
+    }
+   ],
+   "contacts": [
+    "nccia",
+    "slacc",
+    "dlec"
+   ],
+   "disclaimer": {
+    "en": "This is a simple explanation, not legal advice. For a decision, ask a lawyer or the free legal help below.",
+    "ru": "Yeh sirf asaan wazahat hai, qanooni mashwara nahi. Faisle se pehle wakeel ya muft qanooni madad se poochein."
+   }
+  },
+  {
+   "id": "job_letter",
+   "title": {
+    "en": "Job offer or appointment letter",
+    "ru": "Naukri ka offer ya appointment letter"
+   },
+   "what_it_is": {
+    "en": "The letter that sets your job, pay, hours and how the job can end.",
+    "ru": "Khat jo aap ka kaam, tankhwah, auqaat aur naukri khatam hone ka tareeqa tay karta hai."
+   },
+   "means_for_you": [
+    {
+     "en": "Pay should be at least the minimum wage: federal Rs 40,700 a month for 2026-27 (provinces set their own).",
+     "ru": "Tankhwah kam se kam minimum wage ho: federal Rs 40,700 mahana 2026-27 (soobe apni tay karte hain)."
+    },
+    {
+     "en": "Under the Standing Orders laws, probation is 3 months.",
+     "ru": "Standing Orders qanoon ke mutabiq probation 3 mahine hai."
+    },
+    {
+     "en": "After you are confirmed, either side gives 30 days notice or 30 days pay.",
+     "ru": "Confirm hone ke baad dono taraf 30 din notice ya 30 din ki tankhwah."
+    }
+   ],
+   "red_flags": [
+    {
+     "en": "Fee or \"security\" to join",
+     "ru": "Join karne ke liye fee ya \"security\""
+    },
+    {
+     "en": "Pay below minimum wage",
+     "ru": "Minimum wage se kam tankhwah"
+    },
+    {
+     "en": "Probation longer than 3 months or \"extendable\"",
+     "ru": "3 mahine se lambi ya \"barhayi ja sakti hai\" probation"
+    },
+    {
+     "en": "Penalty bond if you leave",
+     "ru": "Chhorne par jurmane ka bond"
+    },
+    {
+     "en": "Hours \"as required\"",
+     "ru": "Auqaat \"zaroorat ke mutabiq\""
+    }
+   ],
+   "next_steps": [
+    {
+     "en": "Do not pay anything to get a job.",
+     "ru": "Naukri ke liye koi paise na dein."
+    },
+    {
+     "en": "Ask for fixed hours and a 3-month probation in writing.",
+     "ru": "Fix auqaat aur 3 mahine probation likhwayein."
+    },
+    {
+     "en": "Ask them to remove the bond, or get advice before signing it.",
+     "ru": "Bond nikalwayein, ya sign se pehle mashwara lein."
+    }
+   ],
+   "contacts": [
+    "slacc",
+    "dlec"
+   ],
+   "disclaimer": {
+    "en": "This is a simple explanation, not legal advice. For a decision, ask a lawyer or the free legal help below.",
+    "ru": "Yeh sirf asaan wazahat hai, qanooni mashwara nahi. Faisle se pehle wakeel ya muft qanooni madad se poochein."
+   }
+  },
+  {
+   "id": "nikahnama",
+   "title": {
+    "en": "Nikahnama",
+    "ru": "Nikahnama"
+   },
+   "what_it_is": {
+    "en": "The marriage contract form. Some columns set mehr and rights in a divorce.",
+    "ru": "Nikah ka muahida form. Kuch columns haq mehr aur talaq ke huqooq tay karte hain."
+   },
+   "means_for_you": [
+    {
+     "en": "Columns 13 to 16: the mehr, paid now (prompt) or later (deferred).",
+     "ru": "Column 13 se 16: haq mehr, abhi (muajjal) ya baad mein (ghair muajjal)."
+    },
+    {
+     "en": "Column 17: any special conditions, like the right to keep working.",
+     "ru": "Column 17: khaas sharait, jaise naukri jari rakhne ka haq."
+    },
+    {
+     "en": "Column 18: whether the wife is given the right of divorce.",
+     "ru": "Column 18: kya biwi ko talaq ka haq diya gaya."
+    },
+    {
+     "en": "Columns 19 to 21: limits on divorce, an existing wife, and permission for another marriage.",
+     "ru": "Column 19 se 21: talaq par pabandi, pehli biwi, aur doosri shadi ki ijazat."
+    }
+   ],
+   "red_flags": [
+    {
+     "en": "Columns crossed out before you read them",
+     "ru": "Parhne se pehle column kaat diye gaye"
+    },
+    {
+     "en": "Mehr left blank",
+     "ru": "Haq mehr khali"
+    },
+    {
+     "en": "Signing a blank or half-filled form",
+     "ru": "Khali ya aadha bhara form sign karna"
+    }
+   ],
+   "next_steps": [
+    {
+     "en": "Read columns 13 to 19 before signing.",
+     "ru": "Sign se pehle column 13 se 19 parhein."
+    },
+    {
+     "en": "Ask why if any column is crossed out.",
+     "ru": "Koi column kata ho to wajah poochein."
+    },
+    {
+     "en": "Keep a copy of the signed form.",
+     "ru": "Signed form ki copy rakhein."
+    }
+   ],
+   "contacts": [
+    "dlec",
+    "slacc"
+   ],
+   "sensitivity": "Explain the columns only. Never advise on anyone's marriage.",
+   "disclaimer": {
+    "en": "This is a simple explanation, not legal advice. For a decision, ask a lawyer or the free legal help below.",
+    "ru": "Yeh sirf asaan wazahat hai, qanooni mashwara nahi. Faisle se pehle wakeel ya muft qanooni madad se poochein."
+   }
+  },
+  {
+   "id": "utility_notice",
+   "title": {
+    "en": "Bijli or gas notice",
+    "ru": "Bijli ya gas notice"
+   },
+   "what_it_is": {
+    "en": "A notice that you owe extra (a detection bill) or that the supply will be cut on a date.",
+    "ru": "Notice ke aap par extra raqam hai (detection bill) ya kisi tareekh ko connection kata jayega."
+   },
+   "means_for_you": [
+    {
+     "en": "A detection bill charges units the company says you used before. You can contest it.",
+     "ru": "Detection bill un units ka hai jo company ke mutabiq aap ne pehle istemal kiye. Aap is par etiraz kar sakte hain."
+    },
+    {
+     "en": "A disconnection notice gives a date. Pay or contest before it.",
+     "ru": "Connection katne ke notice par tareekh hoti hai. Us se pehle jama karein ya etiraz karein."
+    }
+   ],
+   "red_flags": [
+    {
+     "en": "Lineman asks for cash to \"fix\" it",
+     "ru": "Lineman \"theek karne\" ke liye cash maange"
+    },
+    {
+     "en": "No readings or period shown",
+     "ru": "Readings ya muddat nahi likhi"
+    },
+    {
+     "en": "Payment link from an unknown number",
+     "ru": "Anjaan number se payment link"
+    }
+   ],
+   "next_steps": [
+    {
+     "en": "Ask the company in writing how the units were counted.",
+     "ru": "Company se likh kar poochein units kaise gine."
+    },
+    {
+     "en": "Pay only through the bill at a bank or app, never to a person.",
+     "ru": "Sirf bill ke zariye bank ya app se jama karein, kisi shakhs ko nahi."
+    },
+    {
+     "en": "If it is wrong, complain to your DISCO first, then to NEPRA.",
+     "ru": "Ghalat ho to pehle DISCO, phir NEPRA ko shikayat."
+    }
+   ],
+   "contacts": [
+    "slacc"
+   ],
+   "disclaimer": {
+    "en": "This is a simple explanation, not legal advice. For a decision, ask a lawyer or the free legal help below.",
+    "ru": "Yeh sirf asaan wazahat hai, qanooni mashwara nahi. Faisle se pehle wakeel ya muft qanooni madad se poochein."
+   }
+  }
+ ],
+ "samples": [
+  {
+   "file": "kagaz-samples/1-rent-agreement.txt",
+   "doc_type": "rent_agreement",
+   "verdict": "danger",
+   "headline": {
+    "en": "Do not sign this as it is. Four lines work against you.",
+    "ru": "Is haalat mein sign na karein. Chaar lines aap ke khilaf hain."
+   },
+   "summary": {
+    "en": "An 11-month rent deal for Rs 45,000 a month. The landlord can raise rent anytime, keep your Rs 135,000 security, make you pay all repairs and ask you to leave in 7 days.",
+    "ru": "11 mahine ka kirayanama, Rs 45,000 mahana. Malik jab chahe kiraya barha sakta hai, aap ki Rs 135,000 security rakh sakta hai, saari marammat aap se karwa sakta hai aur 7 din mein ghar khali karwa sakta hai."
+   },
+   "lines": [
+    {
+     "line": "1. ...residential use for a period of eleven (11) months.",
+     "plain": {
+      "en": "You can live here for 11 months.",
+      "ru": "Aap 11 mahine yahan reh sakte hain."
+     },
+     "flag": "ok"
+    },
+    {
+     "line": "2. Monthly rent shall be Rs. 45,000 payable in cash on or before the 5th",
+     "plain": {
+      "en": "Rent is Rs 45,000, due by the 5th, in cash.",
+      "ru": "Kiraya Rs 45,000, har mahine 5 tareekh tak, cash mein."
+     },
+     "flag": "check",
+     "why": {
+      "en": "Cash leaves no proof. Ask for bank transfer or a signed receipt each month.",
+      "ru": "Cash ka saboot nahi rehta. Bank transfer ya har mahine signed raseed lein."
+     }
+    },
+    {
+     "line": "3. The rent shall be enhanced from time to time as the Landlord may decide.",
+     "plain": {
+      "en": "The landlord can raise the rent whenever and by however much.",
+      "ru": "Malik jab chahe, jitna chahe kiraya barha sakta hai."
+     },
+     "flag": "danger",
+     "why": {
+      "en": "No limit. Ask for a fixed rise, like 10% after 11 months.",
+      "ru": "Koi had nahi. Fix izafa likhwayein, jaise 11 mahine baad 10%."
+     }
+    },
+    {
+     "line": "4. ...Rs. 135,000 as security which is non-refundable.",
+     "plain": {
+      "en": "You lose your Rs 135,000 security when you leave.",
+      "ru": "Ghar chhorne par Rs 135,000 security wapas nahi milegi."
+     },
+     "flag": "danger",
+     "why": {
+      "en": "Three months of rent gone. Get \"refundable on leaving\" written.",
+      "ru": "Teen mahine ka kiraya doob jayega. \"Chhorne par wapas\" likhwayein."
+     }
+    },
+    {
+     "line": "5. All repairs, minor or major, including roof, wiring and water pipes, shall be the responsibility of the Tenant.",
+     "plain": {
+      "en": "You pay for every repair, even the roof and wiring.",
+      "ru": "Har marammat aap ke zimme, chhat aur wiring bhi."
+     },
+     "flag": "danger",
+     "why": {
+      "en": "Big repairs to the building are normally the owner's job. Limit yours to small ones.",
+      "ru": "Imarat ki bari marammat aam tor par malik ka kaam hai. Apne zimme sirf chhoti marammat rakhein."
+     }
+    },
+    {
+     "line": "6. ...vacate the premises by giving seven (7) days notice for any reason.",
+     "plain": {
+      "en": "The landlord can make you leave in 7 days for any reason.",
+      "ru": "Malik kisi bhi wajah se 7 din mein ghar khali karwa sakta hai."
+     },
+     "flag": "danger",
+     "why": {
+      "en": "Too short to find a home. Ask for at least one month.",
+      "ru": "Ghar dhoondhne ke liye bohat kam. Kam se kam ek mahina likhwayein."
+     }
+    },
+    {
+     "line": "7. The Tenant shall not sublet the premises.",
+     "plain": {
+      "en": "You cannot rent it on to someone else.",
+      "ru": "Aap aage kisi ko kiraye par nahi de sakte."
+     },
+     "flag": "ok"
+    },
+    {
+     "line": "8. This agreement shall be kept by the Landlord.",
+     "plain": {
+      "en": "Only the landlord keeps the paper.",
+      "ru": "Kaghaz sirf malik ke paas rahega."
+     },
+     "flag": "check",
+     "why": {
+      "en": "Under Punjab law you should get a certified copy. Keep your own signed copy.",
+      "ru": "Punjab qanoon ke mutabiq aap ko copy milni chahiye. Apni signed copy rakhein."
+     }
+    }
+   ],
+   "ask_for": {
+    "en": "Fixed rent rise, refundable security, only small repairs on you, one month notice, your own copy.",
+    "ru": "Fix izafa, wapas hone wali security, sirf chhoti marammat, ek mahina notice, apni copy."
+   }
+  },
+  {
+   "file": "kagaz-samples/2-bayana-iqrarnama.txt",
+   "doc_type": "stamp_paper_deal",
+   "verdict": "danger",
+   "headline": {
+    "en": "Stop: the seller's father's name does not match the Fard.",
+    "ru": "Ruk jayein: bechne wale ke walid ka naam Fard se nahi milta."
+   },
+   "summary": {
+    "en": "A Rs 9.5 million plot deal with Rs 1 million token paid. The person selling may not be the owner, the seller picks the transfer date, and only the buyer can lose money.",
+    "ru": "Rs 95 lakh ke plot ka sauda, Rs 10 lakh bayana diya. Bechne wala shayad malik hi nahi, intiqal ki tareekh seller tay karega, aur nuqsan sirf buyer ka ho sakta hai."
+   },
+   "lines": [
+    {
+     "line": "Stamp paper value Rs 1,200, serial no. 0000 (vendor stamp)",
+     "plain": {
+      "en": "Written on a vendor stamp paper.",
+      "ru": "Vendor stamp paper par likha hai."
+     },
+     "flag": "check",
+     "why": {
+      "en": "Punjab uses e-stamps now. Ask for the e-stamp number and check it online.",
+      "ru": "Punjab mein ab e-stamp hai. E-stamp number maang kar online check karein."
+     }
+    },
+    {
+     "line": "I, Muhammad Aslam s/o Allah Ditta (SELLER)",
+     "plain": {
+      "en": "The seller is Muhammad Aslam, son of Allah Ditta.",
+      "ru": "Bechne wala Muhammad Aslam walad Allah Ditta."
+     },
+     "flag": "ok"
+    },
+    {
+     "line": "The Buyer has paid Rs. 1,000,000 as bayana today.",
+     "plain": {
+      "en": "You paid Rs 10 lakh as token today.",
+      "ru": "Aap ne aaj Rs 10 lakh bayana diya."
+     },
+     "flag": "check",
+     "why": {
+      "en": "Pay by bank so there is proof.",
+      "ru": "Bank se dein taake saboot rahe."
+     }
+    },
+    {
+     "line": "Date of transfer will be fixed by the Seller.",
+     "plain": {
+      "en": "The seller decides when the transfer happens.",
+      "ru": "Intiqal kab hoga, seller tay karega."
+     },
+     "flag": "danger",
+     "why": {
+      "en": "The seller can delay forever. Write a fixed date.",
+      "ru": "Seller hamesha taal sakta hai. Pakki tareekh likhwayein."
+     }
+    },
+    {
+     "line": "If the Buyer fails to pay the balance, the bayana shall stand forfeited.",
+     "plain": {
+      "en": "If you can't pay the rest, you lose the Rs 10 lakh.",
+      "ru": "Baqi raqam na di to Rs 10 lakh gaye."
+     },
+     "flag": "check"
+    },
+    {
+     "line": "If the Seller backs out, the matter will be settled mutually.",
+     "plain": {
+      "en": "If the seller backs out, nothing is promised to you.",
+      "ru": "Seller peeche hata to aap ke liye kuch pakka nahi."
+     },
+     "flag": "danger",
+     "why": {
+      "en": "One-sided. Ask for the token back double if the seller backs out.",
+      "ru": "Ek tarfa. Seller hate to bayana double wapas likhwayein."
+     }
+    },
+    {
+     "line": "Fard attached shows owner: Muhammad Aslam s/o Noor Muhammad.",
+     "plain": {
+      "en": "The land record shows the owner's father as Noor Muhammad, not Allah Ditta.",
+      "ru": "Fard mein malik ke walid ka naam Noor Muhammad hai, Allah Ditta nahi."
+     },
+     "flag": "danger",
+     "why": {
+      "en": "It may be a different person. Do not pay more until the names match on CNIC and Fard.",
+      "ru": "Yeh koi aur shakhs ho sakta hai. CNIC aur Fard par naam milne tak mazeed paise na dein."
+     }
+    }
+   ],
+   "ask_for": {
+    "en": "Seller's CNIC matching the Fard, e-stamp number, fixed transfer date, double token back if seller backs out.",
+    "ru": "Fard se milta CNIC, e-stamp number, pakki intiqal tareekh, seller hate to double bayana."
+   }
+  },
+  {
+   "file": "kagaz-samples/3-loan-app-terms.txt",
+   "doc_type": "loan_app_terms",
+   "verdict": "danger",
+   "headline": {
+    "en": "Do not take this loan. It breaks the SECP rules in four places.",
+    "ru": "Yeh loan na lein. Yeh SECP qawaid chaar jagah torta hai."
+   },
+   "summary": {
+    "en": "Rs 10,000 for 14 days with Rs 1,500 paid up front, Rs 60 a day, Rs 500 a day late, automatic renewal and access to your contacts and photos.",
+    "ru": "Rs 10,000, 14 din ke liye. Pehle Rs 1,500 fee, Rs 60 rozana, late par Rs 500 rozana, khud-ba-khud renew, aur aap ke contacts aur photos tak rasai."
+   },
+   "lines": [
+    {
+     "line": "Loan amount: Rs 10,000   Tenure: 14 days",
+     "plain": {
+      "en": "You borrow Rs 10,000 for 2 weeks.",
+      "ru": "Aap 2 hafte ke liye Rs 10,000 lete hain."
+     },
+     "flag": "ok"
+    },
+    {
+     "line": "Processing fee: Rs 1,500 payable before disbursement via Easypaisa to account 03xx",
+     "plain": {
+      "en": "Pay Rs 1,500 to a mobile account before you get anything.",
+      "ru": "Kuch milne se pehle mobile account mein Rs 1,500 dein."
+     },
+     "flag": "danger",
+     "why": {
+      "en": "Fee before the loan is a common scam. Licensed lenders don't do this.",
+      "ru": "Loan se pehle fee aam fraud hai. License wale aisa nahi karte."
+     }
+    },
+    {
+     "line": "Service charge: Rs 60 per day",
+     "plain": {
+      "en": "Rs 60 a day on Rs 10,000.",
+      "ru": "Rs 10,000 par Rs 60 rozana."
+     },
+     "flag": "danger",
+     "why": {
+      "en": "The cap is about Rs 25 a day on Rs 10,000, all fees included.",
+      "ru": "Had Rs 10,000 par taqreeban Rs 25 rozana hai, saari fees mila kar."
+     }
+    },
+    {
+     "line": "Late payment: Rs 500 per day from the due date",
+     "plain": {
+      "en": "Rs 500 a day if you are late, from day one.",
+      "ru": "Late hone par pehle din se Rs 500 rozana."
+     },
+     "flag": "danger",
+     "why": {
+      "en": "No late charge is allowed for the first 3 days.",
+      "ru": "Pehle 3 din late charge ki ijazat nahi."
+     }
+    },
+    {
+     "line": "Your loan will auto-renew for another 14 days if not repaid, with a new processing fee.",
+     "plain": {
+      "en": "If you don't pay, it rolls over with a new fee.",
+      "ru": "Wapas na kiya to naye fee ke saath aage barh jayega."
+     },
+     "flag": "danger",
+     "why": {
+      "en": "Automatic rollover is not allowed.",
+      "ru": "Khud-ba-khud rollover ki ijazat nahi."
+     }
+    },
+    {
+     "line": "...access your contacts, photos and SMS for verification and recovery.",
+     "plain": {
+      "en": "They can read your contacts, photos and messages.",
+      "ru": "Woh aap ke contacts, photos aur messages dekh sakte hain."
+     },
+     "flag": "danger",
+     "why": {
+      "en": "Apps use this to shame people to their contacts.",
+      "ru": "Apps is se logon ko unke contacts ke saamne sharminda karti hain."
+     }
+    }
+   ],
+   "cost_check": {
+    "en": "In 14 days you would pay Rs 1,500 + Rs 840 = Rs 2,340 in charges. The legal maximum is about Rs 345.",
+    "ru": "14 din mein Rs 1,500 + Rs 840 = Rs 2,340 charges. Qanooni had taqreeban Rs 345 hai."
+   },
+   "ask_for": {
+    "en": "Don't install. Check the SECP licensed list. Report threats to 1799.",
+    "ru": "Install na karein. SECP license list check karein. Dhamki par 1799."
+   }
+  },
+  {
+   "file": "kagaz-samples/4-fia-notice.txt",
+   "doc_type": "police_fia_court_notice",
+   "verdict": "danger",
+   "headline": {
+    "en": "This is a scam. Do not pay. Call 1799.",
+    "ru": "Yeh fraud hai. Paise na dein. 1799 par call karein."
+   },
+   "summary": {
+    "en": "A WhatsApp message dressed up as an FIA notice that asks for Rs 50,000 in 2 hours to an inspector's JazzCash and tells you to keep quiet.",
+    "ru": "WhatsApp message jo FIA notice ban kar aaya hai, 2 ghante mein Rs 50,000 inspector ke JazzCash par maangta hai aur chup rehne ko kehta hai."
+   },
+   "lines": [
+    {
+     "line": "(received on WhatsApp from +92 3xx xxxxxxx)",
+     "plain": {
+      "en": "Sent from a normal mobile number.",
+      "ru": "Aam mobile number se aaya."
+     },
+     "flag": "danger",
+     "why": {
+      "en": "FIA notices are electronic with a QR code, not WhatsApp forwards.",
+      "ru": "FIA notice QR code wala electronic hota hai, WhatsApp forward nahi."
+     }
+    },
+    {
+     "line": "TOP SECRET   NOTICE U/S 160",
+     "plain": {
+      "en": "Uses big words to scare you.",
+      "ru": "Darane ke liye bhaari alfaaz."
+     },
+     "flag": "danger",
+     "why": {
+      "en": "\"Top secret\" on a notice to you is a scare trick.",
+      "ru": "Aap ko bheje notice par \"top secret\" darane ka tareeqa hai."
+     }
+    },
+    {
+     "line": "An FIR has been registered against you.",
+     "plain": {
+      "en": "Says there is a case against you.",
+      "ru": "Kehta hai aap par case hai."
+     },
+     "flag": "check",
+     "why": {
+      "en": "No FIR number, police station or date. Real ones have them.",
+      "ru": "FIR number, thana ya tareekh nahi. Asli mein hoti hai."
+     }
+    },
+    {
+     "line": "deposit a fine of Rs 50,000 within 2 hours to JazzCash ... (Inspector Khalid)",
+     "plain": {
+      "en": "Pay Rs 50,000 to a person's wallet in 2 hours.",
+      "ru": "2 ghante mein kisi shakhs ke wallet mein Rs 50,000."
+     },
+     "flag": "danger",
+     "why": {
+      "en": "No agency takes fines in a personal wallet to stop an arrest.",
+      "ru": "Koi idara giraftari rokne ke liye zaati wallet mein jurmana nahi leta."
+     }
+    },
+    {
+     "line": "Do not discuss this with anyone, otherwise your family will also be included",
+     "plain": {
+      "en": "Threatens your family if you talk.",
+      "ru": "Kisi ko batane par ghar walon ko dhamki."
+     },
+     "flag": "danger",
+     "why": {
+      "en": "Scammers want you alone. Tell your family now.",
+      "ru": "Fraudiye chahte hain aap akele hon. Abhi ghar walon ko batayein."
+     }
+    }
+   ],
+   "ask_for": {
+    "en": "Don't pay, don't reply, keep a screenshot, block the number, report to 1799.",
+    "ru": "Paise na dein, jawab na dein, screenshot rakhein, number block karein, 1799 par report."
+   }
+  },
+  {
+   "file": "kagaz-samples/5-job-offer.txt",
+   "doc_type": "job_letter",
+   "verdict": "danger",
+   "headline": {
+    "en": "Think twice: you pay to join, earn below minimum wage, and pay Rs 1 lakh if you leave.",
+    "ru": "Soch kar: join karne ke paise, minimum wage se kam tankhwah, aur chhorne par Rs 1 lakh."
+   },
+   "summary": {
+    "en": "Sales Officer at Rs 30,000 all-inclusive, 12-month probation that can be stretched, Rs 5,000 joining fee, a Rs 100,000 bond and open-ended hours.",
+    "ru": "Sales Officer, Rs 30,000 sab mila kar, 12 mahine probation jo barh sakti hai, Rs 5,000 joining fee, Rs 1,00,000 bond aur be-hisaab auqaat."
+   },
+   "lines": [
+    {
+     "line": "Salary: Rs 30,000 per month (all inclusive).",
+     "plain": {
+      "en": "Rs 30,000 a month, nothing extra.",
+      "ru": "Rs 30,000 mahana, upar se kuch nahi."
+     },
+     "flag": "danger",
+     "why": {
+      "en": "Below the Rs 40,700 federal minimum wage for 2026-27.",
+      "ru": "2026-27 ki Rs 40,700 federal minimum wage se kam."
+     }
+    },
+    {
+     "line": "Probation: 12 months, extendable at the discretion of management.",
+     "plain": {
+      "en": "A year of trial, and they can stretch it.",
+      "ru": "Ek saal azmaish, aur woh barha sakte hain."
+     },
+     "flag": "danger",
+     "why": {
+      "en": "The law sets 3 months.",
+      "ru": "Qanoon 3 mahine kehta hai."
+     }
+    },
+    {
+     "line": "During probation services may be terminated without notice.",
+     "plain": {
+      "en": "They can let you go without notice during the trial.",
+      "ru": "Azmaish ke dauran baghair notice nikal sakte hain."
+     },
+     "flag": "check",
+     "why": {
+      "en": "Allowed during probation, which is why a 12-month probation hurts.",
+      "ru": "Probation mein jaiz hai, isi liye 12 mahine ki probation nuqsan deh hai."
+     }
+    },
+    {
+     "line": "Please deposit Rs 5,000 as security/training fee at the time of joining.",
+     "plain": {
+      "en": "Pay Rs 5,000 to start.",
+      "ru": "Shuru karne ke liye Rs 5,000 dein."
+     },
+     "flag": "danger",
+     "why": {
+      "en": "A job should pay you, not charge you. Common fake-job sign.",
+      "ru": "Naukri aap ko paise deti hai, leti nahi. Jaali naukri ki nishani."
+     }
+    },
+    {
+     "line": "Bond: If you leave within 2 years you will pay Rs 100,000 to the company.",
+     "plain": {
+      "en": "Leaving within 2 years costs you Rs 1 lakh.",
+      "ru": "2 saal mein chhora to Rs 1 lakh dene honge."
+     },
+     "flag": "danger",
+     "why": {
+      "en": "More than 3 months of pay. Get advice before signing a bond.",
+      "ru": "3 mahine ki tankhwah se zyada. Bond par sign se pehle mashwara lein."
+     }
+    },
+    {
+     "line": "Working hours: as required.",
+     "plain": {
+      "en": "No fixed hours.",
+      "ru": "Koi fix auqaat nahi."
+     },
+     "flag": "check",
+     "why": {
+      "en": "Ask for set hours and overtime pay.",
+      "ru": "Fix auqaat aur overtime ki adaigi likhwayein."
+     }
+    }
+   ],
+   "ask_for": {
+    "en": "No joining fee, pay at least minimum wage, 3-month probation, no bond, fixed hours.",
+    "ru": "Joining fee nahi, kam se kam minimum wage, 3 mahine probation, bond nahi, fix auqaat."
+   }
+  },
+  {
+   "file": "kagaz-samples/6-fbr-notice.txt",
+   "doc_type": "fbr_notice",
+   "verdict": "ok",
+   "headline": {
+    "en": "This looks like a normal FBR notice. File your 2026 return in IRIS within 30 days.",
+    "ru": "Yeh aam FBR notice lagta hai. 30 din mein IRIS par 2026 ki return jama karein."
+   },
+   "summary": {
+    "en": "A section 114(4) notice saying you have not filed your tax return for tax year 2026. It asks for no money and points you to IRIS.",
+    "ru": "Section 114(4) ka notice ke aap ne tax saal 2026 ki return jama nahi ki. Is mein paise nahi maange gaye aur IRIS ka kaha gaya hai."
+   },
+   "lines": [
+    {
+     "line": "NOTICE TO FURNISH RETURN OF INCOME U/S 114(4)",
+     "plain": {
+      "en": "File your missing tax return.",
+      "ru": "Rehti hui income tax return jama karein."
+     },
+     "flag": "ok"
+    },
+    {
+     "line": "Tax Year: 2026",
+     "plain": {
+      "en": "For tax year 2026 (July 2025 to June 2026).",
+      "ru": "Tax saal 2026 (July 2025 se June 2026)."
+     },
+     "flag": "ok"
+    },
+    {
+     "line": "...within 30 days of service of this notice through IRIS.",
+     "plain": {
+      "en": "You have 30 days, and you file in IRIS.",
+      "ru": "30 din hain, aur return IRIS par."
+     },
+     "flag": "ok"
+    },
+    {
+     "line": "...penalty u/s 182.",
+     "plain": {
+      "en": "If you ignore it, a penalty can be charged.",
+      "ru": "Nazar-andaz kiya to jurmana lag sakta hai."
+     },
+     "flag": "check",
+     "why": {
+      "en": "Do not ignore it.",
+      "ru": "Nazar-andaz na karein."
+     }
+    },
+    {
+     "line": "Notice No. 000000000   Dated: 01-12-2026",
+     "plain": {
+      "en": "Dated 1 Dec, so the 30 days run to about 31 Dec.",
+      "ru": "1 Dec ki tareekh, to 30 din taqreeban 31 Dec tak."
+     },
+     "flag": "check",
+     "why": {
+      "en": "Count from the day you received it. Check the same notice is in your IRIS.",
+      "ru": "Milne ki tareekh se ginein. Wohi notice IRIS mein bhi check karein."
+     }
+    }
+   ],
+   "ask_for": {
+    "en": "Check the notice in IRIS, file the return before the date, or ask a tax adviser.",
+    "ru": "IRIS mein notice check karein, tareekh se pehle return jama karein, ya tax wale se poochein."
+   }
+  }
+ ],
+ "sources": "Facts come from kagaz-samjho-documents.json (sources listed there) and legal-aid.json. No new legal facts added except the SECP charge cap applied to the 14-day demo loan (Rs 24.66 x 14 = Rs 345).",
+ "scope": "Static text. The app does not read anyone's papers; the demo papers are fixed examples."
+}

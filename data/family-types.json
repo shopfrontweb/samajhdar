@@ -1,0 +1,198 @@
+{
+ "city_prices": "PBS SPI week ended 10 Dec 2026, Lahore (same file the app uses; switch city in the app)",
+ "basket_covers": "Core basket: flour, rice, daal, milk, dahi, ghee, oil, meat, eggs, bananas, potatoes, onions, tomatoes, other vegetables, salt, chilli, sugar, gur, tea. Hand-note items (biscuits, fruit, spices beyond chilli) are left out, and the method differs from the app's Rs 31,700 Lahore month, so use these figures for the change between family types, not as the month itself.",
+ "amounts_from": "HIES 2018-19 per person a month (monthly-quantities.json)",
+ "scale": {
+  "adult": 1.0,
+  "under_18": 0.8,
+  "source": "Planning Commission National Poverty Report (adult equivalence scale)",
+  "url": "https://pc.gov.pk/uploads/report/NPI-Report.pdf",
+  "all_ages_average": 0.906,
+  "how": "HIES amounts are an average over all ages. With about 47% of people under 18 (estimate from Census 2023: 40.6% under 15), the average person is 0.906 of an adult, so one adult = per-person amount / 0.906."
+ },
+ "core_per_person_rs": {
+  "default": 5431,
+  "vegetarian": 4974,
+  "vegan": 3292
+ },
+ "core_per_adult_rs": {
+  "default": 5994,
+  "vegetarian": 5490,
+  "vegan": 3634
+ },
+ "core_per_child_rs": {
+  "default": 4796,
+  "vegetarian": 4392,
+  "vegan": 2907
+ },
+ "how_to_show": "Ask \"Ghar mein kaun kaun hai?\": adults, children, babies under 1 (formula or not), elderly. Then \"Khana kaisa?\": normal, no meat, vegan. Students get an \"eat out\" switch. Vegetarian and vegan sit behind \"More options\" since they are rare.",
+ "sources": [
+  [
+   "HIES 2018-19 Table 1 (household size)",
+   "https://www.pbs.gov.pk/sites/default/files//pslm/publications/hies2018-19/TABLE_01.pdf"
+  ],
+  [
+   "Census 2023 Table 5 (age)",
+   "https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_5_national.pdf"
+  ],
+  [
+   "ThePrint on Census 2023 religion, 19 Jul 2024",
+   "https://theprint.in/world/hindus-largest-minority-community-in-pakistan-with-3-8-million-population/2181647"
+  ],
+  [
+   "National Nutrition Survey 2018 key findings",
+   "https://www.unicef.org/pakistan/media/1871/file/KeyFindings-NationalNutritionSurvey2018.pdf"
+  ],
+  [
+   "Alberta Health Services, typical formula consumption",
+   "https://www.albertahealthservices.ca/assets/info/nutrition/if-nfs-typical-formula-consumption-healthy-term-infants.pdf"
+  ],
+  [
+   "Naheed.pk, Lactogen 1 400 g",
+   "https://www.naheed.pk/nestle-lactogen-1-400g"
+  ],
+  [
+   "Dawn, Going vegetarian in meaty Pakistan, 1 Jan 2023",
+   "https://www.dawn.com/news/1729277/society-going-vegetarian-in-meaty-pakistan"
+  ]
+ ],
+ "types": [
+  {
+   "id": "default",
+   "label": {
+    "en": "Family (default)",
+    "ru": "Ghar walay (aam)"
+   },
+   "people": "6 people of mixed ages (Pakistan average 5.98)",
+   "basket_rs_month": 32586,
+   "rule": "6 x HIES per-person amounts. All other types start from this.",
+   "how_common": "Average household is 5.98 people (HIES 2024-25)."
+  },
+  {
+   "id": "single",
+   "label": {
+    "en": "Living alone",
+    "ru": "Akela rehta/rehti hoon"
+   },
+   "people": "1 adult",
+   "basket_rs_month": 5994,
+   "rule": "1 adult = HIES per-person amount / 0.906 (adults eat a little more than the all-ages average).",
+   "extra": {
+    "en": "Small packs cost more per kg, so expect to pay a bit more than this.",
+    "ru": "Chhote pack per kg mehnge parte hain, is liye thora zyada lag sakta hai."
+   },
+   "how_common": "1.45% of households have one person (HIES 2018-19)."
+  },
+  {
+   "id": "couple",
+   "label": {
+    "en": "Couple",
+    "ru": "Mian biwi"
+   },
+   "people": "2 adults",
+   "basket_rs_month": 11988,
+   "rule": "2 adults.",
+   "how_common": "5.06% of households have two people (HIES 2018-19)."
+  },
+  {
+   "id": "students",
+   "label": {
+    "en": "Students sharing a flat",
+    "ru": "Flat share karne wale students"
+   },
+   "people": "3 adults (change as needed)",
+   "basket_rs_month": 17982,
+   "eat_out": {
+    "daal_plate": 195,
+    "beef_plate": 318,
+    "tea_cup": 75,
+    "two_daal_plates_a_day_30_days": 11700,
+    "note": "PBS hotel prices, Lahore. Two daal plates a day cost about 11700 a month per person, against about 5994 to cook at home."
+   },
+   "rule": "Per adult, plus an \"eat out\" switch using PBS hotel plate prices.",
+   "how_common": "No national figure found."
+  },
+  {
+   "id": "elderly",
+   "label": {
+    "en": "Elderly parents at home",
+    "ru": "Ghar mein buzurg walidain"
+   },
+   "people": "count each elderly parent as 1 adult",
+   "rule": "Pakistan's poverty scale counts everyone 18 and over as 1; it has no separate weight for older people, so neither does the app.",
+   "extra": {
+    "en": "Medicines are not food money; keep them separate.",
+    "ru": "Dawaiyan khane ke paison mein nahi; alag rakhein."
+   },
+   "how_common": "13.5 million people are 60 or older, 5.6% of the population (Census 2023)."
+  },
+  {
+   "id": "small_children",
+   "label": {
+    "en": "Small children (1 to 17)",
+    "ru": "Bachay (1 se 17 saal)"
+   },
+   "people": "each child counts as 0.8 of an adult",
+   "basket_rs_month_per_child": 4796,
+   "rule": "Pakistan's poverty scale gives 0.8 to anyone under 18 and 1 to adults.",
+   "how_common": "About 4 in 10 people are under 15 (Census 2023: 97.5 million of 240.5 million)."
+  },
+  {
+   "id": "infant",
+   "label": {
+    "en": "Baby under 1",
+    "ru": "Ek saal se chhota bacha"
+   },
+   "people": "add on top of the family",
+   "rule": "A breastfed baby adds nothing to the food basket. If the baby takes formula, add formula tins.",
+   "formula": {
+    "tin": "Nestle Lactogen 1, 400 g",
+    "tin_rs": 1575,
+    "tin_source": "Naheed.pk listing, price on 16 Dec 2026",
+    "tins_a_month_range": [
+     6.0,
+     11.7
+    ],
+    "rs_a_month_range": [
+     9400.0,
+     18400.0
+    ],
+    "method": "Typical intake 20 to 39 oz (591 to 1,153 ml) a day (Alberta Health Services); about 13.5 g powder per 100 ml (rough; the tin's own chart decides).",
+    "strength": "rough",
+    "app_note": {
+     "en": "How much a baby drinks is set by the tin's chart and your doctor. The app only works out the cost.",
+     "ru": "Bacha kitna peeta hai, ye dabbe ka chart aur doctor batate hain. App sirf kharcha nikalti hai."
+    }
+   },
+   "how_common": "5.2 million babies under 1 (Census 2023). 48% of babies under 6 months are breastfed only (National Nutrition Survey 2018)."
+  },
+  {
+   "id": "vegetarian",
+   "label": {
+    "en": "No meat (vegetarian)",
+    "ru": "Gosht nahi (sabzi khor)"
+   },
+   "people": "per person",
+   "basket_rs_month_per_person": 4974,
+   "change_vs_default_per_person": -457,
+   "rule": "Beef, mutton and chicken are taken out and the same kg added as daal masoor and daal chana (half each). Milk, dahi and eggs stay.",
+   "how_common": "Rare. Hindus are 1.61% of people (Census 2023), and not all are vegetarian. No survey of vegetarians in Pakistan was found."
+  },
+  {
+   "id": "vegan",
+   "label": {
+    "en": "No meat, eggs or dairy (vegan)",
+    "ru": "Gosht, anda, doodh kuch nahi (vegan)"
+   },
+   "people": "per person",
+   "basket_rs_month_per_person": 3292,
+   "change_vs_default_per_person": -2139,
+   "rule": "As vegetarian, and eggs swapped for the same weight of daal chana; milk, dry milk and dahi taken out with nothing added.",
+   "extra": {
+    "en": "Plant milk and tofu prices could not be found in Pakistani shops, so if you buy them, type their price.",
+    "ru": "Pakistan ki dukanon mein plant milk aur tofu ki qeemat nahi mili, agar lete hain to khud qeemat likhein."
+   },
+   "how_common": "Very rare in Pakistan. No survey or count found. Dawn (Jan 2023) describes the social pressure meat-free eaters face."
+  }
+ ]
+}

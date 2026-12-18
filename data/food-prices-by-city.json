@@ -1,0 +1,3031 @@
+{
+ "week_ended": "2026-12-10",
+ "source": "PBS SPI city annex, week ended 10 Dec 2026",
+ "source_url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI-Annexture_10.12.2026.pdf",
+ "notes": [
+  "Prices are PBS city averages in Rs. low/high are the lowest and highest market prices PBS recorded in that city that week (for the Dukaan price check).",
+  "low/high for Islamabad, Rawalpindi, Gujranwala, Sialkot, Lahore and Faisalabad are from the 10 Dec annex; for the other 11 cities they are from the 3 Dec annex.",
+  "null = PBS shows no price (IRRI rice in Gujranwala, Sialkot, Lahore). Use the national average and mark it estimated.",
+  "Item 27 (chilli powder 200 g) uses 3 Dec values for cities 8-17."
+ ],
+ "cities": [
+  "Islamabad",
+  "Rawalpindi",
+  "Gujranwala",
+  "Sialkot",
+  "Lahore",
+  "Faisalabad",
+  "Sargodha",
+  "Multan",
+  "Bahawalpur",
+  "Karachi",
+  "Hyderabad",
+  "Sukkur",
+  "Larkana",
+  "Peshawar",
+  "Bannu",
+  "Quetta",
+  "Khuzdar"
+ ],
+ "items": [
+  {
+   "no": 1,
+   "item": "Wheat Flour",
+   "unit": "Bag 20 Kg",
+   "prices": {
+    "Islamabad": 3634.3,
+    "Rawalpindi": 3284.45,
+    "Gujranwala": 3169.15,
+    "Sialkot": 3209.09,
+    "Lahore": 2830.03,
+    "Faisalabad": 3125.34,
+    "Sargodha": 2842.77,
+    "Multan": 2730.7,
+    "Bahawalpur": 3473.28,
+    "Karachi": 3422.15,
+    "Hyderabad": 3819.82,
+    "Sukkur": 3400.0,
+    "Larkana": 3493.32,
+    "Peshawar": 3508.85,
+    "Bannu": 3833.05,
+    "Quetta": 3564.99,
+    "Khuzdar": 3265.32
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 3573.33,
+     "high": 3666.67
+    },
+    "Rawalpindi": {
+     "low": 2550.0,
+     "high": 3666.67
+    },
+    "Gujranwala": {
+     "low": 2550.0,
+     "high": 3533.0
+    },
+    "Sialkot": {
+     "low": 2550.0,
+     "high": 3600.0
+    },
+    "Lahore": {
+     "low": 2550.0,
+     "high": 3533.0
+    },
+    "Faisalabad": {
+     "low": 2550.0,
+     "high": 3460.0
+    },
+    "Sargodha": {
+     "low": 2550.0,
+     "high": 3467.0
+    },
+    "Multan": {
+     "low": 2550.0,
+     "high": 3266.66
+    },
+    "Bahawalpur": {
+     "low": 3380.0,
+     "high": 3473.28
+    },
+    "Karachi": {
+     "low": 3300.0,
+     "high": 3600.0
+    },
+    "Hyderabad": {
+     "low": 3660.0,
+     "high": 3819.82
+    },
+    "Sukkur": {
+     "low": 3340.0,
+     "high": 3400.0
+    },
+    "Larkana": {
+     "low": 3480.0,
+     "high": 3500.0
+    },
+    "Peshawar": {
+     "low": 2520.0,
+     "high": 3750.0
+    },
+    "Bannu": {
+     "low": 3600.0,
+     "high": 3833.05
+    },
+    "Quetta": {
+     "low": 3550.0,
+     "high": 3580.0
+    },
+    "Khuzdar": {
+     "low": 3200.0,
+     "high": 3400.0
+    }
+   }
+  },
+  {
+   "no": 2,
+   "item": "Rice Basmati Broken (Average Quality)",
+   "unit": "1 Kg",
+   "prices": {
+    "Islamabad": 274.83,
+    "Rawalpindi": 271.87,
+    "Gujranwala": 160.0,
+    "Sialkot": 160.0,
+    "Lahore": 218.0,
+    "Faisalabad": 233.14,
+    "Sargodha": 160.0,
+    "Multan": 193.1,
+    "Bahawalpur": 210.0,
+    "Karachi": 283.54,
+    "Hyderabad": 213.12,
+    "Sukkur": 200.0,
+    "Larkana": 236.62,
+    "Peshawar": 222.18,
+    "Bannu": 160.0,
+    "Quetta": 309.93,
+    "Khuzdar": 246.62
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 260.0,
+     "high": 290.0
+    },
+    "Rawalpindi": {
+     "low": 260.0,
+     "high": 290.0
+    },
+    "Gujranwala": {
+     "low": 160.0,
+     "high": 160.0
+    },
+    "Sialkot": {
+     "low": 160.0,
+     "high": 160.0
+    },
+    "Lahore": {
+     "low": 210.0,
+     "high": 230.0
+    },
+    "Faisalabad": {
+     "low": 220.0,
+     "high": 240.0
+    },
+    "Sargodha": {
+     "low": 160.0,
+     "high": 160.0
+    },
+    "Multan": {
+     "low": 180.0,
+     "high": 200.0
+    },
+    "Bahawalpur": {
+     "low": 210.0,
+     "high": 210.0
+    },
+    "Karachi": {
+     "low": 270.0,
+     "high": 300.0
+    },
+    "Hyderabad": {
+     "low": 200.0,
+     "high": 220.0
+    },
+    "Sukkur": {
+     "low": 200.0,
+     "high": 200.0
+    },
+    "Larkana": {
+     "low": 230.0,
+     "high": 240.0
+    },
+    "Peshawar": {
+     "low": 220.0,
+     "high": 230.0
+    },
+    "Bannu": {
+     "low": 160.0,
+     "high": 160.0
+    },
+    "Quetta": {
+     "low": 300.0,
+     "high": 320.0
+    },
+    "Khuzdar": {
+     "low": 240.0,
+     "high": 250.0
+    }
+   }
+  },
+  {
+   "no": 3,
+   "item": "Rice IRRI-6/9 (Sindh/Punjab)",
+   "unit": "1 Kg",
+   "prices": {
+    "Islamabad": 178.64,
+    "Rawalpindi": 164.27,
+    "Gujranwala": null,
+    "Sialkot": null,
+    "Lahore": null,
+    "Faisalabad": 160.0,
+    "Sargodha": 186.61,
+    "Multan": 140.92,
+    "Bahawalpur": 196.61,
+    "Karachi": 175.45,
+    "Hyderabad": 123.24,
+    "Sukkur": 133.25,
+    "Larkana": 116.57,
+    "Peshawar": 134.35,
+    "Bannu": 166.6,
+    "Quetta": 159.87,
+    "Khuzdar": 150.0
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 160.0,
+     "high": 200.0
+    },
+    "Rawalpindi": {
+     "low": 150.0,
+     "high": 180.0
+    },
+    "Gujranwala": null,
+    "Sialkot": null,
+    "Lahore": null,
+    "Faisalabad": {
+     "low": 160.0,
+     "high": 160.0
+    },
+    "Sargodha": {
+     "low": 180.0,
+     "high": 190.0
+    },
+    "Multan": {
+     "low": 130.0,
+     "high": 150.0
+    },
+    "Bahawalpur": {
+     "low": 190.0,
+     "high": 200.0
+    },
+    "Karachi": {
+     "low": 160.0,
+     "high": 190.0
+    },
+    "Hyderabad": {
+     "low": 120.0,
+     "high": 130.0
+    },
+    "Sukkur": {
+     "low": 130.0,
+     "high": 140.0
+    },
+    "Larkana": {
+     "low": 110.0,
+     "high": 120.0
+    },
+    "Peshawar": {
+     "low": 130.0,
+     "high": 140.0
+    },
+    "Bannu": {
+     "low": 160.0,
+     "high": 170.0
+    },
+    "Quetta": {
+     "low": 150.0,
+     "high": 170.0
+    },
+    "Khuzdar": {
+     "low": 150.0,
+     "high": 150.0
+    }
+   }
+  },
+  {
+   "no": 4,
+   "item": "Bread plain (Small Size)",
+   "unit": "Each",
+   "prices": {
+    "Islamabad": 130.0,
+    "Rawalpindi": 130.0,
+    "Gujranwala": 130.0,
+    "Sialkot": 130.0,
+    "Lahore": 130.0,
+    "Faisalabad": 130.0,
+    "Sargodha": 100.0,
+    "Multan": 130.0,
+    "Bahawalpur": 113.24,
+    "Karachi": 140.0,
+    "Hyderabad": 140.0,
+    "Sukkur": 134.91,
+    "Larkana": 116.57,
+    "Peshawar": 120.0,
+    "Bannu": 100.0,
+    "Quetta": 150.0,
+    "Khuzdar": 120.0
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 130.0,
+     "high": 130.0
+    },
+    "Rawalpindi": {
+     "low": 130.0,
+     "high": 130.0
+    },
+    "Gujranwala": {
+     "low": 130.0,
+     "high": 130.0
+    },
+    "Sialkot": {
+     "low": 130.0,
+     "high": 130.0
+    },
+    "Lahore": {
+     "low": 130.0,
+     "high": 130.0
+    },
+    "Faisalabad": {
+     "low": 130.0,
+     "high": 130.0
+    },
+    "Sargodha": {
+     "low": 100.0,
+     "high": 100.0
+    },
+    "Multan": {
+     "low": 130.0,
+     "high": 130.0
+    },
+    "Bahawalpur": {
+     "low": 110.0,
+     "high": 120.0
+    },
+    "Karachi": {
+     "low": 140.0,
+     "high": 140.0
+    },
+    "Hyderabad": {
+     "low": 140.0,
+     "high": 140.0
+    },
+    "Sukkur": {
+     "low": 130.0,
+     "high": 140.0
+    },
+    "Larkana": {
+     "low": 110.0,
+     "high": 120.0
+    },
+    "Peshawar": {
+     "low": 120.0,
+     "high": 120.0
+    },
+    "Bannu": {
+     "low": 100.0,
+     "high": 100.0
+    },
+    "Quetta": {
+     "low": 150.0,
+     "high": 150.0
+    },
+    "Khuzdar": {
+     "low": 120.0,
+     "high": 120.0
+    }
+   }
+  },
+  {
+   "no": 5,
+   "item": "Beef with Bone (Average Quality)",
+   "unit": "1 Kg",
+   "prices": {
+    "Islamabad": 1491.13,
+    "Rawalpindi": 1515.94,
+    "Gujranwala": 1200.0,
+    "Sialkot": 1300.0,
+    "Lahore": 1295.92,
+    "Faisalabad": 1432.57,
+    "Sargodha": 1200.0,
+    "Multan": 1299.79,
+    "Bahawalpur": 1116.42,
+    "Karachi": 1470.13,
+    "Hyderabad": 1291.53,
+    "Sukkur": 1200.0,
+    "Larkana": 1265.77,
+    "Peshawar": 1274.41,
+    "Bannu": 1032.28,
+    "Quetta": 1274.1,
+    "Khuzdar": 1300.0
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 1450.0,
+     "high": 1550.0
+    },
+    "Rawalpindi": {
+     "low": 1450.0,
+     "high": 1600.0
+    },
+    "Gujranwala": {
+     "low": 1200.0,
+     "high": 1200.0
+    },
+    "Sialkot": {
+     "low": 1300.0,
+     "high": 1300.0
+    },
+    "Lahore": {
+     "low": 1200.0,
+     "high": 1400.0
+    },
+    "Faisalabad": {
+     "low": 1400.0,
+     "high": 1500.0
+    },
+    "Sargodha": {
+     "low": 1200.0,
+     "high": 1200.0
+    },
+    "Multan": {
+     "low": 1250.0,
+     "high": 1350.0
+    },
+    "Bahawalpur": {
+     "low": 1100.0,
+     "high": 1150.0
+    },
+    "Karachi": {
+     "low": 1400.0,
+     "high": 1600.0
+    },
+    "Hyderabad": {
+     "low": 1250.0,
+     "high": 1300.0
+    },
+    "Sukkur": {
+     "low": 1200.0,
+     "high": 1200.0
+    },
+    "Larkana": {
+     "low": 1200.0,
+     "high": 1300.0
+    },
+    "Peshawar": {
+     "low": 1100.0,
+     "high": 1400.0
+    },
+    "Bannu": {
+     "low": 1000.0,
+     "high": 1100.0
+    },
+    "Quetta": {
+     "low": 1200.0,
+     "high": 1350.0
+    },
+    "Khuzdar": {
+     "low": 1300.0,
+     "high": 1300.0
+    }
+   }
+  },
+  {
+   "no": 6,
+   "item": "Mutton (Average Quality)",
+   "unit": "1 Kg",
+   "prices": {
+    "Islamabad": 2853.49,
+    "Rawalpindi": 2803.07,
+    "Gujranwala": 2600.0,
+    "Sialkot": 2500.0,
+    "Lahore": 2928.23,
+    "Faisalabad": 2464.9,
+    "Sargodha": 2233.21,
+    "Multan": 2555.29,
+    "Bahawalpur": 2266.17,
+    "Karachi": 2585.94,
+    "Hyderabad": 2412.23,
+    "Sukkur": 2000.0,
+    "Larkana": 2131.2,
+    "Peshawar": 2347.75,
+    "Bannu": 1800.0,
+    "Quetta": 2348.05,
+    "Khuzdar": 2395.71
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 2800.0,
+     "high": 3000.0
+    },
+    "Rawalpindi": {
+     "low": 2750.0,
+     "high": 2850.0
+    },
+    "Gujranwala": {
+     "low": 2600.0,
+     "high": 2600.0
+    },
+    "Sialkot": {
+     "low": 2500.0,
+     "high": 2500.0
+    },
+    "Lahore": {
+     "low": 2900.0,
+     "high": 3000.0
+    },
+    "Faisalabad": {
+     "low": 2400.0,
+     "high": 2600.0
+    },
+    "Sargodha": {
+     "low": 2200.0,
+     "high": 2250.0
+    },
+    "Multan": {
+     "low": 2500.0,
+     "high": 2600.0
+    },
+    "Bahawalpur": {
+     "low": 2200.0,
+     "high": 2300.0
+    },
+    "Karachi": {
+     "low": 2400.0,
+     "high": 3000.0
+    },
+    "Hyderabad": {
+     "low": 2350.0,
+     "high": 2500.0
+    },
+    "Sukkur": {
+     "low": 2000.0,
+     "high": 2000.0
+    },
+    "Larkana": {
+     "low": 2000.0,
+     "high": 2200.0
+    },
+    "Peshawar": {
+     "low": 2100.0,
+     "high": 2600.0
+    },
+    "Bannu": {
+     "low": 1800.0,
+     "high": 1800.0
+    },
+    "Quetta": {
+     "low": 2200.0,
+     "high": 2500.0
+    },
+    "Khuzdar": {
+     "low": 2200.0,
+     "high": 2500.0
+    }
+   }
+  },
+  {
+   "no": 7,
+   "item": "Chicken Farm Broiler (Live)",
+   "unit": "1 Kg",
+   "prices": {
+    "Islamabad": 435.32,
+    "Rawalpindi": 435.97,
+    "Gujranwala": 393.0,
+    "Sialkot": 393.0,
+    "Lahore": 383.0,
+    "Faisalabad": 410.0,
+    "Sargodha": 406.66,
+    "Multan": 398.0,
+    "Bahawalpur": 376.64,
+    "Karachi": 431.69,
+    "Hyderabad": 403.31,
+    "Sukkur": 420.0,
+    "Larkana": 408.33,
+    "Peshawar": 435.0,
+    "Bannu": 425.0,
+    "Quetta": 451.61,
+    "Khuzdar": 510.0
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 415.0,
+     "high": 470.0
+    },
+    "Rawalpindi": {
+     "low": 430.0,
+     "high": 450.0
+    },
+    "Gujranwala": {
+     "low": 393.0,
+     "high": 393.0
+    },
+    "Sialkot": {
+     "low": 393.0,
+     "high": 393.0
+    },
+    "Lahore": {
+     "low": 383.0,
+     "high": 383.0
+    },
+    "Faisalabad": {
+     "low": 410.0,
+     "high": 410.0
+    },
+    "Sargodha": {
+     "low": 406.66,
+     "high": 440.0
+    },
+    "Multan": {
+     "low": 398.0,
+     "high": 425.0
+    },
+    "Bahawalpur": {
+     "low": 376.64,
+     "high": 400.0
+    },
+    "Karachi": {
+     "low": 431.69,
+     "high": 500.0
+    },
+    "Hyderabad": {
+     "low": 403.31,
+     "high": 480.0
+    },
+    "Sukkur": {
+     "low": 420.0,
+     "high": 460.0
+    },
+    "Larkana": {
+     "low": 408.33,
+     "high": 470.0
+    },
+    "Peshawar": {
+     "low": 435.0,
+     "high": 455.0
+    },
+    "Bannu": {
+     "low": 425.0,
+     "high": 455.0
+    },
+    "Quetta": {
+     "low": 451.61,
+     "high": 510.0
+    },
+    "Khuzdar": {
+     "low": 510.0,
+     "high": 570.0
+    }
+   }
+  },
+  {
+   "no": 8,
+   "item": "Milk fresh (Un-boiled)",
+   "unit": "1 Ltr",
+   "prices": {
+    "Islamabad": 256.56,
+    "Rawalpindi": 244.34,
+    "Gujranwala": 220.0,
+    "Sialkot": 243.15,
+    "Lahore": 218.02,
+    "Faisalabad": 206.46,
+    "Sargodha": 176.6,
+    "Multan": 209.95,
+    "Bahawalpur": 186.43,
+    "Karachi": 240.0,
+    "Hyderabad": 230.0,
+    "Sukkur": 200.0,
+    "Larkana": 243.29,
+    "Peshawar": 267.58,
+    "Bannu": 193.1,
+    "Quetta": 220.0,
+    "Khuzdar": 226.47
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 240.0,
+     "high": 270.0
+    },
+    "Rawalpindi": {
+     "low": 220.0,
+     "high": 260.0
+    },
+    "Gujranwala": {
+     "low": 220.0,
+     "high": 220.0
+    },
+    "Sialkot": {
+     "low": 230.0,
+     "high": 250.0
+    },
+    "Lahore": {
+     "low": 210.0,
+     "high": 230.0
+    },
+    "Faisalabad": {
+     "low": 200.0,
+     "high": 220.0
+    },
+    "Sargodha": {
+     "low": 170.0,
+     "high": 180.0
+    },
+    "Multan": {
+     "low": 200.0,
+     "high": 220.0
+    },
+    "Bahawalpur": {
+     "low": 180.0,
+     "high": 200.0
+    },
+    "Karachi": {
+     "low": 240.0,
+     "high": 240.0
+    },
+    "Hyderabad": {
+     "low": 230.0,
+     "high": 230.0
+    },
+    "Sukkur": {
+     "low": 200.0,
+     "high": 200.0
+    },
+    "Larkana": {
+     "low": 240.0,
+     "high": 250.0
+    },
+    "Peshawar": {
+     "low": 250.0,
+     "high": 280.0
+    },
+    "Bannu": {
+     "low": 180.0,
+     "high": 200.0
+    },
+    "Quetta": {
+     "low": 220.0,
+     "high": 220.0
+    },
+    "Khuzdar": {
+     "low": 220.0,
+     "high": 240.0
+    }
+   }
+  },
+  {
+   "no": 9,
+   "item": "Curd (Dahi) Loose",
+   "unit": "1 Kg",
+   "prices": {
+    "Islamabad": 281.61,
+    "Rawalpindi": 271.7,
+    "Gujranwala": 240.0,
+    "Sialkot": 253.15,
+    "Lahore": 258.99,
+    "Faisalabad": 246.62,
+    "Sargodha": 236.62,
+    "Multan": 255.51,
+    "Bahawalpur": 220.0,
+    "Karachi": 364.06,
+    "Hyderabad": 326.53,
+    "Sukkur": 240.0,
+    "Larkana": 286.51,
+    "Peshawar": 283.18,
+    "Bannu": 213.12,
+    "Quetta": 240.0,
+    "Khuzdar": 240.0
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 280.0,
+     "high": 300.0
+    },
+    "Rawalpindi": {
+     "low": 250.0,
+     "high": 300.0
+    },
+    "Gujranwala": {
+     "low": 240.0,
+     "high": 240.0
+    },
+    "Sialkot": {
+     "low": 240.0,
+     "high": 260.0
+    },
+    "Lahore": {
+     "low": 250.0,
+     "high": 270.0
+    },
+    "Faisalabad": {
+     "low": 240.0,
+     "high": 250.0
+    },
+    "Sargodha": {
+     "low": 230.0,
+     "high": 240.0
+    },
+    "Multan": {
+     "low": 250.0,
+     "high": 260.0
+    },
+    "Bahawalpur": {
+     "low": 220.0,
+     "high": 220.0
+    },
+    "Karachi": {
+     "low": 360.0,
+     "high": 400.0
+    },
+    "Hyderabad": {
+     "low": 320.0,
+     "high": 340.0
+    },
+    "Sukkur": {
+     "low": 240.0,
+     "high": 240.0
+    },
+    "Larkana": {
+     "low": 280.0,
+     "high": 300.0
+    },
+    "Peshawar": {
+     "low": 270.0,
+     "high": 300.0
+    },
+    "Bannu": {
+     "low": 200.0,
+     "high": 220.0
+    },
+    "Quetta": {
+     "low": 240.0,
+     "high": 240.0
+    },
+    "Khuzdar": {
+     "low": 240.0,
+     "high": 240.0
+    }
+   }
+  },
+  {
+   "no": 10,
+   "item": "Powdered Milk NIDO 390 gm Polybag",
+   "unit": "Each",
+   "prices": {
+    "Islamabad": 1100.0,
+    "Rawalpindi": 1100.0,
+    "Gujranwala": 1100.0,
+    "Sialkot": 1100.0,
+    "Lahore": 1100.0,
+    "Faisalabad": 1100.0,
+    "Sargodha": 1153.32,
+    "Multan": 1144.0,
+    "Bahawalpur": 1130.0,
+    "Karachi": 1145.7,
+    "Hyderabad": 1196.66,
+    "Sukkur": 1150.0,
+    "Larkana": 1100.0,
+    "Peshawar": 1100.0,
+    "Bannu": 1100.0,
+    "Quetta": 1177.5,
+    "Khuzdar": 1170.0
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 1100.0,
+     "high": 1100.0
+    },
+    "Rawalpindi": {
+     "low": 1100.0,
+     "high": 1100.0
+    },
+    "Gujranwala": {
+     "low": 1100.0,
+     "high": 1100.0
+    },
+    "Sialkot": {
+     "low": 1100.0,
+     "high": 1100.0
+    },
+    "Lahore": {
+     "low": 1100.0,
+     "high": 1100.0
+    },
+    "Faisalabad": {
+     "low": 1100.0,
+     "high": 1100.0
+    },
+    "Sargodha": {
+     "low": 1150.0,
+     "high": 1160.0
+    },
+    "Multan": {
+     "low": 1144.0,
+     "high": 1144.0
+    },
+    "Bahawalpur": {
+     "low": 1130.0,
+     "high": 1130.0
+    },
+    "Karachi": {
+     "low": 1120.0,
+     "high": 1160.0
+    },
+    "Hyderabad": {
+     "low": 1190.0,
+     "high": 1200.0
+    },
+    "Sukkur": {
+     "low": 1150.0,
+     "high": 1150.0
+    },
+    "Larkana": {
+     "low": 1100.0,
+     "high": 1100.0
+    },
+    "Peshawar": {
+     "low": 1100.0,
+     "high": 1100.0
+    },
+    "Bannu": {
+     "low": 1100.0,
+     "high": 1100.0
+    },
+    "Quetta": {
+     "low": 1175.0,
+     "high": 1180.0
+    },
+    "Khuzdar": {
+     "low": 1170.0,
+     "high": 1170.0
+    }
+   }
+  },
+  {
+   "no": 11,
+   "item": "Eggs Hen (Farm)",
+   "unit": "1 Dozen",
+   "prices": {
+    "Islamabad": 341.65,
+    "Rawalpindi": 340.66,
+    "Gujranwala": 350.0,
+    "Sialkot": 340.0,
+    "Lahore": 334.0,
+    "Faisalabad": 334.0,
+    "Sargodha": 334.0,
+    "Multan": 344.41,
+    "Bahawalpur": 330.0,
+    "Karachi": 341.8,
+    "Hyderabad": 336.63,
+    "Sukkur": 350.0,
+    "Larkana": 360.0,
+    "Peshawar": 356.6,
+    "Bannu": 350.0,
+    "Quetta": 364.87,
+    "Khuzdar": 360.0
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 340.0,
+     "high": 350.0
+    },
+    "Rawalpindi": {
+     "low": 340.0,
+     "high": 350.0
+    },
+    "Gujranwala": {
+     "low": 350.0,
+     "high": 350.0
+    },
+    "Sialkot": {
+     "low": 340.0,
+     "high": 340.0
+    },
+    "Lahore": {
+     "low": 334.0,
+     "high": 334.0
+    },
+    "Faisalabad": {
+     "low": 334.0,
+     "high": 334.0
+    },
+    "Sargodha": {
+     "low": 320.0,
+     "high": 334.0
+    },
+    "Multan": {
+     "low": 315.0,
+     "high": 344.41
+    },
+    "Bahawalpur": {
+     "low": 313.0,
+     "high": 330.0
+    },
+    "Karachi": {
+     "low": 325.0,
+     "high": 341.8
+    },
+    "Hyderabad": {
+     "low": 336.63,
+     "high": 350.0
+    },
+    "Sukkur": {
+     "low": 320.0,
+     "high": 350.0
+    },
+    "Larkana": {
+     "low": 320.0,
+     "high": 360.0
+    },
+    "Peshawar": {
+     "low": 340.0,
+     "high": 360.0
+    },
+    "Bannu": {
+     "low": 300.0,
+     "high": 350.0
+    },
+    "Quetta": {
+     "low": 320.0,
+     "high": 364.87
+    },
+    "Khuzdar": {
+     "low": 340.0,
+     "high": 360.0
+    }
+   }
+  },
+  {
+   "no": 12,
+   "item": "Mustard Oil (Average Quality)",
+   "unit": "1 Kg",
+   "prices": {
+    "Islamabad": 686.46,
+    "Rawalpindi": 678.6,
+    "Gujranwala": 543.31,
+    "Sialkot": 550.0,
+    "Lahore": 585.2,
+    "Faisalabad": 580.0,
+    "Sargodha": 500.0,
+    "Multan": 576.65,
+    "Bahawalpur": 570.0,
+    "Karachi": 579.69,
+    "Hyderabad": 508.24,
+    "Sukkur": 480.0,
+    "Larkana": 600.0,
+    "Peshawar": 638.65,
+    "Bannu": 500.0,
+    "Quetta": 604.9,
+    "Khuzdar": 600.0
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 660.0,
+     "high": 720.0
+    },
+    "Rawalpindi": {
+     "low": 660.0,
+     "high": 700.0
+    },
+    "Gujranwala": {
+     "low": 540.0,
+     "high": 550.0
+    },
+    "Sialkot": {
+     "low": 550.0,
+     "high": 550.0
+    },
+    "Lahore": {
+     "low": 570.0,
+     "high": 600.0
+    },
+    "Faisalabad": {
+     "low": 580.0,
+     "high": 580.0
+    },
+    "Sargodha": {
+     "low": 500.0,
+     "high": 500.0
+    },
+    "Multan": {
+     "low": 570.0,
+     "high": 580.0
+    },
+    "Bahawalpur": {
+     "low": 570.0,
+     "high": 570.0
+    },
+    "Karachi": {
+     "low": 520.0,
+     "high": 660.0
+    },
+    "Hyderabad": {
+     "low": 500.0,
+     "high": 520.0
+    },
+    "Sukkur": {
+     "low": 480.0,
+     "high": 480.0
+    },
+    "Larkana": {
+     "low": 600.0,
+     "high": 600.0
+    },
+    "Peshawar": {
+     "low": 600.0,
+     "high": 650.0
+    },
+    "Bannu": {
+     "low": 500.0,
+     "high": 500.0
+    },
+    "Quetta": {
+     "low": 590.0,
+     "high": 620.0
+    },
+    "Khuzdar": {
+     "low": 600.0,
+     "high": 600.0
+    }
+   }
+  },
+  {
+   "no": 13,
+   "item": "Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",
+   "unit": "Each",
+   "prices": {
+    "Islamabad": 3190.0,
+    "Rawalpindi": 3190.0,
+    "Gujranwala": 3140.0,
+    "Sialkot": 3140.0,
+    "Lahore": 3140.0,
+    "Faisalabad": 3140.0,
+    "Sargodha": 3140.0,
+    "Multan": 3115.0,
+    "Bahawalpur": 3165.0,
+    "Karachi": 3119.52,
+    "Hyderabad": 3190.0,
+    "Sukkur": 3090.0,
+    "Larkana": 3190.0,
+    "Peshawar": 3140.0,
+    "Bannu": 3150.0,
+    "Quetta": 3190.0,
+    "Khuzdar": 3090.0
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 3190.0,
+     "high": 3190.0
+    },
+    "Rawalpindi": {
+     "low": 3190.0,
+     "high": 3190.0
+    },
+    "Gujranwala": {
+     "low": 3140.0,
+     "high": 3140.0
+    },
+    "Sialkot": {
+     "low": 3140.0,
+     "high": 3140.0
+    },
+    "Lahore": {
+     "low": 3140.0,
+     "high": 3140.0
+    },
+    "Faisalabad": {
+     "low": 3140.0,
+     "high": 3140.0
+    },
+    "Sargodha": {
+     "low": 3140.0,
+     "high": 3140.0
+    },
+    "Multan": {
+     "low": 3115.0,
+     "high": 3115.0
+    },
+    "Bahawalpur": {
+     "low": 3165.0,
+     "high": 3165.0
+    },
+    "Karachi": {
+     "low": 3115.0,
+     "high": 3119.52
+    },
+    "Hyderabad": {
+     "low": 3140.0,
+     "high": 3190.0
+    },
+    "Sukkur": {
+     "low": 3090.0,
+     "high": 3090.0
+    },
+    "Larkana": {
+     "low": 3110.0,
+     "high": 3190.0
+    },
+    "Peshawar": {
+     "low": 3140.0,
+     "high": 3140.0
+    },
+    "Bannu": {
+     "low": 3150.0,
+     "high": 3150.0
+    },
+    "Quetta": {
+     "low": 3140.0,
+     "high": 3190.0
+    },
+    "Khuzdar": {
+     "low": 3090.0,
+     "high": 3090.0
+    }
+   }
+  },
+  {
+   "no": 14,
+   "item": "Vegetable Ghee DALDA/HABIB 2.5 kg Tin",
+   "unit": "Each",
+   "prices": {
+    "Islamabad": 1645.0,
+    "Rawalpindi": 1645.0,
+    "Gujranwala": 1620.0,
+    "Sialkot": 1620.0,
+    "Lahore": 1645.0,
+    "Faisalabad": 1620.0,
+    "Sargodha": 1620.0,
+    "Multan": 1620.0,
+    "Bahawalpur": 1620.0,
+    "Karachi": 1609.17,
+    "Hyderabad": 1605.0,
+    "Sukkur": 1580.0,
+    "Larkana": 1580.0,
+    "Peshawar": 1605.0,
+    "Bannu": 1550.0,
+    "Quetta": 1645.0,
+    "Khuzdar": 1580.0
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 1645.0,
+     "high": 1645.0
+    },
+    "Rawalpindi": {
+     "low": 1645.0,
+     "high": 1645.0
+    },
+    "Gujranwala": {
+     "low": 1620.0,
+     "high": 1620.0
+    },
+    "Sialkot": {
+     "low": 1620.0,
+     "high": 1620.0
+    },
+    "Lahore": {
+     "low": 1645.0,
+     "high": 1645.0
+    },
+    "Faisalabad": {
+     "low": 1620.0,
+     "high": 1620.0
+    },
+    "Sargodha": {
+     "low": 1620.0,
+     "high": 1620.0
+    },
+    "Multan": {
+     "low": 1620.0,
+     "high": 1620.0
+    },
+    "Bahawalpur": {
+     "low": 1620.0,
+     "high": 1620.0
+    },
+    "Karachi": {
+     "low": 1580.0,
+     "high": 1609.17
+    },
+    "Hyderabad": {
+     "low": 1605.0,
+     "high": 1605.0
+    },
+    "Sukkur": {
+     "low": 1580.0,
+     "high": 1580.0
+    },
+    "Larkana": {
+     "low": 1580.0,
+     "high": 1580.0
+    },
+    "Peshawar": {
+     "low": 1605.0,
+     "high": 1605.0
+    },
+    "Bannu": {
+     "low": 1550.0,
+     "high": 1550.0
+    },
+    "Quetta": {
+     "low": 1605.0,
+     "high": 1645.0
+    },
+    "Khuzdar": {
+     "low": 1580.0,
+     "high": 1580.0
+    }
+   }
+  },
+  {
+   "no": 15,
+   "item": "Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch",
+   "unit": "Each",
+   "prices": {
+    "Islamabad": 640.0,
+    "Rawalpindi": 640.0,
+    "Gujranwala": 630.0,
+    "Sialkot": 630.0,
+    "Lahore": 630.0,
+    "Faisalabad": 630.0,
+    "Sargodha": 640.0,
+    "Multan": 640.0,
+    "Bahawalpur": 625.0,
+    "Karachi": 630.14,
+    "Hyderabad": 625.0,
+    "Sukkur": 610.0,
+    "Larkana": 625.0,
+    "Peshawar": 630.0,
+    "Bannu": 600.0,
+    "Quetta": 640.0,
+    "Khuzdar": 630.0
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 640.0,
+     "high": 640.0
+    },
+    "Rawalpindi": {
+     "low": 640.0,
+     "high": 640.0
+    },
+    "Gujranwala": {
+     "low": 630.0,
+     "high": 630.0
+    },
+    "Sialkot": {
+     "low": 630.0,
+     "high": 630.0
+    },
+    "Lahore": {
+     "low": 630.0,
+     "high": 630.0
+    },
+    "Faisalabad": {
+     "low": 630.0,
+     "high": 630.0
+    },
+    "Sargodha": {
+     "low": 630.0,
+     "high": 640.0
+    },
+    "Multan": {
+     "low": 630.0,
+     "high": 640.0
+    },
+    "Bahawalpur": {
+     "low": 625.0,
+     "high": 625.0
+    },
+    "Karachi": {
+     "low": 625.0,
+     "high": 630.14
+    },
+    "Hyderabad": {
+     "low": 625.0,
+     "high": 625.0
+    },
+    "Sukkur": {
+     "low": 610.0,
+     "high": 610.0
+    },
+    "Larkana": {
+     "low": 625.0,
+     "high": 625.0
+    },
+    "Peshawar": {
+     "low": 630.0,
+     "high": 630.0
+    },
+    "Bannu": {
+     "low": 600.0,
+     "high": 600.0
+    },
+    "Quetta": {
+     "low": 630.0,
+     "high": 640.0
+    },
+    "Khuzdar": {
+     "low": 630.0,
+     "high": 630.0
+    }
+   }
+  },
+  {
+   "no": 16,
+   "item": "Bananas (Kela) Local",
+   "unit": "1 Dozen",
+   "prices": {
+    "Islamabad": 224.08,
+    "Rawalpindi": 193.21,
+    "Gujranwala": 130.0,
+    "Sialkot": 114.47,
+    "Lahore": 153.82,
+    "Faisalabad": 109.14,
+    "Sargodha": 120.0,
+    "Multan": 165.01,
+    "Bahawalpur": 121.64,
+    "Karachi": 113.05,
+    "Hyderabad": 106.18,
+    "Sukkur": 100.0,
+    "Larkana": 86.18,
+    "Peshawar": 139.42,
+    "Bannu": 130.0,
+    "Quetta": 87.89,
+    "Khuzdar": 150.0
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 200.0,
+     "high": 260.0
+    },
+    "Rawalpindi": {
+     "low": 180.0,
+     "high": 200.0
+    },
+    "Gujranwala": {
+     "low": 130.0,
+     "high": 130.0
+    },
+    "Sialkot": {
+     "low": 100.0,
+     "high": 150.0
+    },
+    "Lahore": {
+     "low": 140.0,
+     "high": 180.0
+    },
+    "Faisalabad": {
+     "low": 100.0,
+     "high": 130.0
+    },
+    "Sargodha": {
+     "low": 120.0,
+     "high": 120.0
+    },
+    "Multan": {
+     "low": 150.0,
+     "high": 180.0
+    },
+    "Bahawalpur": {
+     "low": 100.0,
+     "high": 150.0
+    },
+    "Karachi": {
+     "low": 80.0,
+     "high": 150.0
+    },
+    "Hyderabad": {
+     "low": 90.0,
+     "high": 120.0
+    },
+    "Sukkur": {
+     "low": 100.0,
+     "high": 100.0
+    },
+    "Larkana": {
+     "low": 80.0,
+     "high": 100.0
+    },
+    "Peshawar": {
+     "low": 120.0,
+     "high": 150.0
+    },
+    "Bannu": {
+     "low": 100.0,
+     "high": 130.0
+    },
+    "Quetta": {
+     "low": 80.0,
+     "high": 100.0
+    },
+    "Khuzdar": {
+     "low": 150.0,
+     "high": 150.0
+    }
+   }
+  },
+  {
+   "no": 17,
+   "item": "Pulse Masoor (Washed)",
+   "unit": "1 Kg",
+   "prices": {
+    "Islamabad": 313.78,
+    "Rawalpindi": 309.89,
+    "Gujranwala": 226.65,
+    "Sialkot": 260.0,
+    "Lahore": 245.19,
+    "Faisalabad": 249.1,
+    "Sargodha": 253.29,
+    "Multan": 295.51,
+    "Bahawalpur": 223.28,
+    "Karachi": 278.78,
+    "Hyderabad": 249.05,
+    "Sukkur": 260.0,
+    "Larkana": 280.0,
+    "Peshawar": 264.19,
+    "Bannu": 256.62,
+    "Quetta": 309.93,
+    "Khuzdar": 293.18
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 290.0,
+     "high": 340.0
+    },
+    "Rawalpindi": {
+     "low": 300.0,
+     "high": 320.0
+    },
+    "Gujranwala": {
+     "low": 225.0,
+     "high": 230.0
+    },
+    "Sialkot": {
+     "low": 260.0,
+     "high": 260.0
+    },
+    "Lahore": {
+     "low": 240.0,
+     "high": 250.0
+    },
+    "Faisalabad": {
+     "low": 230.0,
+     "high": 280.0
+    },
+    "Sargodha": {
+     "low": 250.0,
+     "high": 260.0
+    },
+    "Multan": {
+     "low": 290.0,
+     "high": 300.0
+    },
+    "Bahawalpur": {
+     "low": 223.28,
+     "high": 250.0
+    },
+    "Karachi": {
+     "low": 260.0,
+     "high": 320.0
+    },
+    "Hyderabad": {
+     "low": 240.0,
+     "high": 260.0
+    },
+    "Sukkur": {
+     "low": 260.0,
+     "high": 260.0
+    },
+    "Larkana": {
+     "low": 280.0,
+     "high": 280.0
+    },
+    "Peshawar": {
+     "low": 250.0,
+     "high": 280.0
+    },
+    "Bannu": {
+     "low": 250.0,
+     "high": 260.0
+    },
+    "Quetta": {
+     "low": 290.0,
+     "high": 310.0
+    },
+    "Khuzdar": {
+     "low": 260.0,
+     "high": 300.0
+    }
+   }
+  },
+  {
+   "no": 18,
+   "item": "Pulse Moong (Washed)",
+   "unit": "1 Kg",
+   "prices": {
+    "Islamabad": 396.27,
+    "Rawalpindi": 359.58,
+    "Gujranwala": 280.0,
+    "Sialkot": 350.0,
+    "Lahore": 308.97,
+    "Faisalabad": 346.54,
+    "Sargodha": 340.0,
+    "Multan": 391.01,
+    "Bahawalpur": 269.88,
+    "Karachi": 357.02,
+    "Hyderabad": 308.18,
+    "Sukkur": 400.0,
+    "Larkana": 426.24,
+    "Peshawar": 335.32,
+    "Bannu": 300.0,
+    "Quetta": 429.95,
+    "Khuzdar": 393.22
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 370.0,
+     "high": 430.0
+    },
+    "Rawalpindi": {
+     "low": 340.0,
+     "high": 370.0
+    },
+    "Gujranwala": {
+     "low": 280.0,
+     "high": 280.0
+    },
+    "Sialkot": {
+     "low": 350.0,
+     "high": 350.0
+    },
+    "Lahore": {
+     "low": 300.0,
+     "high": 320.0
+    },
+    "Faisalabad": {
+     "low": 340.0,
+     "high": 360.0
+    },
+    "Sargodha": {
+     "low": 340.0,
+     "high": 340.0
+    },
+    "Multan": {
+     "low": 380.0,
+     "high": 400.0
+    },
+    "Bahawalpur": {
+     "low": 269.88,
+     "high": 300.0
+    },
+    "Karachi": {
+     "low": 320.0,
+     "high": 400.0
+    },
+    "Hyderabad": {
+     "low": 300.0,
+     "high": 320.0
+    },
+    "Sukkur": {
+     "low": 400.0,
+     "high": 400.0
+    },
+    "Larkana": {
+     "low": 400.0,
+     "high": 426.24
+    },
+    "Peshawar": {
+     "low": 320.0,
+     "high": 350.0
+    },
+    "Bannu": {
+     "low": 300.0,
+     "high": 300.0
+    },
+    "Quetta": {
+     "low": 410.0,
+     "high": 430.0
+    },
+    "Khuzdar": {
+     "low": 380.0,
+     "high": 400.0
+    }
+   }
+  },
+  {
+   "no": 19,
+   "item": "Pulse Mash (Washed)",
+   "unit": "1 Kg",
+   "prices": {
+    "Islamabad": 514.68,
+    "Rawalpindi": 499.23,
+    "Gujranwala": 470.0,
+    "Sialkot": 480.0,
+    "Lahore": 505.18,
+    "Faisalabad": 459.71,
+    "Sargodha": 480.0,
+    "Multan": 508.79,
+    "Bahawalpur": 413.31,
+    "Karachi": 468.74,
+    "Hyderabad": 439.96,
+    "Sukkur": 440.0,
+    "Larkana": 480.0,
+    "Peshawar": 486.44,
+    "Bannu": 460.0,
+    "Quetta": 519.96,
+    "Khuzdar": 486.58
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 480.0,
+     "high": 540.0
+    },
+    "Rawalpindi": {
+     "low": 480.0,
+     "high": 520.0
+    },
+    "Gujranwala": {
+     "low": 470.0,
+     "high": 470.0
+    },
+    "Sialkot": {
+     "low": 480.0,
+     "high": 480.0
+    },
+    "Lahore": {
+     "low": 490.0,
+     "high": 520.0
+    },
+    "Faisalabad": {
+     "low": 440.0,
+     "high": 480.0
+    },
+    "Sargodha": {
+     "low": 480.0,
+     "high": 480.0
+    },
+    "Multan": {
+     "low": 490.0,
+     "high": 520.0
+    },
+    "Bahawalpur": {
+     "low": 390.0,
+     "high": 413.31
+    },
+    "Karachi": {
+     "low": 440.0,
+     "high": 520.0
+    },
+    "Hyderabad": {
+     "low": 430.0,
+     "high": 450.0
+    },
+    "Sukkur": {
+     "low": 420.0,
+     "high": 440.0
+    },
+    "Larkana": {
+     "low": 480.0,
+     "high": 480.0
+    },
+    "Peshawar": {
+     "low": 470.0,
+     "high": 500.0
+    },
+    "Bannu": {
+     "low": 460.0,
+     "high": 460.0
+    },
+    "Quetta": {
+     "low": 510.0,
+     "high": 530.0
+    },
+    "Khuzdar": {
+     "low": 480.0,
+     "high": 500.0
+    }
+   }
+  },
+  {
+   "no": 20,
+   "item": "Pulse Gram",
+   "unit": "1 Kg",
+   "prices": {
+    "Islamabad": 331.27,
+    "Rawalpindi": 313.28,
+    "Gujranwala": 270.0,
+    "Sialkot": 310.0,
+    "Lahore": 273.25,
+    "Faisalabad": 253.29,
+    "Sargodha": 280.0,
+    "Multan": 323.3,
+    "Bahawalpur": 266.5,
+    "Karachi": 316.77,
+    "Hyderabad": 302.39,
+    "Sukkur": 320.0,
+    "Larkana": 300.0,
+    "Peshawar": 347.6,
+    "Bannu": 320.0,
+    "Quetta": 329.94,
+    "Khuzdar": 306.52
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 300.0,
+     "high": 360.0
+    },
+    "Rawalpindi": {
+     "low": 300.0,
+     "high": 320.0
+    },
+    "Gujranwala": {
+     "low": 270.0,
+     "high": 270.0
+    },
+    "Sialkot": {
+     "low": 310.0,
+     "high": 310.0
+    },
+    "Lahore": {
+     "low": 260.0,
+     "high": 285.0
+    },
+    "Faisalabad": {
+     "low": 250.0,
+     "high": 260.0
+    },
+    "Sargodha": {
+     "low": 280.0,
+     "high": 280.0
+    },
+    "Multan": {
+     "low": 320.0,
+     "high": 330.0
+    },
+    "Bahawalpur": {
+     "low": 260.0,
+     "high": 280.0
+    },
+    "Karachi": {
+     "low": 300.0,
+     "high": 340.0
+    },
+    "Hyderabad": {
+     "low": 290.0,
+     "high": 320.0
+    },
+    "Sukkur": {
+     "low": 320.0,
+     "high": 320.0
+    },
+    "Larkana": {
+     "low": 300.0,
+     "high": 320.0
+    },
+    "Peshawar": {
+     "low": 340.0,
+     "high": 370.0
+    },
+    "Bannu": {
+     "low": 320.0,
+     "high": 320.0
+    },
+    "Quetta": {
+     "low": 320.0,
+     "high": 340.0
+    },
+    "Khuzdar": {
+     "low": 300.0,
+     "high": 320.0
+    }
+   }
+  },
+  {
+   "no": 21,
+   "item": "Potatoes",
+   "unit": "1 Kg",
+   "prices": {
+    "Islamabad": 78.23,
+    "Rawalpindi": 75.74,
+    "Gujranwala": 73.19,
+    "Sialkot": 70.0,
+    "Lahore": 72.96,
+    "Faisalabad": 53.13,
+    "Sargodha": 63.5,
+    "Multan": 76.93,
+    "Bahawalpur": 43.8,
+    "Karachi": 75.45,
+    "Hyderabad": 65.39,
+    "Sukkur": 79.37,
+    "Larkana": 47.62,
+    "Peshawar": 51.83,
+    "Bannu": 33.02,
+    "Quetta": 57.1,
+    "Khuzdar": 73.68
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 60.0,
+     "high": 110.0
+    },
+    "Rawalpindi": {
+     "low": 50.0,
+     "high": 100.0
+    },
+    "Gujranwala": {
+     "low": 70.0,
+     "high": 80.0
+    },
+    "Sialkot": {
+     "low": 70.0,
+     "high": 70.0
+    },
+    "Lahore": {
+     "low": 50.0,
+     "high": 100.0
+    },
+    "Faisalabad": {
+     "low": 50.0,
+     "high": 60.0
+    },
+    "Sargodha": {
+     "low": 40.0,
+     "high": 90.0
+    },
+    "Multan": {
+     "low": 60.0,
+     "high": 120.0
+    },
+    "Bahawalpur": {
+     "low": 30.0,
+     "high": 120.0
+    },
+    "Karachi": {
+     "low": 50.0,
+     "high": 100.0
+    },
+    "Hyderabad": {
+     "low": 40.0,
+     "high": 90.0
+    },
+    "Sukkur": {
+     "low": 50.0,
+     "high": 100.0
+    },
+    "Larkana": {
+     "low": 30.0,
+     "high": 80.0
+    },
+    "Peshawar": {
+     "low": 40.0,
+     "high": 60.0
+    },
+    "Bannu": {
+     "low": 30.0,
+     "high": 40.0
+    },
+    "Quetta": {
+     "low": 57.1,
+     "high": 80.0
+    },
+    "Khuzdar": {
+     "low": 73.68,
+     "high": 80.0
+    }
+   }
+  },
+  {
+   "no": 22,
+   "item": "Onions",
+   "unit": "1 Kg",
+   "prices": {
+    "Islamabad": 143.42,
+    "Rawalpindi": 136.96,
+    "Gujranwala": 120.0,
+    "Sialkot": 120.0,
+    "Lahore": 128.41,
+    "Faisalabad": 106.56,
+    "Sargodha": 83.2,
+    "Multan": 102.05,
+    "Bahawalpur": 92.83,
+    "Karachi": 109.27,
+    "Hyderabad": 86.36,
+    "Sukkur": 100.0,
+    "Larkana": 96.55,
+    "Peshawar": 131.98,
+    "Bannu": 100.0,
+    "Quetta": 114.6,
+    "Khuzdar": 150.0
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 120.0,
+     "high": 180.0
+    },
+    "Rawalpindi": {
+     "low": 120.0,
+     "high": 150.0
+    },
+    "Gujranwala": {
+     "low": 120.0,
+     "high": 120.0
+    },
+    "Sialkot": {
+     "low": 120.0,
+     "high": 120.0
+    },
+    "Lahore": {
+     "low": 120.0,
+     "high": 140.0
+    },
+    "Faisalabad": {
+     "low": 100.0,
+     "high": 110.0
+    },
+    "Sargodha": {
+     "low": 83.2,
+     "high": 110.0
+    },
+    "Multan": {
+     "low": 102.05,
+     "high": 140.0
+    },
+    "Bahawalpur": {
+     "low": 92.83,
+     "high": 100.0
+    },
+    "Karachi": {
+     "low": 100.0,
+     "high": 150.0
+    },
+    "Hyderabad": {
+     "low": 70.0,
+     "high": 100.0
+    },
+    "Sukkur": {
+     "low": 100.0,
+     "high": 100.0
+    },
+    "Larkana": {
+     "low": 96.55,
+     "high": 110.0
+    },
+    "Peshawar": {
+     "low": 120.0,
+     "high": 150.0
+    },
+    "Bannu": {
+     "low": 100.0,
+     "high": 100.0
+    },
+    "Quetta": {
+     "low": 110.0,
+     "high": 140.0
+    },
+    "Khuzdar": {
+     "low": 150.0,
+     "high": 150.0
+    }
+   }
+  },
+  {
+   "no": 23,
+   "item": "Tomatoes",
+   "unit": "1 Kg",
+   "prices": {
+    "Islamabad": 148.6,
+    "Rawalpindi": 141.65,
+    "Gujranwala": 106.56,
+    "Sialkot": 120.0,
+    "Lahore": 116.0,
+    "Faisalabad": 96.55,
+    "Sargodha": 100.0,
+    "Multan": 92.83,
+    "Bahawalpur": 92.83,
+    "Karachi": 83.34,
+    "Hyderabad": 53.95,
+    "Sukkur": 60.0,
+    "Larkana": 63.16,
+    "Peshawar": 110.57,
+    "Bannu": 70.0,
+    "Quetta": 94.51,
+    "Khuzdar": 114.47
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 130.0,
+     "high": 180.0
+    },
+    "Rawalpindi": {
+     "low": 120.0,
+     "high": 160.0
+    },
+    "Gujranwala": {
+     "low": 100.0,
+     "high": 110.0
+    },
+    "Sialkot": {
+     "low": 120.0,
+     "high": 120.0
+    },
+    "Lahore": {
+     "low": 100.0,
+     "high": 130.0
+    },
+    "Faisalabad": {
+     "low": 90.0,
+     "high": 100.0
+    },
+    "Sargodha": {
+     "low": 100.0,
+     "high": 120.0
+    },
+    "Multan": {
+     "low": 92.83,
+     "high": 130.0
+    },
+    "Bahawalpur": {
+     "low": 80.0,
+     "high": 100.0
+    },
+    "Karachi": {
+     "low": 70.0,
+     "high": 120.0
+    },
+    "Hyderabad": {
+     "low": 53.95,
+     "high": 80.0
+    },
+    "Sukkur": {
+     "low": 60.0,
+     "high": 80.0
+    },
+    "Larkana": {
+     "low": 63.16,
+     "high": 100.0
+    },
+    "Peshawar": {
+     "low": 100.0,
+     "high": 130.0
+    },
+    "Bannu": {
+     "low": 70.0,
+     "high": 100.0
+    },
+    "Quetta": {
+     "low": 94.51,
+     "high": 120.0
+    },
+    "Khuzdar": {
+     "low": 100.0,
+     "high": 150.0
+    }
+   }
+  },
+  {
+   "no": 24,
+   "item": "Sugar Refined",
+   "unit": "1 Kg",
+   "prices": {
+    "Islamabad": 140.0,
+    "Rawalpindi": 140.0,
+    "Gujranwala": 130.0,
+    "Sialkot": 130.0,
+    "Lahore": 142.12,
+    "Faisalabad": 135.0,
+    "Sargodha": 130.0,
+    "Multan": 140.0,
+    "Bahawalpur": 141.65,
+    "Karachi": 139.64,
+    "Hyderabad": 133.31,
+    "Sukkur": 125.0,
+    "Larkana": 135.0,
+    "Peshawar": 139.8,
+    "Bannu": 135.0,
+    "Quetta": 137.5,
+    "Khuzdar": 140.0
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 140.0,
+     "high": 140.0
+    },
+    "Rawalpindi": {
+     "low": 140.0,
+     "high": 140.0
+    },
+    "Gujranwala": {
+     "low": 130.0,
+     "high": 130.0
+    },
+    "Sialkot": {
+     "low": 130.0,
+     "high": 130.0
+    },
+    "Lahore": {
+     "low": 140.0,
+     "high": 145.0
+    },
+    "Faisalabad": {
+     "low": 135.0,
+     "high": 135.0
+    },
+    "Sargodha": {
+     "low": 130.0,
+     "high": 140.0
+    },
+    "Multan": {
+     "low": 140.0,
+     "high": 140.0
+    },
+    "Bahawalpur": {
+     "low": 140.0,
+     "high": 145.0
+    },
+    "Karachi": {
+     "low": 135.0,
+     "high": 150.0
+    },
+    "Hyderabad": {
+     "low": 133.31,
+     "high": 140.0
+    },
+    "Sukkur": {
+     "low": 125.0,
+     "high": 130.0
+    },
+    "Larkana": {
+     "low": 135.0,
+     "high": 140.0
+    },
+    "Peshawar": {
+     "low": 136.0,
+     "high": 150.0
+    },
+    "Bannu": {
+     "low": 135.0,
+     "high": 135.0
+    },
+    "Quetta": {
+     "low": 137.5,
+     "high": 142.0
+    },
+    "Khuzdar": {
+     "low": 140.0,
+     "high": 145.0
+    }
+   }
+  },
+  {
+   "no": 25,
+   "item": "Gur (Average Quality)",
+   "unit": "1 Kg",
+   "prices": {
+    "Islamabad": 267.97,
+    "Rawalpindi": 255.93,
+    "Gujranwala": 220.0,
+    "Sialkot": 200.0,
+    "Lahore": 238.02,
+    "Faisalabad": 223.28,
+    "Sargodha": 200.0,
+    "Multan": 241.04,
+    "Bahawalpur": 169.8,
+    "Karachi": 261.31,
+    "Hyderabad": 234.04,
+    "Sukkur": 180.0,
+    "Larkana": 180.0,
+    "Peshawar": 255.34,
+    "Bannu": 230.0,
+    "Quetta": 254.82,
+    "Khuzdar": 246.62
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 250.0,
+     "high": 290.0
+    },
+    "Rawalpindi": {
+     "low": 250.0,
+     "high": 270.0
+    },
+    "Gujranwala": {
+     "low": 220.0,
+     "high": 220.0
+    },
+    "Sialkot": {
+     "low": 200.0,
+     "high": 200.0
+    },
+    "Lahore": {
+     "low": 230.0,
+     "high": 250.0
+    },
+    "Faisalabad": {
+     "low": 220.0,
+     "high": 230.0
+    },
+    "Sargodha": {
+     "low": 200.0,
+     "high": 200.0
+    },
+    "Multan": {
+     "low": 230.0,
+     "high": 250.0
+    },
+    "Bahawalpur": {
+     "low": 160.0,
+     "high": 180.0
+    },
+    "Karachi": {
+     "low": 240.0,
+     "high": 280.0
+    },
+    "Hyderabad": {
+     "low": 220.0,
+     "high": 240.0
+    },
+    "Sukkur": {
+     "low": 180.0,
+     "high": 180.0
+    },
+    "Larkana": {
+     "low": 180.0,
+     "high": 200.0
+    },
+    "Peshawar": {
+     "low": 240.0,
+     "high": 270.0
+    },
+    "Bannu": {
+     "low": 230.0,
+     "high": 230.0
+    },
+    "Quetta": {
+     "low": 240.0,
+     "high": 270.0
+    },
+    "Khuzdar": {
+     "low": 240.0,
+     "high": 250.0
+    }
+   }
+  },
+  {
+   "no": 26,
+   "item": "Salt Powdered (NATIONAL/SHAN) 800 gm Packet",
+   "unit": "Each",
+   "prices": {
+    "Islamabad": 60.0,
+    "Rawalpindi": 60.0,
+    "Gujranwala": 60.0,
+    "Sialkot": 60.0,
+    "Lahore": 60.0,
+    "Faisalabad": 60.0,
+    "Sargodha": 70.0,
+    "Multan": 60.0,
+    "Bahawalpur": 63.16,
+    "Karachi": 67.01,
+    "Hyderabad": 63.16,
+    "Sukkur": 60.0,
+    "Larkana": 70.0,
+    "Peshawar": 60.0,
+    "Bannu": 70.0,
+    "Quetta": 70.0,
+    "Khuzdar": 70.0
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 60.0,
+     "high": 60.0
+    },
+    "Rawalpindi": {
+     "low": 60.0,
+     "high": 60.0
+    },
+    "Gujranwala": {
+     "low": 60.0,
+     "high": 60.0
+    },
+    "Sialkot": {
+     "low": 60.0,
+     "high": 60.0
+    },
+    "Lahore": {
+     "low": 60.0,
+     "high": 60.0
+    },
+    "Faisalabad": {
+     "low": 60.0,
+     "high": 60.0
+    },
+    "Sargodha": {
+     "low": 60.0,
+     "high": 70.0
+    },
+    "Multan": {
+     "low": 60.0,
+     "high": 60.0
+    },
+    "Bahawalpur": {
+     "low": 60.0,
+     "high": 70.0
+    },
+    "Karachi": {
+     "low": 60.0,
+     "high": 80.0
+    },
+    "Hyderabad": {
+     "low": 60.0,
+     "high": 70.0
+    },
+    "Sukkur": {
+     "low": 60.0,
+     "high": 60.0
+    },
+    "Larkana": {
+     "low": 70.0,
+     "high": 70.0
+    },
+    "Peshawar": {
+     "low": 60.0,
+     "high": 60.0
+    },
+    "Bannu": {
+     "low": 60.0,
+     "high": 70.0
+    },
+    "Quetta": {
+     "low": 70.0,
+     "high": 70.0
+    },
+    "Khuzdar": {
+     "low": 70.0,
+     "high": 70.0
+    }
+   }
+  },
+  {
+   "no": 27,
+   "item": "Chilies Powder NATIONAL 200 gm Packet",
+   "unit": "Each",
+   "prices": {
+    "Islamabad": 380.0,
+    "Rawalpindi": 380.0,
+    "Gujranwala": 380.0,
+    "Sialkot": 380.0,
+    "Lahore": 380.0,
+    "Faisalabad": 380.0,
+    "Sargodha": 380.0,
+    "Multan": 380.0,
+    "Bahawalpur": 380.0,
+    "Karachi": 380.0,
+    "Hyderabad": 380.0,
+    "Sukkur": 380.0,
+    "Larkana": 320.0,
+    "Peshawar": 380.0,
+    "Bannu": 380.0,
+    "Quetta": 380.0,
+    "Khuzdar": 320.0
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 380.0,
+     "high": 380.0
+    },
+    "Rawalpindi": {
+     "low": 380.0,
+     "high": 380.0
+    },
+    "Gujranwala": {
+     "low": 380.0,
+     "high": 380.0
+    },
+    "Sialkot": {
+     "low": 380.0,
+     "high": 380.0
+    },
+    "Lahore": {
+     "low": 380.0,
+     "high": 380.0
+    },
+    "Faisalabad": {
+     "low": 380.0,
+     "high": 380.0
+    },
+    "Sargodha": {
+     "low": 380.0,
+     "high": 380.0
+    },
+    "Multan": {
+     "low": 380.0,
+     "high": 380.0
+    },
+    "Bahawalpur": {
+     "low": 380.0,
+     "high": 380.0
+    },
+    "Karachi": {
+     "low": 380.0,
+     "high": 380.0
+    },
+    "Hyderabad": {
+     "low": 380.0,
+     "high": 380.0
+    },
+    "Sukkur": {
+     "low": 380.0,
+     "high": 380.0
+    },
+    "Larkana": {
+     "low": 320.0,
+     "high": 320.0
+    },
+    "Peshawar": {
+     "low": 380.0,
+     "high": 380.0
+    },
+    "Bannu": {
+     "low": 380.0,
+     "high": 380.0
+    },
+    "Quetta": {
+     "low": 380.0,
+     "high": 380.0
+    },
+    "Khuzdar": {
+     "low": 320.0,
+     "high": 320.0
+    }
+   }
+  },
+  {
+   "no": 28,
+   "item": "Garlic (Lehsun)",
+   "unit": "1 Kg",
+   "prices": {
+    "Islamabad": 555.87,
+    "Rawalpindi": 506.72,
+    "Gujranwala": 532.8,
+    "Sialkot": 327.98,
+    "Lahore": 408.08,
+    "Faisalabad": 365.93,
+    "Sargodha": 500.0,
+    "Multan": 482.74,
+    "Bahawalpur": 337.37,
+    "Karachi": 405.36,
+    "Hyderabad": 342.35,
+    "Sukkur": 400.0,
+    "Larkana": 360.0,
+    "Peshawar": 474.31,
+    "Bannu": 450.0,
+    "Quetta": 454.9,
+    "Khuzdar": 600.0
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 400.0,
+     "high": 700.0
+    },
+    "Rawalpindi": {
+     "low": 380.0,
+     "high": 620.0
+    },
+    "Gujranwala": {
+     "low": 500.0,
+     "high": 550.0
+    },
+    "Sialkot": {
+     "low": 200.0,
+     "high": 420.0
+    },
+    "Lahore": {
+     "low": 320.0,
+     "high": 590.0
+    },
+    "Faisalabad": {
+     "low": 350.0,
+     "high": 400.0
+    },
+    "Sargodha": {
+     "low": 500.0,
+     "high": 500.0
+    },
+    "Multan": {
+     "low": 450.0,
+     "high": 520.0
+    },
+    "Bahawalpur": {
+     "low": 300.0,
+     "high": 400.0
+    },
+    "Karachi": {
+     "low": 320.0,
+     "high": 480.0
+    },
+    "Hyderabad": {
+     "low": 300.0,
+     "high": 342.35
+    },
+    "Sukkur": {
+     "low": 400.0,
+     "high": 400.0
+    },
+    "Larkana": {
+     "low": 360.0,
+     "high": 360.0
+    },
+    "Peshawar": {
+     "low": 250.0,
+     "high": 600.0
+    },
+    "Bannu": {
+     "low": 450.0,
+     "high": 450.0
+    },
+    "Quetta": {
+     "low": 420.0,
+     "high": 454.9
+    },
+    "Khuzdar": {
+     "low": 600.0,
+     "high": 600.0
+    }
+   }
+  },
+  {
+   "no": 29,
+   "item": "Tea Lipton Yellow Label 190 gm Packet",
+   "unit": "Each",
+   "prices": {
+    "Islamabad": 469.41,
+    "Rawalpindi": 469.41,
+    "Gujranwala": 469.41,
+    "Sialkot": 469.41,
+    "Lahore": 469.41,
+    "Faisalabad": 469.41,
+    "Sargodha": 469.41,
+    "Multan": 469.41,
+    "Bahawalpur": 447.0,
+    "Karachi": 469.42,
+    "Hyderabad": 469.41,
+    "Sukkur": 469.41,
+    "Larkana": 469.41,
+    "Peshawar": 469.41,
+    "Bannu": 447.0,
+    "Quetta": 469.0,
+    "Khuzdar": 447.05
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 469.41,
+     "high": 469.41
+    },
+    "Rawalpindi": {
+     "low": 469.41,
+     "high": 469.41
+    },
+    "Gujranwala": {
+     "low": 469.41,
+     "high": 469.41
+    },
+    "Sialkot": {
+     "low": 469.41,
+     "high": 469.41
+    },
+    "Lahore": {
+     "low": 469.4,
+     "high": 469.41
+    },
+    "Faisalabad": {
+     "low": 469.41,
+     "high": 469.41
+    },
+    "Sargodha": {
+     "low": 469.41,
+     "high": 469.41
+    },
+    "Multan": {
+     "low": 469.41,
+     "high": 469.41
+    },
+    "Bahawalpur": {
+     "low": 447.0,
+     "high": 447.0
+    },
+    "Karachi": {
+     "low": 469.41,
+     "high": 469.42
+    },
+    "Hyderabad": {
+     "low": 469.41,
+     "high": 469.41
+    },
+    "Sukkur": {
+     "low": 469.41,
+     "high": 469.41
+    },
+    "Larkana": {
+     "low": 469.41,
+     "high": 469.41
+    },
+    "Peshawar": {
+     "low": 469.4,
+     "high": 469.41
+    },
+    "Bannu": {
+     "low": 447.0,
+     "high": 447.0
+    },
+    "Quetta": {
+     "low": 469.0,
+     "high": 469.0
+    },
+    "Khuzdar": {
+     "low": 447.0,
+     "high": 447.1
+    }
+   }
+  },
+  {
+   "no": 30,
+   "item": "Cooked Beef at Average Hotel Per Plate",
+   "unit": "Per Plate",
+   "prices": {
+    "Islamabad": 354.07,
+    "Rawalpindi": 339.27,
+    "Gujranwala": 450.0,
+    "Sialkot": 370.0,
+    "Lahore": 317.94,
+    "Faisalabad": 332.47,
+    "Sargodha": 300.0,
+    "Multan": 325.91,
+    "Bahawalpur": 309.68,
+    "Karachi": 373.12,
+    "Hyderabad": 329.7,
+    "Sukkur": 200.0,
+    "Larkana": 282.31,
+    "Peshawar": 300.0,
+    "Bannu": 300.0,
+    "Quetta": 384.88,
+    "Khuzdar": 343.2
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 350.0,
+     "high": 380.0
+    },
+    "Rawalpindi": {
+     "low": 300.0,
+     "high": 400.0
+    },
+    "Gujranwala": {
+     "low": 450.0,
+     "high": 450.0
+    },
+    "Sialkot": {
+     "low": 370.0,
+     "high": 370.0
+    },
+    "Lahore": {
+     "low": 300.0,
+     "high": 330.0
+    },
+    "Faisalabad": {
+     "low": 300.0,
+     "high": 350.0
+    },
+    "Sargodha": {
+     "low": 300.0,
+     "high": 300.0
+    },
+    "Multan": {
+     "low": 300.0,
+     "high": 350.0
+    },
+    "Bahawalpur": {
+     "low": 300.0,
+     "high": 330.0
+    },
+    "Karachi": {
+     "low": 300.0,
+     "high": 450.0
+    },
+    "Hyderabad": {
+     "low": 320.0,
+     "high": 350.0
+    },
+    "Sukkur": {
+     "low": 200.0,
+     "high": 200.0
+    },
+    "Larkana": {
+     "low": 250.0,
+     "high": 300.0
+    },
+    "Peshawar": {
+     "low": 300.0,
+     "high": 300.0
+    },
+    "Bannu": {
+     "low": 300.0,
+     "high": 300.0
+    },
+    "Quetta": {
+     "low": 370.0,
+     "high": 400.0
+    },
+    "Khuzdar": {
+     "low": 330.0,
+     "high": 350.0
+    }
+   }
+  },
+  {
+   "no": 31,
+   "item": "Cooked Daal at Average Hotel Per Plate",
+   "unit": "Per Plate",
+   "prices": {
+    "Islamabad": 241.4,
+    "Rawalpindi": 220.86,
+    "Gujranwala": 160.0,
+    "Sialkot": 226.62,
+    "Lahore": 194.6,
+    "Faisalabad": 193.1,
+    "Sargodha": 150.0,
+    "Multan": 157.72,
+    "Bahawalpur": 173.27,
+    "Karachi": 191.54,
+    "Hyderabad": 177.45,
+    "Sukkur": 160.0,
+    "Larkana": 169.39,
+    "Peshawar": 151.08,
+    "Bannu": 130.0,
+    "Quetta": 194.76,
+    "Khuzdar": 193.1
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 220.0,
+     "high": 260.0
+    },
+    "Rawalpindi": {
+     "low": 200.0,
+     "high": 250.0
+    },
+    "Gujranwala": {
+     "low": 160.0,
+     "high": 160.0
+    },
+    "Sialkot": {
+     "low": 220.0,
+     "high": 230.0
+    },
+    "Lahore": {
+     "low": 180.0,
+     "high": 210.0
+    },
+    "Faisalabad": {
+     "low": 180.0,
+     "high": 200.0
+    },
+    "Sargodha": {
+     "low": 150.0,
+     "high": 150.0
+    },
+    "Multan": {
+     "low": 150.0,
+     "high": 160.0
+    },
+    "Bahawalpur": {
+     "low": 170.0,
+     "high": 180.0
+    },
+    "Karachi": {
+     "low": 170.0,
+     "high": 200.0
+    },
+    "Hyderabad": {
+     "low": 170.0,
+     "high": 180.0
+    },
+    "Sukkur": {
+     "low": 160.0,
+     "high": 160.0
+    },
+    "Larkana": {
+     "low": 150.0,
+     "high": 180.0
+    },
+    "Peshawar": {
+     "low": 150.0,
+     "high": 160.0
+    },
+    "Bannu": {
+     "low": 130.0,
+     "high": 130.0
+    },
+    "Quetta": {
+     "low": 180.0,
+     "high": 210.0
+    },
+    "Khuzdar": {
+     "low": 180.0,
+     "high": 200.0
+    }
+   }
+  },
+  {
+   "no": 32,
+   "item": "Tea Prepared Ordinary Per Cup",
+   "unit": "Per Cup",
+   "prices": {
+    "Islamabad": 74.74,
+    "Rawalpindi": 71.89,
+    "Gujranwala": 70.0,
+    "Sialkot": 60.0,
+    "Lahore": 75.49,
+    "Faisalabad": 66.49,
+    "Sargodha": 66.49,
+    "Multan": 80.0,
+    "Bahawalpur": 50.0,
+    "Karachi": 70.85,
+    "Hyderabad": 74.83,
+    "Sukkur": 70.0,
+    "Larkana": 76.52,
+    "Peshawar": 56.46,
+    "Bannu": 56.46,
+    "Quetta": 90.0,
+    "Khuzdar": 50.0
+   },
+   "low_high": {
+    "Islamabad": {
+     "low": 70.0,
+     "high": 90.0
+    },
+    "Rawalpindi": {
+     "low": 70.0,
+     "high": 80.0
+    },
+    "Gujranwala": {
+     "low": 70.0,
+     "high": 70.0
+    },
+    "Sialkot": {
+     "low": 60.0,
+     "high": 60.0
+    },
+    "Lahore": {
+     "low": 70.0,
+     "high": 90.0
+    },
+    "Faisalabad": {
+     "low": 60.0,
+     "high": 70.0
+    },
+    "Sargodha": {
+     "low": 60.0,
+     "high": 70.0
+    },
+    "Multan": {
+     "low": 80.0,
+     "high": 80.0
+    },
+    "Bahawalpur": {
+     "low": 50.0,
+     "high": 50.0
+    },
+    "Karachi": {
+     "low": 70.0,
+     "high": 80.0
+    },
+    "Hyderabad": {
+     "low": 70.0,
+     "high": 80.0
+    },
+    "Sukkur": {
+     "low": 70.0,
+     "high": 70.0
+    },
+    "Larkana": {
+     "low": 70.0,
+     "high": 80.0
+    },
+    "Peshawar": {
+     "low": 50.0,
+     "high": 60.0
+    },
+    "Bannu": {
+     "low": 50.0,
+     "high": 60.0
+    },
+    "Quetta": {
+     "low": 90.0,
+     "high": 90.0
+    },
+    "Khuzdar": {
+     "low": 50.0,
+     "high": 50.0
+    }
+   }
+  }
+ ]
+}

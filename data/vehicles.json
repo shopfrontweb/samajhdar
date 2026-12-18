@@ -1,0 +1,642 @@
+{
+ "source": "Fuel use per vehicle from published figures; see each vehicle's basis and source",
+ "vehicles": [
+  {
+   "category": "bike_70cc",
+   "km_per_litre_city": 45.0,
+   "tank_litres": 8.5
+  },
+  {
+   "category": "bike_100_125cc",
+   "km_per_litre_city": 40.0,
+   "tank_litres": 9.2
+  },
+  {
+   "category": "bike_150cc",
+   "km_per_litre_city": 35.0,
+   "tank_litres": 12.0
+  },
+  {
+   "category": "car_660_1000cc",
+   "km_per_litre_city": 15.0,
+   "tank_litres": 35.0
+  },
+  {
+   "category": "car_1200_1300cc",
+   "km_per_litre_city": 13.0,
+   "tank_litres": 40.0
+  },
+  {
+   "category": "car_1500_1800cc",
+   "km_per_litre_city": 12.0,
+   "tank_litres": 45.0
+  },
+  {
+   "category": "suv_petrol",
+   "km_per_litre_city": 10.0,
+   "tank_litres": 62.0
+  },
+  {
+   "category": "hybrid_car",
+   "km_per_litre_city": 17.0,
+   "tank_litres": 42.0
+  },
+  {
+   "category": "auto_rickshaw_petrol_200cc",
+   "km_per_litre_city": 30.0,
+   "tank_litres": 6.9,
+   "status": "ESTIMATE",
+   "basis": "gari.pk lists Sazgar Deluxe XL (200 cc, petrol) at 32 km/l and a 6.9 L tank; aggregator, its page contradicts itself on range. 30 used to be safe.",
+   "source_url": "https://www.gari.pk/bikes/sazgar/deluxe-xl"
+  },
+  {
+   "category": "chingchi_motorcycle_rickshaw",
+   "km_per_litre_city": 30.0,
+   "tank_litres": null,
+   "status": "ESTIMATE, no source found",
+   "basis": "No published figure found. Same as the auto rickshaw; editable."
+  },
+  {
+   "category": "cng",
+   "km_per_litre_city": null,
+   "status": "not modelled",
+   "basis": "CNG has no official price; let the user type the price and their own km per kg."
+  }
+ ],
+ "bike_cross_check": {
+  "note": "PakWheels running-cost blog (22 Apr 2024) uses claimed figures: CD70 55, CG125 40, GD110S 50, YBR 50, GS150 38. The defaults (45/40/35) are real-world, lower on purpose.",
+  "source_url": "https://www.pakwheels.com/blog/running-cost-of-all-locally-produced-motorcycles-in-pakistan/amp"
+ },
+ "models": [
+  {
+   "type": "bike",
+   "make": "Honda",
+   "model": "CD 70",
+   "fuel": "petrol",
+   "km_per_litre_city": 45.0,
+   "tank_litres": 8.5,
+   "status": "estimate",
+   "source_url": "https://www.pakwheels.com/blog/why-honda-cd-70-never-gives-70-km-l-fuel-average/"
+  },
+  {
+   "type": "bike",
+   "make": "Honda",
+   "model": "CD 70 Dream",
+   "fuel": "petrol",
+   "km_per_litre_city": 45.0,
+   "tank_litres": 8.6,
+   "status": "estimate",
+   "source_url": "https://www.pakwheels.com/blog/why-honda-cd-70-never-gives-70-km-l-fuel-average/"
+  },
+  {
+   "type": "bike",
+   "make": "Honda",
+   "model": "Pridor",
+   "fuel": "petrol",
+   "km_per_litre_city": 45.0,
+   "tank_litres": 9.7,
+   "status": "sourced",
+   "source_url": "https://www.pakwheels.com/blog/best-fuel-average-bikes-in-pakistan-in-2024/"
+  },
+  {
+   "type": "bike",
+   "make": "Honda",
+   "model": "CG 125",
+   "fuel": "petrol",
+   "km_per_litre_city": 35.0,
+   "tank_litres": 9.2,
+   "status": "estimate",
+   "source_url": "https://www.pakwheels.com/bikes/honda/cg-125--2/reviews"
+  },
+  {
+   "type": "bike",
+   "make": "Honda",
+   "model": "Deluxe 125",
+   "fuel": "petrol",
+   "km_per_litre_city": 35.0,
+   "tank_litres": 12.0,
+   "status": "estimate",
+   "source_url": "https://www.pakwheels.com/bikes/honda/cg-125--2/reviews"
+  },
+  {
+   "type": "bike",
+   "make": "Yamaha",
+   "model": "YBR 125",
+   "fuel": "petrol",
+   "km_per_litre_city": 45.0,
+   "tank_litres": 13.0,
+   "status": "estimate",
+   "source_url": "https://www.pakwheels.com/bikes/yamaha/ybr-125/reviews"
+  },
+  {
+   "type": "bike",
+   "make": "Yamaha",
+   "model": "YB 125Z",
+   "fuel": "petrol",
+   "km_per_litre_city": 42.0,
+   "tank_litres": 13.0,
+   "status": "estimate",
+   "source_url": "https://www.pakwheels.com/bikes/yamaha/yb-125z/reviews"
+  },
+  {
+   "type": "bike",
+   "make": "Suzuki",
+   "model": "GD 110S",
+   "fuel": "petrol",
+   "km_per_litre_city": 45.0,
+   "tank_litres": 9.0,
+   "status": "estimate",
+   "source_url": "https://www.pakwheels.com/bikes/suzuki/gd-110s/reviews"
+  },
+  {
+   "type": "bike",
+   "make": "Suzuki",
+   "model": "GS 150",
+   "fuel": "petrol",
+   "km_per_litre_city": 35.0,
+   "tank_litres": 12.0,
+   "status": "estimate",
+   "source_url": "https://www.pakwheels.com/bikes/suzuki/gs-150/reviews"
+  },
+  {
+   "type": "bike",
+   "make": "United",
+   "model": "US 70",
+   "fuel": "petrol",
+   "km_per_litre_city": 45.0,
+   "tank_litres": 8.5,
+   "status": "estimate",
+   "source_url": "https://www.pakwheels.com/blog/best-fuel-average-bikes-in-pakistan-in-2024/"
+  },
+  {
+   "type": "bike",
+   "make": "Road Prince",
+   "model": "RP 70",
+   "fuel": "petrol",
+   "km_per_litre_city": 45.0,
+   "tank_litres": 8.5,
+   "status": "estimate",
+   "source_url": "https://www.pakwheels.com/blog/best-fuel-average-bikes-in-pakistan-in-2024/"
+  },
+  {
+   "type": "bike",
+   "make": "Super Power",
+   "model": "SP 70",
+   "fuel": "petrol",
+   "km_per_litre_city": 45.0,
+   "tank_litres": 8.5,
+   "status": "estimate",
+   "source_url": "https://www.pakwheels.com/blog/best-fuel-average-bikes-in-pakistan-in-2024/"
+  },
+  {
+   "type": "car",
+   "make": "Suzuki",
+   "model": "Alto 660 (VXR)",
+   "fuel": "petrol",
+   "km_per_litre_city": 16.0,
+   "tank_litres": 27.0,
+   "status": "sourced",
+   "source_url": "https://www.pakwheels.com/blog/top-5-most-fuel-efficient-petrol-cars-in-pakistan-2026/ ; https://www.pakwheels.com/new-cars/suzuki/alto/fuel-average/"
+  },
+  {
+   "type": "car",
+   "make": "Suzuki",
+   "model": "Cultus (VXL)",
+   "fuel": "petrol",
+   "km_per_litre_city": 16.0,
+   "tank_litres": 35.0,
+   "status": "sourced",
+   "source_url": "https://www.pakwheels.com/new-cars/suzuki/cultus/fuel-average/"
+  },
+  {
+   "type": "car",
+   "make": "Suzuki",
+   "model": "WagonR (VXL)",
+   "fuel": "petrol",
+   "km_per_litre_city": 16.0,
+   "tank_litres": 35.0,
+   "status": "sourced",
+   "source_url": "https://www.pakwheels.com/new-cars/suzuki/wagon-r/fuel-average"
+  },
+  {
+   "type": "car",
+   "make": "Suzuki",
+   "model": "Swift (GL)",
+   "fuel": "petrol",
+   "km_per_litre_city": 14.0,
+   "tank_litres": 37.0,
+   "status": "sourced",
+   "source_url": "https://www.pakwheels.com/new-cars/suzuki/swift/fuel-average/"
+  },
+  {
+   "type": "car",
+   "make": "Suzuki",
+   "model": "Mehran (used)",
+   "fuel": "petrol",
+   "km_per_litre_city": 13.0,
+   "tank_litres": 30.0,
+   "status": "sourced",
+   "source_url": "https://www.pakwheels.com/new-cars/suzuki/mehran/fuel-average/"
+  },
+  {
+   "type": "car",
+   "make": "Suzuki",
+   "model": "Bolan",
+   "fuel": "petrol",
+   "km_per_litre_city": 12.0,
+   "tank_litres": 36.0,
+   "status": "sourced",
+   "source_url": "https://www.pakwheels.com/new-cars/suzuki/bolan/fuel-average/"
+  },
+  {
+   "type": "car",
+   "make": "Suzuki",
+   "model": "Every (VXR)",
+   "fuel": "petrol",
+   "km_per_litre_city": 14.0,
+   "tank_litres": 37.0,
+   "status": "sourced",
+   "source_url": "https://www.pakwheels.com/blog/top-5-most-fuel-efficient-petrol-cars-in-pakistan-2026/ ; https://www.pakwheels.com/new-cars/suzuki/every/fuel-average/"
+  },
+  {
+   "type": "car",
+   "make": "Toyota",
+   "model": "Corolla Altis 1.6",
+   "fuel": "petrol",
+   "km_per_litre_city": 12.0,
+   "tank_litres": 55.0,
+   "status": "sourced",
+   "source_url": "https://www.pakwheels.com/new-cars/toyota/corolla/fuel-average"
+  },
+  {
+   "type": "car",
+   "make": "Toyota",
+   "model": "Corolla Altis 1.8",
+   "fuel": "petrol",
+   "km_per_litre_city": 10.0,
+   "tank_litres": 55.0,
+   "status": "sourced",
+   "source_url": "https://www.pakwheels.com/new-cars/toyota/corolla/fuel-average"
+  },
+  {
+   "type": "car",
+   "make": "Toyota",
+   "model": "Yaris 1.3",
+   "fuel": "petrol",
+   "km_per_litre_city": 13.0,
+   "tank_litres": 42.0,
+   "status": "sourced",
+   "source_url": "https://www.pakwheels.com/new-cars/toyota/yaris/fuel-average/"
+  },
+  {
+   "type": "car",
+   "make": "Toyota",
+   "model": "Yaris 1.5",
+   "fuel": "petrol",
+   "km_per_litre_city": 12.0,
+   "tank_litres": 42.0,
+   "status": "sourced",
+   "source_url": "https://www.pakwheels.com/new-cars/toyota/yaris/fuel-average/"
+  },
+  {
+   "type": "car",
+   "make": "Honda",
+   "model": "City 1.2",
+   "fuel": "petrol",
+   "km_per_litre_city": 11.0,
+   "tank_litres": 40.0,
+   "status": "sourced",
+   "source_url": "https://www.pakwheels.com/new-cars/honda/city/fuel-average/"
+  },
+  {
+   "type": "car",
+   "make": "Honda",
+   "model": "City 1.5 (Aspire)",
+   "fuel": "petrol",
+   "km_per_litre_city": 12.0,
+   "tank_litres": 40.0,
+   "status": "sourced",
+   "source_url": "https://www.pakwheels.com/new-cars/honda/city/fuel-average/"
+  },
+  {
+   "type": "car",
+   "make": "Honda",
+   "model": "Civic 1.5 Turbo (RS/Oriel)",
+   "fuel": "petrol",
+   "km_per_litre_city": 11.0,
+   "tank_litres": 47.0,
+   "status": "sourced",
+   "source_url": "https://www.pakwheels.com/new-cars/honda/civic/fuel-average/"
+  },
+  {
+   "type": "car",
+   "make": "Kia",
+   "model": "Picanto 1.0",
+   "fuel": "petrol",
+   "km_per_litre_city": 12.0,
+   "tank_litres": 35.0,
+   "status": "sourced",
+   "source_url": "https://www.pakwheels.com/new-cars/kia/picanto/fuel-average/"
+  },
+  {
+   "type": "suv",
+   "make": "Kia",
+   "model": "Sportage 2.0",
+   "fuel": "petrol",
+   "km_per_litre_city": 10.0,
+   "tank_litres": 62.0,
+   "status": "sourced",
+   "source_url": "https://www.pakwheels.com/new-cars/kia/sportage/fuel-average/"
+  },
+  {
+   "type": "car",
+   "make": "Hyundai",
+   "model": "Elantra 1.6 GL (petrol, 2021-24)",
+   "fuel": "petrol",
+   "km_per_litre_city": 12.0,
+   "tank_litres": 50.0,
+   "status": "sourced",
+   "source_url": "https://www.pakwheels.com/new-cars/hyundai/elantra/gl--9/"
+  },
+  {
+   "type": "car",
+   "make": "Hyundai",
+   "model": "Elantra 2.0 GLS (petrol)",
+   "fuel": "petrol",
+   "km_per_litre_city": 12.0,
+   "tank_litres": 50.0,
+   "status": "sourced",
+   "source_url": "https://www.pakwheels.com/new-cars/hyundai/elantra/2-0-limited-edition/"
+  },
+  {
+   "type": "car",
+   "make": "Hyundai",
+   "model": "Elantra Hybrid",
+   "fuel": "hybrid (petrol)",
+   "km_per_litre_city": 22.0,
+   "tank_litres": 42.0,
+   "status": "sourced",
+   "source_url": "https://www.pakwheels.com/new-cars/hyundai/elantra/fuel-average/"
+  },
+  {
+   "type": "suv",
+   "make": "Hyundai",
+   "model": "Tucson 2.0 FWD (petrol, 2020-25)",
+   "fuel": "petrol",
+   "km_per_litre_city": 10.0,
+   "tank_litres": 62.0,
+   "status": "sourced",
+   "source_url": "https://www.pakwheels.com/new-cars/hyundai/tucson/fwd-a-t-gls"
+  },
+  {
+   "type": "suv",
+   "make": "Hyundai",
+   "model": "Tucson Hybrid",
+   "fuel": "hybrid (petrol)",
+   "km_per_litre_city": 16.0,
+   "tank_litres": 52.0,
+   "status": "sourced",
+   "source_url": "https://www.pakwheels.com/new-cars/hyundai/tucson/fuel-average/"
+  },
+  {
+   "type": "car",
+   "make": "Changan",
+   "model": "Alsvin 1.3 MT",
+   "fuel": "petrol",
+   "km_per_litre_city": 13.0,
+   "tank_litres": 40.0,
+   "status": "sourced",
+   "source_url": "https://www.pakwheels.com/new-cars/changan/alsvin/fuel-average/"
+  },
+  {
+   "type": "car",
+   "make": "Changan",
+   "model": "Alsvin 1.5 DCT",
+   "fuel": "petrol",
+   "km_per_litre_city": 12.0,
+   "tank_litres": 40.0,
+   "status": "sourced",
+   "source_url": "https://www.pakwheels.com/new-cars/changan/alsvin/fuel-average/"
+  },
+  {
+   "type": "suv",
+   "make": "MG",
+   "model": "ZS 1.5 (Vibe, petrol)",
+   "fuel": "petrol",
+   "km_per_litre_city": 10.0,
+   "tank_litres": 41.0,
+   "status": "sourced",
+   "source_url": "https://www.pakwheels.com/new-cars/mg/zs/fuel-average/"
+  },
+  {
+   "type": "suv",
+   "make": "MG",
+   "model": "ZS Hybrid+",
+   "fuel": "hybrid (petrol)",
+   "km_per_litre_city": 17.0,
+   "tank_litres": 41.0,
+   "status": "estimate",
+   "source_url": "https://www.pakwheels.com/new-cars/mg/zs/fuel-average/"
+  },
+  {
+   "type": "car",
+   "make": "Daihatsu",
+   "model": "Mira e:S (used import)",
+   "fuel": "petrol",
+   "km_per_litre_city": 16.0,
+   "tank_litres": 28.0,
+   "status": "estimate",
+   "source_url": "https://www.pakwheels.com/blog/top-5-most-fuel-efficient-petrol-cars-in-pakistan-2026/ ; https://www.pakwheels.com/new-cars/daihatsu/mira/fuel-average/"
+  },
+  {
+   "type": "car",
+   "make": "Toyota",
+   "model": "Vitz 1.0 (used import)",
+   "fuel": "petrol",
+   "km_per_litre_city": 15.0,
+   "tank_litres": 42.0,
+   "status": "sourced",
+   "source_url": "https://www.pakwheels.com/new-cars/toyota/vitz/fuel-average/"
+  },
+  {
+   "type": "car",
+   "make": "Nissan",
+   "model": "Dayz (used import, 2019+)",
+   "fuel": "petrol",
+   "km_per_litre_city": 19.0,
+   "tank_litres": 27.0,
+   "status": "sourced",
+   "source_url": "https://www.pakwheels.com/blog/top-5-most-fuel-efficient-petrol-cars-in-pakistan-2026/ ; https://www.pakwheels.com/new-cars/nissan/dayz/fuel-average/"
+  },
+  {
+   "type": "rickshaw",
+   "make": "United",
+   "model": "Auto Rickshaw 200cc 3-seater",
+   "fuel": "petrol",
+   "km_per_litre_city": 35.0,
+   "tank_litres": 5.0,
+   "status": "estimate",
+   "source_url": "https://www.gari.pk/bikes/united/auto-rickshaw-200cc-3-seater"
+  },
+  {
+   "type": "rickshaw",
+   "make": "Sazgar",
+   "model": "Royal Deluxe 200cc (auto rickshaw)",
+   "fuel": "petrol/CNG",
+   "km_per_litre_city": 32.0,
+   "tank_litres": 6.9,
+   "status": "estimate",
+   "source_url": "https://www.gari.pk/bikes/sazgar/royal-deluxe-200cc"
+  },
+  {
+   "type": "rickshaw",
+   "make": "Sazgar",
+   "model": "Shuttle 6-seater 200cc",
+   "fuel": "petrol/CNG",
+   "km_per_litre_city": 32.0,
+   "tank_litres": 6.9,
+   "status": "estimate",
+   "source_url": "https://www.gari.pk/bikes/sazgar/shuttle-6-seater"
+  },
+  {
+   "type": "rickshaw",
+   "make": "Qingqi",
+   "model": "Shuttle Eco 150 (6-seater/loader type)",
+   "fuel": "petrol",
+   "km_per_litre_city": 30.0,
+   "tank_litres": 12.5,
+   "status": "estimate",
+   "source_url": "https://www.gari.pk/bikes/qingqi/shuttle-eco-150/"
+  },
+  {
+   "type": "rickshaw",
+   "make": "Tez Raftar",
+   "model": "Auto rickshaw (200cc)",
+   "fuel": "petrol",
+   "km_per_litre_city": null,
+   "tank_litres": null,
+   "status": "sourced",
+   "source_url": ""
+  },
+  {
+   "type": "rickshaw",
+   "make": "New Asia",
+   "model": "Auto rickshaw (200cc)",
+   "fuel": "petrol",
+   "km_per_litre_city": null,
+   "tank_litres": null,
+   "status": "sourced",
+   "source_url": ""
+  },
+  {
+   "type": "rickshaw",
+   "make": "Qingqi",
+   "model": "Motorcycle rickshaw (70-100cc chingchi)",
+   "fuel": "petrol",
+   "km_per_litre_city": null,
+   "tank_litres": null,
+   "status": "sourced",
+   "source_url": ""
+  },
+  {
+   "type": "bike",
+   "make": "Yamaha",
+   "model": "YBR 125G",
+   "fuel": "petrol",
+   "km_per_litre_city": 40,
+   "tank_litres": 13,
+   "status": "estimate",
+   "basis": "PakWheels page lists 45 (claim); 40 used, in line with YBR 125 owner figures",
+   "source_url": "https://www.pakwheels.com/bikes/yamaha/ybr-125g"
+  },
+  {
+   "type": "bike",
+   "make": "Honda",
+   "model": "CB 150F",
+   "fuel": "petrol",
+   "km_per_litre_city": 33,
+   "tank_litres": 13,
+   "status": "estimate",
+   "basis": "PakWheels page 35; PakWheels blog (16 Apr 2026) about 30 on highway; 33 used",
+   "source_url": "https://pakwheels.com/bikes/honda/cb-150f"
+  },
+  {
+   "type": "bike",
+   "make": "Suzuki",
+   "model": "GR 150",
+   "fuel": "petrol",
+   "km_per_litre_city": 32,
+   "tank_litres": 12.5,
+   "status": "estimate",
+   "basis": "CONFLICT: PakWheels page 45, PakWheels blog (16 Apr 2026) 27.5 to 29 real riding; 32 used",
+   "source_url": "https://www.pakwheels.com/blog/most-fuel-efficient-motorcycles-in-pakistan/"
+  },
+  {
+   "type": "suv",
+   "make": "Haval",
+   "model": "Jolion 1.5T",
+   "fuel": "petrol",
+   "km_per_litre_city": 10,
+   "tank_litres": 55,
+   "status": "PakWheels figure",
+   "basis": "PakWheels city 10, highway 13",
+   "source_url": "https://www.pakwheels.com/new-cars/haval/jolion/fuel-average"
+  },
+  {
+   "type": "suv",
+   "make": "Haval",
+   "model": "Jolion HEV",
+   "fuel": "hybrid",
+   "km_per_litre_city": 20,
+   "tank_litres": 55,
+   "status": "PakWheels figure",
+   "basis": "PakWheels city 20, highway 16",
+   "source_url": "https://www.pakwheels.com/new-cars/haval/jolion/fuel-average"
+  },
+  {
+   "type": "suv",
+   "make": "Haval",
+   "model": "H6 1.5T",
+   "fuel": "petrol",
+   "km_per_litre_city": 10,
+   "tank_litres": 60,
+   "status": "PakWheels figure",
+   "basis": "PakWheels city 10, highway 12",
+   "source_url": "https://www.pakwheels.com/new-cars/haval/h6/fuel-average"
+  },
+  {
+   "type": "suv",
+   "make": "Haval",
+   "model": "H6 HEV",
+   "fuel": "hybrid",
+   "km_per_litre_city": 18,
+   "tank_litres": 60,
+   "status": "PakWheels figure",
+   "basis": "PakWheels city 18, highway 15",
+   "source_url": "https://www.pakwheels.com/new-cars/haval/h6/fuel-average"
+  },
+  {
+   "type": "suv",
+   "make": "Toyota",
+   "model": "Corolla Cross 1.8",
+   "fuel": "petrol",
+   "km_per_litre_city": 12,
+   "tank_litres": 47,
+   "status": "PakWheels figure",
+   "basis": "PakWheels city 12, highway 15",
+   "source_url": "https://www.pakwheels.com/new-cars/toyota/corolla-cross/fuel-average/"
+  },
+  {
+   "type": "suv",
+   "make": "Toyota",
+   "model": "Corolla Cross 1.8 HEV",
+   "fuel": "hybrid",
+   "km_per_litre_city": 17,
+   "tank_litres": 47,
+   "status": "PakWheels figure",
+   "basis": "PakWheels city 17 to 18, highway 15 to 16",
+   "source_url": "https://www.pakwheels.com/new-cars/toyota/corolla-cross/fuel-average/"
+  }
+ ],
+ "models_note": "Pick a model if the user knows it; otherwise use the category default. Hybrid figures are PakWheels city numbers; real city use varies."
+}

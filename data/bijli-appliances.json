@@ -1,0 +1,244 @@
+{
+ "status": "Wattages are typical values; sourced ones are marked. Hours are defaults the user changes. Treat the result as an estimate of this month's units, not a bill.",
+ "method": {
+  "units_month": "sum over appliances of (watts x hours a day x count / 1000) x days in month; fridge, freezer and UPS use units a day directly",
+  "bill": "Feed the units into bijli-slabs.json: protected only if last 6 bills were 200 or under AND this month is 200 or under; protected bills 1-100 at the first rate and 101-200 at the second; non-protected bills ALL units at the rate of the slab the total falls in; fixed charge = sanctioned load kW x slab fixed rate; add FFCA 2.86 and QTA 1.1948 per unit (Dec 2026 to Feb 2027 bills); add 18% GST on everything. Debt servicing surcharge left out (unclear). Checked against example bills (150 units protected = Rs 3,083).",
+  "sanctioned_load_default": "Ask the user (it is printed on the bill). Defaults: 1 kW small flat, 2 kW family, 5 kW big home.",
+  "peak_hours": "Only homes with a time-of-use meter (higher sanctioned load) pay more in peak hours. Peak times change by season; read them from the bill. Not modelled.",
+  "income_tax": "If the bill is Rs 25,000 or more and the household is not on FBR's active taxpayer list, add 7.5% advance income tax (KE tariff page). The big-home preset (Rs 26,090) would cross this.",
+  "gas_note": "Most homes heat water and rooms with gas. Electric heaters and geysers matter where gas pressure is low or there is no gas line; let the user switch them on."
+ },
+ "appliances": [
+  {
+   "id": "led_bulb",
+   "name": "LED bulb / tube light",
+   "watts": 12,
+   "hours_per_day_winter": 5,
+   "hours_per_day_summer": 4,
+   "basis": "ProPakistani: LED about 12 W",
+   "status": "sourced",
+   "source_url": "https://propakistani.pk/how-to/how-to-lower-electricity-bill-in-summers/"
+  },
+  {
+   "id": "energy_saver",
+   "name": "Energy saver (CFL) bulb",
+   "watts": 25,
+   "hours_per_day_winter": 5,
+   "hours_per_day_summer": 4,
+   "basis": "Typical CFL rating 20-30 W",
+   "status": "estimate"
+  },
+  {
+   "id": "fan_ac",
+   "name": "Ceiling fan, normal",
+   "watts": 80,
+   "hours_per_day_winter": 0,
+   "hours_per_day_summer": 14,
+   "basis": "OLX: conventional fan about 80 W",
+   "status": "sourced",
+   "source_url": "https://blog.olx.com.pk/electronics-and-home-appliances/average-electricity-consumption-of-a-ceiling-fan-in-pakistan/"
+  },
+  {
+   "id": "fan_dc",
+   "name": "Ceiling fan, AC/DC (inverter) type",
+   "watts": 50,
+   "hours_per_day_winter": 0,
+   "hours_per_day_summer": 14,
+   "basis": "OLX: AC/DC fans 50-60 W",
+   "status": "sourced",
+   "source_url": "https://blog.olx.com.pk/electronics-and-home-appliances/average-electricity-consumption-of-a-ceiling-fan-in-pakistan/"
+  },
+  {
+   "id": "fridge",
+   "name": "Fridge, normal",
+   "watts": null,
+   "hours_per_day_winter": 24,
+   "hours_per_day_summer": 24,
+   "basis": "Shown as units per day, not watts: about 1.3 units a day in winter, 1.8 in summer (compressor runs longer in heat). Typical energy-label range; no Pakistani measured figure found",
+   "status": "estimate",
+   "units_per_day_winter": 1.3,
+   "units_per_day_summer": 1.8
+  },
+  {
+   "id": "fridge_inverter",
+   "name": "Fridge, inverter",
+   "watts": null,
+   "hours_per_day_winter": 24,
+   "hours_per_day_summer": 24,
+   "basis": "About 0.9 units a day winter, 1.2 summer: makers and sellers claim 30-40% less than normal",
+   "status": "estimate",
+   "units_per_day_winter": 0.9,
+   "units_per_day_summer": 1.2,
+   "source_url": "https://www.mabdullah.pk/blogs/news/inverter-refrigerator-vs-normal-which-saves-more-electricity"
+  },
+  {
+   "id": "deep_freezer",
+   "name": "Deep freezer",
+   "watts": null,
+   "hours_per_day_winter": 24,
+   "hours_per_day_summer": 24,
+   "basis": "About 1.5 units a day winter, 2.2 summer",
+   "status": "estimate",
+   "units_per_day_winter": 1.5,
+   "units_per_day_summer": 2.2
+  },
+  {
+   "id": "tv",
+   "name": "LED TV 32 to 43 inch",
+   "watts": 70,
+   "hours_per_day_winter": 4,
+   "hours_per_day_summer": 4,
+   "basis": "Typical label 50-90 W",
+   "status": "estimate"
+  },
+  {
+   "id": "iron",
+   "name": "Iron",
+   "watts": 1000,
+   "hours_per_day_winter": 0.3,
+   "hours_per_day_summer": 0.3,
+   "basis": "Thermostat cycles; Anex dry iron rated 1,000-2,200 W (Powerhouse Express, 9 Oct 2026 used 2,200 W); 1,000 W average draw used",
+   "status": "estimate",
+   "source_url": "https://powerhouseexpress.com.pk/blogs/news/electrical-appliance-electricity-consumption-pakistan"
+  },
+  {
+   "id": "washing_machine",
+   "name": "Washing machine (twin tub)",
+   "watts": 400,
+   "hours_per_day_winter": 0.5,
+   "hours_per_day_summer": 0.5,
+   "basis": "About 3 hours a week",
+   "status": "estimate"
+  },
+  {
+   "id": "water_motor",
+   "name": "Water motor 0.5 to 1 hp",
+   "watts": 750,
+   "hours_per_day_winter": 0.75,
+   "hours_per_day_summer": 1,
+   "basis": "1 hp = 746 W",
+   "status": "estimate"
+  },
+  {
+   "id": "ups",
+   "name": "UPS charging batteries",
+   "watts": null,
+   "hours_per_day_winter": 24,
+   "hours_per_day_summer": 24,
+   "basis": "About 1 unit a day while batteries are kept charged (charger and losses), more on days with load-shedding. Studies: UPS draws 2-7% of household electricity",
+   "status": "estimate",
+   "units_per_day_winter": 1.0,
+   "units_per_day_summer": 1.5,
+   "source_url": "https://web.lums.edu.pk/~eig/abstract/S0973082615300958.txt"
+  },
+  {
+   "id": "electric_heater",
+   "name": "Electric heater (rod or oil)",
+   "watts": 1000,
+   "hours_per_day_winter": 2,
+   "hours_per_day_summer": 0,
+   "basis": "Rod heaters 800-2,000 W; used when gas pressure is low",
+   "status": "estimate"
+  },
+  {
+   "id": "electric_geyser",
+   "name": "Electric geyser",
+   "watts": 2000,
+   "hours_per_day_winter": 1,
+   "hours_per_day_summer": 0.25,
+   "basis": "NasGas electric geyser 2,000 W (Powerhouse Express, 9 Oct 2026); element runs about 1 hour a winter day",
+   "status": "sourced",
+   "source_url": "https://powerhouseexpress.com.pk/blogs/news/electrical-appliance-electricity-consumption-pakistan"
+  },
+  {
+   "id": "instant_geyser",
+   "name": "Instant electric geyser (tap or shower)",
+   "watts": 3000,
+   "hours_per_day_winter": 0.5,
+   "hours_per_day_summer": 0,
+   "basis": "Typical 3,000 W",
+   "status": "estimate"
+  },
+  {
+   "id": "ac_inverter",
+   "name": "AC 1.5 ton inverter",
+   "watts": 1200,
+   "hours_per_day_winter": 0,
+   "hours_per_day_summer": 8,
+   "basis": "Powerhouse Express (16 Jul 2026): 1.5 ton inverter about 1,000-1,500 W in normal running. Heat mode in winter: use 1,200 W, user sets hours",
+   "status": "sourced",
+   "source_url": "https://powerhouseexpress.com.pk/blogs/news/how-many-watts-does-an-air-conditioner-use"
+  },
+  {
+   "id": "ac_normal",
+   "name": "AC 1.5 ton non-inverter",
+   "watts": 1800,
+   "hours_per_day_winter": 0,
+   "hours_per_day_summer": 8,
+   "basis": "Powerhouse Express: 1.5 ton general 1,000-1,800 W; top of range for non-inverter",
+   "status": "sourced",
+   "source_url": "https://powerhouseexpress.com.pk/blogs/news/how-many-watts-does-an-air-conditioner-use"
+  },
+  {
+   "id": "microwave",
+   "name": "Microwave",
+   "watts": 1250,
+   "hours_per_day_winter": 0.17,
+   "hours_per_day_summer": 0.17,
+   "basis": "Samsung 1,250 W input; 10 minutes a day (Powerhouse Express)",
+   "status": "sourced",
+   "source_url": "https://powerhouseexpress.com.pk/blogs/news/electrical-appliance-electricity-consumption-pakistan"
+  },
+  {
+   "id": "kettle",
+   "name": "Electric kettle",
+   "watts": 1850,
+   "hours_per_day_winter": 0.2,
+   "hours_per_day_summer": 0.2,
+   "basis": "Westpoint 1,850 W, four 3-minute boils (Powerhouse Express)",
+   "status": "sourced",
+   "source_url": "https://powerhouseexpress.com.pk/blogs/news/electrical-appliance-electricity-consumption-pakistan"
+  },
+  {
+   "id": "laptop",
+   "name": "Laptop",
+   "watts": 50,
+   "hours_per_day_winter": 4,
+   "hours_per_day_summer": 4,
+   "basis": "Typical charger 45-65 W",
+   "status": "estimate"
+  },
+  {
+   "id": "desktop_pc",
+   "name": "Desktop computer with screen",
+   "watts": 200,
+   "hours_per_day_winter": 3,
+   "hours_per_day_summer": 3,
+   "basis": "Typical",
+   "status": "estimate"
+  },
+  {
+   "id": "phone",
+   "name": "Phone charging (each)",
+   "watts": 10,
+   "hours_per_day_winter": 3,
+   "hours_per_day_summer": 3,
+   "basis": "Typical 5-20 W charger",
+   "status": "estimate"
+  },
+  {
+   "id": "router",
+   "name": "Wi-Fi router",
+   "watts": 10,
+   "hours_per_day_winter": 24,
+   "hours_per_day_summer": 24,
+   "basis": "Typical",
+   "status": "estimate"
+  }
+ ],
+ "cross_check": {
+  "under_200_units": "About 18.3 million consumers used under 200 units a month (Power Minister, Pakobserver 12 Aug 2025), out of about 35 million on the grid, so roughly half of homes sit at or under the line in a typical month.",
+  "source_url": "https://pakobserver.net/do-you-know-the-number-of-consumers-using-below-200-electricity-units-month/",
+  "national_average_units": "No published NEPRA average units per home found; the 4 presets were checked only against the 200-unit share and the example bills."
+ }
+}

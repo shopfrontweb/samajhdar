@@ -1,0 +1,113 @@
+{
+ "food_share_default": {
+  "value_pct": 36.72,
+  "survey": "HIES 2024-25",
+  "label_in_app": "about 37% of spending goes on food (HIES 2024-25)",
+  "source_url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/HIES-2024-25-Report-Final-1.pdf",
+  "where": "Section 3.8, Figure 3, page 21",
+  "resolved_conflict": "36.05% is the 2018-19 figure (Figure 4, page 22). The report text on page 22 says the share fell from 36.72% to 36.05%, but its own figures show it rose from 36.05% (2018-19) to 36.72% (2024-25). Use 36.72%."
+ },
+ "food_share_by_place_2024_25": {
+  "rural_pct": 41.6,
+  "urban_islamabad_pct": 28.2,
+  "rural_balochistan_pct": 47.3,
+  "source": "PPRI summary of HIES 2024-25 (Infographic 05)",
+  "source_url": "https://ppripakistan.github.io/data/living-standards/",
+  "status": "secondary source; urban national figure not found"
+ },
+ "food_share_by_income_fifth": {
+  "survey": "HIES 2018-19 Table 22 (2024-25 Table 15 not readable as text)",
+  "note": "Older survey. Use only to pick a default when the family says they are poorer or better off; label it \"2018-19 survey\".",
+  "source_url": "https://www.pbs.gov.pk/sites/default/files//pslm/publications/hies2018-19/TABLE_22.pdf",
+  "fifths": [
+   {
+    "fifth": 1,
+    "food_rs_per_person_month": 1263.34,
+    "all_spending_rs_per_person_month": 2680.07,
+    "food_share_pct": 47.1
+   },
+   {
+    "fifth": 2,
+    "food_rs_per_person_month": 1658.41,
+    "all_spending_rs_per_person_month": 3733.73,
+    "food_share_pct": 44.4
+   },
+   {
+    "fifth": 3,
+    "food_rs_per_person_month": 1988.76,
+    "all_spending_rs_per_person_month": 4748.68,
+    "food_share_pct": 41.9
+   },
+   {
+    "fifth": 4,
+    "food_rs_per_person_month": 2401.91,
+    "all_spending_rs_per_person_month": 6285.61,
+    "food_share_pct": 38.2
+   },
+   {
+    "fifth": 5,
+    "food_rs_per_person_month": 3418.91,
+    "all_spending_rs_per_person_month": 12341.68,
+    "food_share_pct": 27.7
+   }
+  ],
+  "all_pct": 36.0
+ },
+ "household_size_2024_25": {
+  "pakistan": 5.98,
+  "urban": 5.69,
+  "rural": 6.18,
+  "source": "HIES 2024-25 Table 4, via PPRI",
+  "source_url": "https://ppripakistan.github.io/data/living-standards/"
+ },
+ "household_money_2024_25_rs_month": {
+  "mean_income": {
+   "pakistan": 82179,
+   "urban": 96767,
+   "rural": 72157
+  },
+  "mean_consumption": {
+   "pakistan": 79150,
+   "urban": 95533,
+   "rural": 67894
+  },
+  "consumption_poorest_fifth": 39998,
+  "consumption_richest_fifth": 134684,
+  "spending_shares_pct": {
+   "food": 36.72,
+   "housing_water_electricity_gas_fuel": 25.72,
+   "restaurants": 6.63,
+   "clothing": 6.28,
+   "transport": 6.21,
+   "misc": 5.25,
+   "health": 3.34,
+   "furnishing": 3.25,
+   "education": 2.48,
+   "communication": 1.8
+  },
+  "source": "HIES 2024-25 (PPRI summary; Pakera summary of section 3.8)",
+  "source_urls": [
+   "https://ppripakistan.github.io/data/living-standards/",
+   "https://pakera.pk/check-household-budget-pakistan-average-food-housing-hies-2024-25/"
+  ]
+ },
+ "pay_presets": [
+  {
+   "label": "Minimum wage",
+   "rs_month": 40700,
+   "basis": "Federal budget 2026-27 minimum wage for unskilled workers (was Rs 37,000)",
+   "source_url": "https://en.dailypakistan.com.pk/12-Jun-2026/pakistan-raises-minimum-wage-to-rs40700-in-budget-2026-27",
+   "status": "news, 12 Jun 2026; provinces notify their own, check Punjab before showing a province name"
+  },
+  {
+   "label": "Average home income",
+   "rs_month": 82179,
+   "basis": "HIES 2024-25 mean household income"
+  }
+ ],
+ "kharcha_default": {
+  "share_of_pay": 0.5,
+  "status": "ESTIMATE",
+  "reasoning": "HIES 2024-25: food 36.72% + transport 6.21% + part of housing/utilities 25.72% (electricity is inside it, not given alone). Half of pay for food + bijli + petrol is a fair default; keep the slider."
+ }
+}

@@ -1,0 +1,307 @@
+{
+ "source": "HIES 2018-19 Table 23 (per person per month), plus a spice budget based on HIES 2018-19 Table 22",
+ "items": [
+  {
+   "item": "Wheat flour",
+   "unit": "kg",
+   "per_person_month": 7.0,
+   "per_person_month_poorest_fifth": 6.71,
+   "price_source": "PBS line 1 (20 kg bag)"
+  },
+  {
+   "item": "Rice",
+   "unit": "kg",
+   "per_person_month": 1.06,
+   "per_person_month_poorest_fifth": 0.84,
+   "price_source": "PBS lines 2-3"
+  },
+  {
+   "item": "Biscuits",
+   "unit": "g",
+   "per_person_month": 32.98,
+   "per_person_month_poorest_fifth": 17.48,
+   "price_source": "hand-note"
+  },
+  {
+   "item": "Daal chana (split gram)",
+   "unit": "kg",
+   "per_person_month": 0.09,
+   "per_person_month_poorest_fifth": 0.08,
+   "price_source": "PBS line 20"
+  },
+  {
+   "item": "Chana whole",
+   "unit": "kg",
+   "per_person_month": 0.04,
+   "per_person_month_poorest_fifth": 0.02,
+   "price_source": "hand-note"
+  },
+  {
+   "item": "Daal mash",
+   "unit": "kg",
+   "per_person_month": 0.05,
+   "per_person_month_poorest_fifth": 0.06,
+   "price_source": "PBS line 19"
+  },
+  {
+   "item": "Daal moong",
+   "unit": "kg",
+   "per_person_month": 0.07,
+   "per_person_month_poorest_fifth": 0.06,
+   "price_source": "PBS line 18"
+  },
+  {
+   "item": "Daal masoor",
+   "unit": "kg",
+   "per_person_month": 0.06,
+   "per_person_month_poorest_fifth": 0.05,
+   "price_source": "PBS line 17"
+  },
+  {
+   "item": "Other pulses",
+   "unit": "kg",
+   "per_person_month": 0.04,
+   "per_person_month_poorest_fifth": 0.03,
+   "price_source": "hand-note"
+  },
+  {
+   "item": "Fresh milk",
+   "unit": "l",
+   "per_person_month": 6.85,
+   "per_person_month_poorest_fifth": 3.76,
+   "price_source": "PBS line 8"
+  },
+  {
+   "item": "Packed milk",
+   "unit": "l",
+   "per_person_month": 0.22,
+   "per_person_month_poorest_fifth": 0.1,
+   "price_source": "hand-note"
+  },
+  {
+   "item": "Dry milk (adults)",
+   "unit": "g",
+   "per_person_month": 3.24,
+   "per_person_month_poorest_fifth": 1.5,
+   "price_source": "PBS line 10 (Nido 390 g)"
+  },
+  {
+   "item": "Dry milk (children)",
+   "unit": "g",
+   "per_person_month": 10.16,
+   "per_person_month_poorest_fifth": 1.49,
+   "price_source": "PBS line 10"
+  },
+  {
+   "item": "Butter",
+   "unit": "g",
+   "per_person_month": 4.01,
+   "per_person_month_poorest_fifth": 0.68,
+   "price_source": "hand-note"
+  },
+  {
+   "item": "Desi ghee",
+   "unit": "kg",
+   "per_person_month": 0.01,
+   "per_person_month_poorest_fifth": 0.0,
+   "price_source": "hand-note"
+  },
+  {
+   "item": "Dahi",
+   "unit": "kg",
+   "per_person_month": 0.45,
+   "per_person_month_poorest_fifth": 0.1,
+   "price_source": "PBS line 9"
+  },
+  {
+   "item": "Vegetable ghee",
+   "unit": "kg",
+   "per_person_month": 0.69,
+   "per_person_month_poorest_fifth": 0.7,
+   "price_source": "PBS lines 14-15"
+  },
+  {
+   "item": "Cooking oil",
+   "unit": "l",
+   "per_person_month": 0.32,
+   "per_person_month_poorest_fifth": 0.11,
+   "price_source": "PBS line 13"
+  },
+  {
+   "item": "Mutton",
+   "unit": "kg",
+   "per_person_month": 0.06,
+   "per_person_month_poorest_fifth": 0.01,
+   "price_source": "PBS line 6"
+  },
+  {
+   "item": "Beef",
+   "unit": "kg",
+   "per_person_month": 0.19,
+   "per_person_month_poorest_fifth": 0.07,
+   "price_source": "PBS line 5"
+  },
+  {
+   "item": "Fish",
+   "unit": "kg",
+   "per_person_month": 0.06,
+   "per_person_month_poorest_fifth": 0.03,
+   "price_source": "hand-note"
+  },
+  {
+   "item": "Chicken",
+   "unit": "kg",
+   "per_person_month": 0.36,
+   "per_person_month_poorest_fifth": 0.19,
+   "price_source": "PBS line 7 (live)"
+  },
+  {
+   "item": "Eggs",
+   "unit": "eggs",
+   "per_person_month": 3.04,
+   "per_person_month_poorest_fifth": 1.32,
+   "price_source": "PBS line 11 (dozen)"
+  },
+  {
+   "item": "Bananas",
+   "unit": "pieces",
+   "per_person_month": 4.58,
+   "per_person_month_poorest_fifth": 2.39,
+   "price_source": "PBS line 16 (dozen)"
+  },
+  {
+   "item": "Citrus",
+   "unit": "pieces",
+   "per_person_month": 1.78,
+   "per_person_month_poorest_fifth": 0.7,
+   "price_source": "hand-note"
+  },
+  {
+   "item": "Apples",
+   "unit": "kg",
+   "per_person_month": 0.26,
+   "per_person_month_poorest_fifth": 0.08,
+   "price_source": "hand-note"
+  },
+  {
+   "item": "Other fruit",
+   "unit": "kg",
+   "per_person_month": 0.58,
+   "per_person_month_poorest_fifth": 0.16,
+   "price_source": "hand-note"
+  },
+  {
+   "item": "Dry fruit",
+   "unit": "g",
+   "per_person_month": 23.48,
+   "per_person_month_poorest_fifth": 5.21,
+   "price_source": "hand-note"
+  },
+  {
+   "item": "Potatoes",
+   "unit": "kg",
+   "per_person_month": 1.27,
+   "per_person_month_poorest_fifth": 1.16,
+   "price_source": "PBS line 21"
+  },
+  {
+   "item": "Tomatoes",
+   "unit": "kg",
+   "per_person_month": 0.51,
+   "per_person_month_poorest_fifth": 0.4,
+   "price_source": "PBS line 23"
+  },
+  {
+   "item": "Onions",
+   "unit": "kg",
+   "per_person_month": 0.95,
+   "per_person_month_poorest_fifth": 0.77,
+   "price_source": "PBS line 22"
+  },
+  {
+   "item": "Other vegetables",
+   "unit": "kg",
+   "per_person_month": 2.22,
+   "per_person_month_poorest_fifth": 1.6,
+   "price_source": "hand-note"
+  },
+  {
+   "item": "Salt",
+   "unit": "kg",
+   "per_person_month": 0.23,
+   "per_person_month_poorest_fifth": 0.2,
+   "price_source": "PBS line 26"
+  },
+  {
+   "item": "Chillies (dry)",
+   "unit": "g",
+   "per_person_month": 60.54,
+   "per_person_month_poorest_fifth": 52.97,
+   "price_source": "PBS line 27 (200 g)"
+  },
+  {
+   "item": "Sugar",
+   "unit": "kg",
+   "per_person_month": 1.28,
+   "per_person_month_poorest_fifth": 1.13,
+   "price_source": "PBS line 24"
+  },
+  {
+   "item": "Honey",
+   "unit": "g",
+   "per_person_month": 2.27,
+   "per_person_month_poorest_fifth": 0.55,
+   "price_source": "hand-note"
+  },
+  {
+   "item": "Gur",
+   "unit": "kg",
+   "per_person_month": 0.07,
+   "per_person_month_poorest_fifth": 0.06,
+   "price_source": "PBS line 25"
+  },
+  {
+   "item": "Tea leaves",
+   "unit": "g",
+   "per_person_month": 86.95,
+   "per_person_month_poorest_fifth": 67.33,
+   "price_source": "PBS line 29 (190 g)"
+  },
+  {
+   "item": "Haldi (turmeric)",
+   "unit": "g",
+   "per_person_month": 28,
+   "status": "ESTIMATE",
+   "price_source": "hand-note"
+  },
+  {
+   "item": "Dhania powder",
+   "unit": "g",
+   "per_person_month": 28,
+   "status": "ESTIMATE",
+   "price_source": "hand-note"
+  },
+  {
+   "item": "Zeera",
+   "unit": "g",
+   "per_person_month": 15,
+   "status": "ESTIMATE",
+   "price_source": "hand-note"
+  },
+  {
+   "item": "Garam masala",
+   "unit": "g",
+   "per_person_month": 10,
+   "status": "ESTIMATE",
+   "price_source": "hand-note"
+  }
+ ],
+ "spice_budget_method": {
+  "recommended": "Price \"other spices\" as money, not grams: other_spices_rs = 2.25 x (chillies grams x chilli price per gram).",
+  "why": "HIES 2018-19 Table 22: per person a month, Rs 18.74 on chillies and Rs 42.10 on other spices (ratio 2.25). Table 23 gives chillies 60.54 g per person a month. No survey gives grams of haldi, dhania, zeera or garam masala.",
+  "sources": [
+   "https://www.pbs.gov.pk/sites/default/files//pslm/publications/hies2018-19/TABLE_22.pdf",
+   "https://www.pbs.gov.pk/sites/default/files//pslm/publications/hies2018-19/TABLE_23.pdf"
+  ]
+ }
+}

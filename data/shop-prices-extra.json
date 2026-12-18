@@ -1,0 +1,252 @@
+{
+ "purpose": "Prices for items PBS does not list, so the shop hand-note is optional.",
+ "packed_milk": {
+  "source": "Carrefour Pakistan online, UHT milk page",
+  "source_url": "https://www.carrefour.pk/mafpak/en/c/FPAK1630517",
+  "city": "online (city not stated)",
+  "type": "store retail",
+  "items": [
+   {
+    "brand": "Olper's",
+    "pack": "1 L",
+    "rs": 359,
+    "was_rs": 380
+   },
+   {
+    "brand": "Milkpak",
+    "pack": "1 L",
+    "rs": 367
+   },
+   {
+    "brand": "Haleeb",
+    "pack": "1 L",
+    "rs": 357,
+    "was_rs": 380
+   },
+   {
+    "brand": "Nurpur",
+    "pack": "1 L",
+    "rs": 359
+   },
+   {
+    "brand": "Olper's",
+    "pack": "12 x 1 L",
+    "rs": 4308
+   },
+   {
+    "brand": "Milkpak",
+    "pack": "12 x 1 L",
+    "rs": 3999
+   },
+   {
+    "brand": "Haleeb",
+    "pack": "12 x 1 L",
+    "rs": 4304
+   },
+   {
+    "brand": "Nurpur",
+    "pack": "12 x 1 L",
+    "rs": 4366
+   },
+   {
+    "brand": "Dayfresh",
+    "pack": "12 x 1 L",
+    "rs": 4498
+   },
+   {
+    "brand": "Carton of 27 x 275 ml packs",
+    "pack": "27 x 275 ml (7.425 L)",
+    "rs": 2400,
+    "rs_per_l": 323.2,
+    "source": "shop price, 15 Dec 2026"
+   }
+  ],
+  "default_rs_per_l": 359
+ },
+ "loose_milk_note": {
+  "rawalpindi_rs_per_l": 250,
+  "set_by": "Fresh Milk Association",
+  "date": "2026-05-02",
+  "source": "Dawn",
+  "use": "App uses PBS loose milk by city (Lahore Rs 218 on 10 Dec). Rawalpindi Rs 250 is a dairy-set rate from May, shown only as context.",
+  "user_reported": {
+   "item": "Dairy shop fresh milk",
+   "rs_per_l": 240,
+   "source": "shop price, 15 Dec 2026",
+   "use": "Matches PBS range (Lahore 218, Karachi 240). Default stays PBS by city; this is a cross-check."
+  }
+ },
+ "branded_spice": {
+  "item": "Shan Biryani Masala",
+  "pack": "45 g",
+  "rs": 160,
+  "source": "Carrefour Pakistan online",
+  "source_url": "https://carrefour.pk/mafpak/en/masala-and-mix/shan-biryani-masala-45gm/p/30331"
+ },
+ "vegetables": {
+  "wholesale_lahore_2026_12_14": {
+   "type": "wholesale mandi rate, Rs per kg",
+   "source": "AMIS Punjab via husfarm.com",
+   "source_url": "https://husfarm.com/markets/lahore-market/",
+   "items": {
+    "bitter gourd": [
+     135,
+     142
+    ],
+    "bottle gourd (lauki)": [
+     81,
+     85
+    ],
+    "brinjal": [
+     72,
+     76
+    ],
+    "cabbage": [
+     90,
+     95
+    ],
+    "capsicum": [
+     145,
+     152
+    ],
+    "carrot": [
+     63,
+     66
+    ],
+    "Chinese carrot": [
+     209,
+     219
+    ]
+   }
+  },
+  "retail_lahore_2026_09_28": {
+   "type": "official rate and market rate, Rs per kg",
+   "source": "The News",
+   "source_url": "https://www.thenews.pk/print/1439791-prices-of-perishable-items-move-upward",
+   "items": {
+    "spinach": {
+     "official": [
+      57,
+      60
+     ],
+     "market": [
+      100,
+      120
+     ]
+    },
+    "cauliflower": {
+     "official": [
+      172,
+      180
+     ],
+     "market": [
+      220,
+      250
+     ]
+    },
+    "cabbage": {
+     "official": [
+      142,
+      150
+     ],
+     "market": [
+      180,
+      200
+     ]
+    },
+    "brinjal": {
+     "official": [
+      66,
+      70
+     ],
+     "market": [
+      100,
+      140
+     ]
+    },
+    "okra": {
+     "official": [
+      176,
+      180
+     ],
+     "market": [
+      250,
+      280
+     ]
+    },
+    "bitter gourd": {
+     "official": [
+      210,
+      220
+     ],
+     "market": [
+      280,
+      300
+     ]
+    },
+    "methi": {
+     "official": [
+      295,
+      310
+     ],
+     "market": [
+      350,
+      400
+     ]
+    },
+    "lufa (tori)": {
+     "official": [
+      105,
+      110
+     ],
+     "market": [
+      150,
+      180
+     ]
+    },
+    "cucumber": {
+     "official": [
+      76,
+      80
+     ],
+     "market": [
+      100,
+      120
+     ]
+    },
+    "garlic local": {
+     "official": [
+      185,
+      195
+     ],
+     "market": [
+      250,
+      300
+     ]
+    },
+    "ginger Thai": {
+     "official": [
+      370,
+      385
+     ],
+     "market": [
+      450,
+      500
+     ]
+    }
+   }
+  },
+  "how_to_use": "For \"other vegetables\" (2.22 kg a person a month), use the December wholesale midpoint x 1.5 as the shop price (September market rates ran 1.3 to 1.6 times official rates). Label it \"estimated from mandi rates\". Seasonal: winter vegetables are cheap in December.",
+  "other_veg_basket_rs_per_kg_estimate": {
+   "rs_per_kg": 118,
+   "basket": [
+    "bottle gourd (lauki)",
+    "brinjal",
+    "cabbage",
+    "carrot"
+   ],
+   "method": "mean of wholesale midpoints x 1.5",
+   "family6_month_rs": 1568
+  }
+ }
+}
